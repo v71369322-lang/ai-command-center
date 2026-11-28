@@ -357,13 +357,14 @@ def collect_reminders(bridge, session):
     from sqlalchemy.orm import aliased
     from .personal_reminder_schedule import generation
     # Group history once, rather than scanning the audit again for every record.
-    latest = select(Audit.event['request_id'].as_string().label('request_id'),
+    request_id = Audit.event['request_id'].as_string()
+    latest = select(request_id.label('request_id'),
         func.max(Audit.sequence).label('sequence'),
         func.max(case((Audit.event['rescheduled'].as_boolean().is_(True),
                        Audit.event['version'].as_integer()), else_=1)).label('schedule_version')
     ).where(Audit.event['kind'].as_string().in_([CREATED, CHANGED]),
         Audit.event['profile'].as_string() == bridge.profile
-    ).group_by(Audit.event['request_id'].as_string()).cte('personal_latest_schedule')
+    ).group_by(request_id).cte('personal_latest_schedule')
     queued_audit = aliased(Audit)
     already = select(queued_audit.sequence).where(
         queued_audit.event['kind'].as_string() == REMINDER,
