@@ -2,9 +2,11 @@
 
 28 November local Stage2 slice: explicit “первое/второе/третье” and consecutive
 numbered lines reuse existing per-item mixed review. Original spans preserved,
-no automatic save/guessed dates or new authority. NOT INSTALLED; final CI pending.
-45 new offline +22 existing unit cases PASS; five new PG cases await CI because
-local Docker unavailable. No VPS/paid/model/Calendar actions in this slice.
+no automatic save/guessed dates or new authority. Draft PR130/sourcebfdef13,
+NOT INSTALLED. Final CI46159204927 SUCCESS:3086passed/1skipped/1warning,
+infra1014passed/speech44passed (overlapping, not summed). Five new real PG cases
+PASS;67 local unit cases PASS. Same head/merge tree0dfbe497. No VPS/paid/model/
+Calendar actions in this slice; fresh exact release approval required before deploy.
 [Scope, examples and limits](handoff/JARVIS_ENUMERATED_REVIEW_2026-11-28.md).
 
 28 November14:54UTC: PR129/source8239478 INSTALLED, one stock apply exit0,
