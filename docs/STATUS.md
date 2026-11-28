@@ -1,9 +1,67 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
-28 November local Stage2: explicit personal reminder rescheduling implemented,
-NOT INSTALLED; preserves source/project and suppresses obsolete queued time.
-No VPS/Google/paid calls. Final PostgreSQL/CI verification pending.
-[Scope and recovery caveat](handoff/JARVIS_REMINDER_RESCHEDULE_2026-11-28.md).
+28 November owner priority update: delegate actual voice analysis to Codex and
+advance useful roadmap work instead of repeatedly blocking on ASR refinement.
+Original voice375 accepted through actual UI as source376; five operator-assisted
+tasks377–381 saved/listed/read-only verified20:41UTC, projects vanilla-sugar,
+lnauto/lnauto, unassigned, capital-lab. No actual business execution. Raw preserved,
+dates retained as text, structured deadlines/free-form automation still debt.
+First bounded local Stage3 slice: Decision Log over existing notes/audit implemented,
+NOT INSTALLED. Local15 cases/static gates PASS; final PG/CI pending. No paid/model/
+Calendar/deployment changes. [Current work and limits](handoff/JARVIS_DECISION_LOG_2026-11-28.md).
+
+28 November19:21UTC: actual55s owner voice131179375 processed on installed PR131.
+Proposal16.964s/intake-to-durable-SENT25.221s; negation/name/time present in UI.
+Raw/proposed provenance checked, no owner acceptance or personal records yet.
+Real business wording needs owner confirmation; full private transcript not in Git.
+Concrete gap: installed bounded parser offers0 review items for this natural
+multi-project message. Receipt/ASR works; automatic free-form extraction NOT PASS.
+OPENepoch113/actual4/reserved0/uncertain0; no paid/Calendar/runtime changes.
+[Current real-voice evidence and continuation](handoff/JARVIS_REAL_VOICE_OBSERVATION_2026-11-28.md).
+
+28 November19:11UTC: fresh Stage2 voice-acceptance readiness PASS, new real voice
+input still pending. Exact installed PR131/both journals VERIFIED; same five IDs/
+starts, running/noOOM/restart_count0. DB OPENepoch113/actual4/reserved0/uncertain0,
+fresh Telegram heartbeat/voiceIDLE; no fresh voice after18:24 checkpoint.
+No runtime/model/Google/paid changes. Stage2 not closed; earlier installation
+approval window is expired and not reused for new releases or cleanup.
+[Current acceptance checkpoint](handoff/JARVIS_VOICE_ACCEPTANCE_READY_2026-11-28.md).
+
+28 November18:24UTC: PR131/source2a86557 INSTALLED and real reminder rescheduling
+verified. One original apply exited1 on genuine BUSY vs strict PAUSED heartbeat;
+one stock reconcile with bounded actual-PAUSED wait completed both journals
+VERIFIED, no apply retry/source patch/heartbeat weakening/runtime restart.
+All five intended services running/noOOM/restart_count0; actual owner resume
+OPENepoch113, actual4/reserved0/uncertain0. Same source/project preserved, same-time
+noop, old-time zero sends, new-time exactly one notification, test completed/
+soft-archived. Move8.214s, actual Google agenda14.883s intake-to-SENT/no writes.
+Exact four-file rotation22,715,336B complete; protected pre/post PC backups and
+full isolated audit restores PASS. Free quota6,572,039B: capacity reconciliation
+required before further backups/releases. Paid calls0; no fresh phone ASR claim.
+[Exact evidence, timing workaround and recovery](handoff/JARVIS_REMINDER_INSTALL_2026-11-28.md).
+
+Historical preparation/development checkpoints below retain their dates:
+
+28 November17:56UTC: PR131/source2a86557 SERVER PACKAGE PREPARED, NOT INSTALLED.
+Candidateb0380e87/preparation0b483fd2 stock inspected; protected encrypted PC
+package and unchanged model/Calendar bindings independently verified. Livebfdef13,
+both journals VERIFIED, all five IDs/starts unchanged/running/noOOM. Read-only
+DB OPENepoch109/actual4/reserved0/uncertain0; fresh Telegram/voiceIDLE heartbeats.
+All19 server archives and73 protected PC copies decrypted/checksummed; four exact
+older archives proposed for22,715,336B rotation, all four isolated audit restores
+PASS. NONE DELETED; free quota4,601,488B. New exact installation/retention approval
+required; no paid calls, stop/restart, Telegram send, Calendar action or new access.
+[Exact package, four-file list and live acceptance/recovery plan](handoff/JARVIS_REMINDER_PREPARED_2026-11-28.md).
+
+Historical local development checkpoint below:
+
+28 November local Stage2: personal reminder rescheduling ready in Draft PR131/
+source2a86557, NOT INSTALLED. Explicit number/date/time preserves source/project;
+old pending time suppressed, new schedule once. Final CI46170199998 SUCCESS:
+3114passed/1skipped/2warnings; infra1014/speech44 overlap. Ten new PG cases PASS,
+64 local parser cases PASS. Head/merge same tree76beb48c. No VPS/Google/paid calls,
+live acceptance or latency benchmark. Stage2 remains incomplete.
+[Scope, final verification and recovery caveat](handoff/JARVIS_REMINDER_RESCHEDULE_2026-11-28.md).
 
 28 November16:18UTC: PR130/sourcebfdef13 INSTALLED, one stock apply exit0,
 both journals VERIFIED, no repair/reconcile/restart needed. Actual owner resume

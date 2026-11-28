@@ -1,5 +1,39 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+28 November18:24UTC: PR131/source2a86557 INSTALLED and real reminder rescheduling
+verified. One original apply exited1 on genuine BUSY vs strict PAUSED heartbeat;
+one stock reconcile with bounded actual-PAUSED wait completed both journals
+VERIFIED, no apply retry/source patch/heartbeat weakening/runtime restart.
+All five intended services running/noOOM/restart_count0; actual owner resume
+OPENepoch113, actual4/reserved0/uncertain0. Same source/project preserved, same-time
+noop, old-time zero sends, new-time exactly one notification, test completed/
+soft-archived. Move8.214s, actual Google agenda14.883s intake-to-SENT/no writes.
+Exact four-file rotation22,715,336B complete; protected pre/post PC backups and
+full isolated audit restores PASS. Free quota6,572,039B: capacity reconciliation
+required before further backups/releases. Paid calls0; no fresh phone ASR claim.
+[Exact evidence, timing workaround and recovery](../handoff/JARVIS_REMINDER_INSTALL_2026-11-28.md).
+
+Historical preparation/development checkpoints below retain their dates:
+
+28 November17:56UTC: PR131/source2a86557 SERVER PACKAGE PREPARED, NOT INSTALLED.
+Candidateb0380e87/preparation0b483fd2 stock inspected; protected encrypted PC
+package and unchanged model/Calendar bindings independently verified. Livebfdef13,
+both journals VERIFIED, all five IDs/starts unchanged/running/noOOM. Read-only
+DB OPENepoch109/actual4/reserved0/uncertain0; fresh Telegram/voiceIDLE heartbeats.
+All19 server archives and73 protected PC copies decrypted/checksummed; four exact
+older archives proposed for22,715,336B rotation, all four isolated audit restores
+PASS. NONE DELETED; free quota4,601,488B. New exact installation/retention approval
+required; no paid calls, stop/restart, Telegram send, Calendar action or new access.
+[Exact package, four-file list and live acceptance/recovery plan](../handoff/JARVIS_REMINDER_PREPARED_2026-11-28.md).
+
+Historical local development checkpoint below:
+
+28 November local Stage2: personal reminder rescheduling ready in Draft PR131/
+source2a86557, NOT INSTALLED. Final CI46170199998 SUCCESS:3114passed/1skipped/
+2warnings; infra1014/speech44 overlap. Ten new PG cases PASS,64 local parser cases
+PASS. No VPS/Google/paid calls or live acceptance. Stage2 remains incomplete.
+[Scope and final verification](../handoff/JARVIS_REMINDER_RESCHEDULE_2026-11-28.md).
+
 28 November16:18UTC: PR130/sourcebfdef13 INSTALLED, one stock apply exit0,
 both journals VERIFIED, no repair/reconcile/restart needed. Actual owner resume
 OPENepoch109. Real typed “первое/второе/третье” review6.357s intake→SENT, zero
