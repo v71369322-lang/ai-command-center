@@ -35,7 +35,7 @@ Local45 new offline cases and22 existing mixed-review unit cases PASS (67 total,
 not additional independent suites). Ruff and generated contracts PASS. Five new
 PostgreSQL integration cases cover both typed formats, raw/corrected mock voice,
 raw span/audit/project preservation, individual clicks/deduplication, reconstructed
-records and forged negated slot refusal; require final CI. Docker daemon unavailable
+records and forged negated slot refusal; final CI results below. Docker daemon unavailable
 locally: no local PostgreSQL/container or live Telegram/Google/phone claim.
 Public mocked HTTP/transcription is not real speech recognition or provider use.
 
@@ -43,4 +43,33 @@ Branch depends on installed-but-unmerged PR129/codex/telegram-admission-recovery
 retain predecessor implementation and documentation chain. No second worktree,
 merge or retarget. New server release requires a fresh exact package and approval,
 plus backup-capacity reconciliation: last quota free8,689,002B. No cleanup from
-this local development authorization. Final source/merge-ref CI evidence follows.
+this local development authorization.
+
+## Final verification
+
+Draft PR130: https://github.com/v71369322-lang/ai-command-center/pull/130
+Final application HEADbfdef130f06b6a766ab36d3cecdf2cdc7e96ab51;
+base PR129/codex/telegram-admission-recovery8239478068faac40e7d238e9caf263d83ac03f25;
+merge-ref6f2645bb795eb5b0fcb36d997705366cc676a50a.
+Head and merge-ref have identical tree0dfbe4971a267beeadf7a9102e6d4f4f36ed220f.
+Final CI46159204927 SUCCESS, both jobs complete:
+3086passed/1skipped/1warning in564.68s, infra1014passed, speech44passed.
+Local67 tests are included in the full suite; all these suites overlap, not summed.
+Five new real PostgreSQL cases PASS in this final suite, not on the local PC.
+Source-pinned container/restart/persistence/isolated audit restore and runtime
+boundary checks PASS on the exact merge-ref. Dependency/static security gates PASS.
+No real Telegram/Google/phone/VPS acceptance or acoustic quality improvement follows
+from public mock transcription and HTTP. Full cloud verification explicitly reports
+the final merge-ref; earlier superseded runs are excluded from final evidence.
+
+Final review added explicit refusal when quote masking would consume original
+words as heading whitespace, and when out-of-range/zero-padded numeric labels
+would otherwise disappear inside the last item. Those guards preserve all words;
+no checks were disabled to obtain PASS. Direct unit coverage and final CI include
+both repairs. No schema, dependencies, services, permissions or model changes.
+
+The documentation evidence is saved on a separate descendant branch so application
+HEAD stays the verified commit above. Future deployment needs new exact preparation
+and owner approval; do not reuse PR129 installation windows, cleanup grants or a
+historical server snapshot. Stage2 remains incomplete pending installation/live
+acceptance and the other open voice/MVP checks in the roadmap.

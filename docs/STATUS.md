@@ -1,10 +1,43 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+28 November local Stage2: explicit personal reminder rescheduling implemented,
+NOT INSTALLED; preserves source/project and suppresses obsolete queued time.
+No VPS/Google/paid calls. Final PostgreSQL/CI verification pending.
+[Scope and recovery caveat](handoff/JARVIS_REMINDER_RESCHEDULE_2026-11-28.md).
+
+28 November16:18UTC: PR130/sourcebfdef13 INSTALLED, one stock apply exit0,
+both journals VERIFIED, no repair/reconcile/restart needed. Actual owner resume
+OPENepoch109. Real typed “первое/второе/третье” review6.357s intake→SENT, zero
+records before clicks; task/idea saved only by individual owner clicks, repeat
+refused, negated third point unsavable. Only public test family soft-archived.
+Actual Google agenda read PASS16.336s/no writes; old real voice/raw/correction
+preserved, no fresh ASR claim or paid calls. All five services running/noOOM/
+restart_count0, voice IDLE. Exact three-file rotation16,486,721B complete, pre/post
+protected PC backups and isolated audit restores PASS. Free quota4,601,488B:
+fresh capacity reconciliation needed before any further backup/release.
+[Installed pins, live acceptance and recovery](handoff/JARVIS_ENUMERATED_INSTALL_2026-11-28.md).
+
+Historical preparation/development checkpoints below retain their dates:
+
+28 November16:01UTC: PR130/sourcebfdef13 SERVER PACKAGE PREPARED, NOT INSTALLED.
+Candidate1781229a/preparation4502cd2f stock inspected; encrypted protected PC package
+independently verified, model/Calendar capabilities unchanged except source pins.
+Live8239478/both VERIFIED/OPENepoch105/five original IDs/starts unchanged, voice IDLE;
+no stop/restart/Telegram send/Calendar action/paid call. Three older exact archives
+proposed for rotation16,486,721B, matching protected PC copies and all three full
+isolated audit restores PASS; NONE DELETED. Free backup quota8,689,002B.
+New exact rotation+installation approval required; no old window reuse or more cleanup.
+[Exact package, three-file list and recovery/install acceptance plan](handoff/JARVIS_ENUMERATED_PREPARED_2026-11-28.md).
+
+Historical local implementation checkpoint (server preparation above is later):
+
 28 November local Stage2 slice: explicit “первое/второе/третье” and consecutive
 numbered lines reuse existing per-item mixed review. Original spans preserved,
-no automatic save/guessed dates or new authority. NOT INSTALLED; final CI pending.
-45 new offline +22 existing unit cases PASS; five new PG cases await CI because
-local Docker unavailable. No VPS/paid/model/Calendar actions in this slice.
+no automatic save/guessed dates or new authority. Draft PR130/sourcebfdef13,
+NOT INSTALLED. Final CI46159204927 SUCCESS:3086passed/1skipped/1warning,
+infra1014passed/speech44passed (overlapping, not summed). Five new real PG cases
+PASS;67 local unit cases PASS. Same head/merge tree0dfbe497. No VPS/paid/model/
+Calendar actions in this slice; fresh exact release approval required before deploy.
 [Scope, examples and limits](handoff/JARVIS_ENUMERATED_REVIEW_2026-11-28.md).
 
 28 November14:54UTC: PR129/source8239478 INSTALLED, one stock apply exit0,

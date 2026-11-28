@@ -1,5 +1,19 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+28 November16:18UTC: PR130/sourcebfdef13 INSTALLED, one stock apply exit0,
+both journals VERIFIED, no repair/reconcile/restart needed. Actual owner resume
+OPENepoch109. Real typed “первое/второе/третье” review6.357s intake→SENT, zero
+records before clicks; task/idea saved only by individual owner clicks, repeat
+refused, negated third point unsavable. Only public test family soft-archived.
+Actual Google agenda read PASS16.336s/no writes; old real voice/raw/correction
+preserved, no fresh ASR claim or paid calls. All five services running/noOOM/
+restart_count0, voice IDLE. Exact three-file rotation16,486,721B complete, pre/post
+protected PC backups and isolated audit restores PASS. Free quota4,601,488B:
+fresh capacity reconciliation needed before any further backup/release.
+[Installed pins, live acceptance and recovery](../handoff/JARVIS_ENUMERATED_INSTALL_2026-11-28.md).
+
+Historical preparation/development checkpoints below retain their dates:
+
 28 November14:54UTC: PR129/source8239478 INSTALLED, one stock apply exit0,
 both journals VERIFIED; no new-target repair/restart or reconcile required.
 Predecessor restored once under fresh exact grant before cutover. Actual owner web
