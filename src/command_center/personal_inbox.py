@@ -4,7 +4,7 @@ import re
 from uuid import NAMESPACE_URL, uuid5
 from zoneinfo import ZoneInfo
 
-from sqlalchemy import DateTime, cast, select, func
+from sqlalchemy import DateTime, cast, select, func, case
 
 from .models import Audit, Control, TelegramInbox
 from .store import Denied, digest
@@ -355,28 +355,31 @@ def collect_reminders(bridge, session):
     queued = []
     now = bridge.store.now(session)
     from sqlalchemy.orm import aliased
-    from .personal_reminder_schedule import generation_query, generation
-    later, queued_audit, rescheduled = aliased(Audit), aliased(Audit), aliased(Audit)
-    schedule_version = func.coalesce(generation_query(rescheduled, bridge.profile,
-        Audit.event['request_id'].as_string()).correlate(Audit).scalar_subquery(), 1)
+    from .personal_reminder_schedule import generation
+    # Group history once, rather than scanning the audit again for every record.
+    latest = select(Audit.event['request_id'].as_string().label('request_id'),
+        func.max(Audit.sequence).label('sequence'),
+        func.max(case((Audit.event['rescheduled'].as_boolean().is_(True),
+                       Audit.event['version'].as_integer()), else_=1)).label('schedule_version')
+    ).where(Audit.event['kind'].as_string().in_([CREATED, CHANGED]),
+        Audit.event['profile'].as_string() == bridge.profile
+    ).group_by(Audit.event['request_id'].as_string()).cte('personal_latest_schedule')
+    queued_audit = aliased(Audit)
     already = select(queued_audit.sequence).where(
         queued_audit.event['kind'].as_string() == REMINDER,
         queued_audit.event['profile'].as_string() == bridge.profile,
-        queued_audit.event['request_id'].as_string() == Audit.event['request_id'].as_string(),
-        func.coalesce(queued_audit.event['schedule_version'].as_integer(), 1) == schedule_version
-    ).correlate(Audit).exists()
-    newer = select(later.sequence).where(later.event['kind'].as_string().in_([CREATED, CHANGED]),
-        later.event['profile'].as_string() == bridge.profile,
-        later.event['request_id'].as_string() == Audit.event['request_id'].as_string(),
-        later.sequence > Audit.sequence).correlate(Audit).exists()
+        queued_audit.event['request_id'].as_string() == latest.c.request_id,
+        func.coalesce(queued_audit.event['schedule_version'].as_integer(), 1) == latest.c.schedule_version
+    ).correlate(latest).exists()
     # Most polls have no due reminders. Avoid walking all saved tasks/ideas on every poll.
-    due_ids = list(session.scalars(select(Audit.event['request_id'].as_string()).join(TelegramInbox,
+    due_ids = list(session.scalars(select(Audit.event['request_id'].as_string()).join(latest,
+        latest.c.sequence == Audit.sequence).join(TelegramInbox,
         TelegramInbox.id == Audit.event['request_id'].as_string()).where(
         Audit.event['kind'].as_string().in_([CREATED, CHANGED]), Audit.event['profile'].as_string() == bridge.profile,
         Audit.event['document']['category'].as_string() == 'reminder', TelegramInbox.state == 'NEEDS_PLANNING',
         Audit.event['document']['status'].as_string() == 'active',
         cast(Audit.event['document']['due_at'].as_string(), DateTime(timezone=True)) <= now,
-        ~already, ~newer).limit(MAX_RECORDS + 1)))
+        ~already).limit(MAX_RECORDS + 1)))
     if len(due_ids) > MAX_RECORDS:
         raise Denied('personal_inbox_capacity')
     for r in records(bridge, session, due_ids).values():
