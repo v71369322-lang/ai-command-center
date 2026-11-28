@@ -1,5 +1,14 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+28 November21:08UTC /29November00:08Moscow: first bounded Stage3 memory capability
+ready in Draft PR132/sourcec94c852, NOT INSTALLED. Explicit decision+reason stored
+over existing notes/audit, recalled by “Мои решения”; existing owner/source/lifecycle
+guards retained. CI46188242456 SUCCESS:3137passed/1skipped/1warning; infra1014/
+speech44 overlap. Eight new PG cases PASS,79 local unit cases PASS. Identical
+head/merge treedcb452e9. No model, schema, dependency, service, paid or Calendar
+change. Five real voice-derived tasks remain the separately verified assisted
+result, not automatic extraction. [Final verification and route forward](handoff/JARVIS_DECISION_LOG_2026-11-28.md).
+
 28 November owner priority update: delegate actual voice analysis to Codex and
 advance useful roadmap work instead of repeatedly blocking on ASR refinement.
 Original voice375 accepted through actual UI as source376; five operator-assisted
