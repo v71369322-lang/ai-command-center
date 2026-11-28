@@ -1,5 +1,13 @@
 # Качество голосового ввода — этап2/6
 
+28 November19:21UTC: fresh actual55s owner voice on PR131 received/decoded/readback
+verified: proposal16.964s and durable-SENT25.221s from intake. Negation/name/time
+present; exact intended business wording awaiting owner confirmation. No acoustic
+accuracy/WER or ChatGPT-quality punctuation claim. Full transcript/audio not in Git.
+The installed bounded splitter produces0 review items for this natural multi-project
+dictation: automatic extraction acceptance remains OPEN, not PASS. No paid/model/
+Calendar/runtime change. [Actual evidence and product gap](../handoff/JARVIS_REAL_VOICE_OBSERVATION_2026-11-28.md).
+
 28 November19:11UTC: installed source2a86557/PR131, both journals VERIFIED,
 all five unchanged containers running/noOOM/restart_count0. Read-only DB OPENepoch113,
 actual4/reserved0/uncertain0; fresh Telegram heartbeat and voiceIDLE. No fresh

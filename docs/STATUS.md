@@ -1,5 +1,14 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+28 November19:21UTC: actual55s owner voice131179375 processed on installed PR131.
+Proposal16.964s/intake-to-durable-SENT25.221s; negation/name/time present in UI.
+Raw/proposed provenance checked, no owner acceptance or personal records yet.
+Real business wording needs owner confirmation; full private transcript not in Git.
+Concrete gap: installed bounded parser offers0 review items for this natural
+multi-project message. Receipt/ASR works; automatic free-form extraction NOT PASS.
+OPENepoch113/actual4/reserved0/uncertain0; no paid/Calendar/runtime changes.
+[Current real-voice evidence and continuation](handoff/JARVIS_REAL_VOICE_OBSERVATION_2026-11-28.md).
+
 28 November19:11UTC: fresh Stage2 voice-acceptance readiness PASS, new real voice
 input still pending. Exact installed PR131/both journals VERIFIED; same five IDs/
 starts, running/noOOM/restart_count0. DB OPENepoch113/actual4/reserved0/uncertain0,
