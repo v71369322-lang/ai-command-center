@@ -1,5 +1,11 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+28 November local Stage2: personal reminder rescheduling ready in Draft PR131/
+source2a86557, NOT INSTALLED. Final CI46170199998 SUCCESS:3114passed/1skipped/
+2warnings; infra1014/speech44 overlap. Ten new PG cases PASS,64 local parser cases
+PASS. No VPS/Google/paid calls or live acceptance. Stage2 remains incomplete.
+[Scope and final verification](../handoff/JARVIS_REMINDER_RESCHEDULE_2026-11-28.md).
+
 28 November16:18UTC: PR130/sourcebfdef13 INSTALLED, one stock apply exit0,
 both journals VERIFIED, no repair/reconcile/restart needed. Actual owner resume
 OPENepoch109. Real typed “первое/второе/третье” review6.357s intake→SENT, zero

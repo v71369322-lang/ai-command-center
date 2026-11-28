@@ -1,9 +1,12 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
-28 November local Stage2: explicit personal reminder rescheduling implemented,
-NOT INSTALLED; preserves source/project and suppresses obsolete queued time.
-No VPS/Google/paid calls. Final PostgreSQL/CI verification pending.
-[Scope and recovery caveat](handoff/JARVIS_REMINDER_RESCHEDULE_2026-11-28.md).
+28 November local Stage2: personal reminder rescheduling ready in Draft PR131/
+source2a86557, NOT INSTALLED. Explicit number/date/time preserves source/project;
+old pending time suppressed, new schedule once. Final CI46170199998 SUCCESS:
+3114passed/1skipped/2warnings; infra1014/speech44 overlap. Ten new PG cases PASS,
+64 local parser cases PASS. Head/merge same tree76beb48c. No VPS/Google/paid calls,
+live acceptance or latency benchmark. Stage2 remains incomplete.
+[Scope, final verification and recovery caveat](handoff/JARVIS_REMINDER_RESCHEDULE_2026-11-28.md).
 
 28 November16:18UTC: PR130/sourcebfdef13 INSTALLED, one stock apply exit0,
 both journals VERIFIED, no repair/reconcile/restart needed. Actual owner resume

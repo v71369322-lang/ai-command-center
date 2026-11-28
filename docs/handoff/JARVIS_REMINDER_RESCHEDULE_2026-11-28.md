@@ -35,13 +35,45 @@ Before reverting after real reschedules, inspect pending generations and use a
 compatible forward repair or separately approved recovery; never silently restore
 old data over newer owner records.
 
-Local parser tests PASS18; Ruff and contract exports PASS. Ten new PostgreSQL cases
-are included for CI (not yet claimed passed). Local Docker daemon unavailable;
+Local parser tests PASS18 and existing personal phrase tests PASS46 (64 total).
+Ruff, contract exports, scoped Bandit and current-runtime credential scan PASS.
+Ten new real PostgreSQL cases PASS in final CI below. Local Docker daemon unavailable;
 no local database/container/live Telegram/phone/Google acceptance claim. Mock Bot
 API is not real delivery. No acoustic recognition change is claimed.
 
 Base is installed-but-unmerged PR130/codex/voice-enumerated-review, retaining the
 preceding documentation chain. Final application HEAD, PR merge-ref and CI result
-will be recorded after verification. No source label relabeling or weakened gates.
+are recorded below. No source label relabeling or weakened gates.
 A future release requires fresh exact preparation/approval and backup capacity
 reconciliation (last observed free quota4,601,488B); no retention deletion here.
+
+## Final verification
+
+Draft PR131: https://github.com/v71369322-lang/ai-command-center/pull/131
+Application HEAD2a86557b02d81e59ec23993eafe51b0ce0f30800;
+base PR130/codex/voice-enumerated-reviewbfdef130f06b6a766ab36d3cecdf2cdc7e96ab51;
+merge-refdf7014fb3e0f19ed697abab11d3319a42a4e9bfe.
+Head and merge-ref have identical tree76beb48cca2c64d20c070bc2d4a00aa3e21ea787.
+CI46170199998 SUCCESS, both jobs complete:3114passed/1skipped/2warnings in573.39s;
+infra1014passed and speech44passed overlap the full suite, not summed.
+Ten new PostgreSQL cases and18 new parser cases are included in that result.
+The warnings concern existing Starlette/httpx deprecation and Pydantic alias
+metadata in the owner-password test, not schedule SQL or a cartesian product.
+
+Final source-pinned container/restart/persistence and isolated encrypted backup/
+audit restore checks PASS, as do dependency/static-security gates and Ubuntu
+prerequisites. These are cloud synthetic/rootful checks, not VPS/rootless/systemd/
+phone/provider acceptance. Local full security script could not start without uv
+on PATH; the final CI dependency/static-security gate actually passed.
+No real Telegram, Calendar or acoustic recognition claim follows from mocks.
+
+The grouped schedule query scans eligible history once instead of correlated
+per-record history scans; this is not a production latency benchmark. Completed
+run46169036882 failed with PostgreSQL GroupingError because separate parameterized
+JSON-key expressions appeared in SELECT and GROUP BY. Final code reuses the same
+expression; existing/new PG checks pass unchanged. Superseded runs are excluded.
+
+Verification documentation is on a separate descendant branch so application HEAD
+remains the final tested commit. NOT INSTALLED. New exact release preparation,
+capacity reconciliation and owner approval remain necessary. Stage2/6 incomplete;
+future live installation/acceptance remains necessary for this capability.
