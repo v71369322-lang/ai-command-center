@@ -1,5 +1,15 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+28 November owner priority update: delegate actual voice analysis to Codex and
+advance useful roadmap work instead of repeatedly blocking on ASR refinement.
+Original voice375 accepted through actual UI as source376; five operator-assisted
+tasks377–381 saved/listed/read-only verified20:41UTC, projects vanilla-sugar,
+lnauto/lnauto, unassigned, capital-lab. No actual business execution. Raw preserved,
+dates retained as text, structured deadlines/free-form automation still debt.
+First bounded local Stage3 slice: Decision Log over existing notes/audit implemented,
+NOT INSTALLED. Local15 cases/static gates PASS; final PG/CI pending. No paid/model/
+Calendar/deployment changes. [Current work and limits](handoff/JARVIS_DECISION_LOG_2026-11-28.md).
+
 28 November19:21UTC: actual55s owner voice131179375 processed on installed PR131.
 Proposal16.964s/intake-to-durable-SENT25.221s; negation/name/time present in UI.
 Raw/proposed provenance checked, no owner acceptance or personal records yet.

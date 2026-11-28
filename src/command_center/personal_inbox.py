@@ -50,6 +50,10 @@ def parse(value):
     """Deliberately bounded phrases; no model calls or guessed dates/categories."""
     text = ' '.join(value.strip().split()).rstrip('.!?')
     low = text.lower()
+    from .personal_decisions import parse as parse_decision
+    decision = parse_decision(text)
+    if decision:
+        return decision
     from .personal_reminder_schedule import parse as parse_reschedule
     rescheduled = parse_reschedule(text)
     if rescheduled:
@@ -247,6 +251,10 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     intent = parse(value)
     if intent is None:
         return False
+    if intent['action'] == 'decisions':
+        from .personal_decisions import render as decisions
+        bridge.finish(session, iid, decisions(bridge, session))
+        return True
     if intent['action'] == 'list':
         options = {key: intent[key] for key in ('project_id', 'status', 'undated') if key in intent}
         bridge.finish(session, iid, render(bridge, session, intent['category'], **options))
@@ -257,6 +265,10 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     control = session.get(Control, 1)
     if control.halted or control.recovery:
         bridge.finish(session, iid, 'Изменение личных записей на паузе. Снять остановку: /resume.')
+        return True
+    if intent['action'] == 'invalid_decision':
+        bridge.finish(session, iid, 'Решение не сохранено: укажите решение и причину, всего до 500 символов. '
+                      'Например: «Решение: отложить каталог. Причина: сначала закрыть текущие задачи».')
         return True
     if intent['action'] == 'invalid_reminder':
         bridge.finish(session, iid, 'Напоминание не создано: нужны точная дата, время и текст. '
@@ -327,6 +339,8 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     document = {'title': title, 'category': intent['category'], 'status': intent.get('status', 'active'), 'due_at': due}
     bridge.store.audit(session, CREATED, 'owner', profile=bridge.profile, request_id=iid,
         request_fingerprint=row.fingerprint, version=1, document=document, document_hash=digest(document))
+    from .personal_decisions import record as record_decision
+    record_decision(bridge, session, row, intent, document)
     from .project_inbox import classify_locked, PROJECTS
     project = project_hint(title)
     if project:
@@ -337,6 +351,8 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     saved = 'сохранено' if intent['category'] == 'reminder' else 'сохранена'
     label = dict(PROJECTS).get(project, 'Не распределён')
     text = f"{LABELS[document['category']]} {saved}: №{number}.\n{title}\nРаздел: {label}.{when}"
+    if intent.get('decision_log'):
+        text = f'Решение сохранено: №{number}.\n{title}\nРаздел: {label}.\nПосмотреть: «Мои решения».'
     if document['status'] == 'deferred':
         text += '\nСохранено на потом. Посмотреть: «Что отложено».'
     if intent['category'] == 'task':
