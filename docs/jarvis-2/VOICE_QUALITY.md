@@ -1,5 +1,15 @@
 # Качество голосового ввода — этап2/6
 
+28 November19:11UTC: installed source2a86557/PR131, both journals VERIFIED,
+all five unchanged containers running/noOOM/restart_count0. Read-only DB OPENepoch113,
+actual4/reserved0/uncertain0; fresh Telegram heartbeat and voiceIDLE. No fresh
+owner voice after the18:24 installation checkpoint; current combined acceptance
+WAITING FOR INPUT, not PASS. Owner asked for one real30–60s disposable phone
+voice; no audio/transcript/model/Calendar/paid operation in this readiness check.
+[Readiness and one combined acceptance procedure](../handoff/JARVIS_VOICE_ACCEPTANCE_READY_2026-11-28.md).
+
+Historical checkpoints below retain their dates and do not replace PR131 evidence:
+
 28 November16:18UTC: PR130/sourcebfdef13 INSTALLED, one stock apply exit0,
 both journals VERIFIED, no repair/reconcile/restart needed. Actual owner resume
 OPENepoch109. Real typed “первое/второе/третье” review6.357s intake→SENT, zero

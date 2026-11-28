@@ -1,5 +1,13 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+28 November19:11UTC: fresh Stage2 voice-acceptance readiness PASS, new real voice
+input still pending. Exact installed PR131/both journals VERIFIED; same five IDs/
+starts, running/noOOM/restart_count0. DB OPENepoch113/actual4/reserved0/uncertain0,
+fresh Telegram heartbeat/voiceIDLE; no fresh voice after18:24 checkpoint.
+No runtime/model/Google/paid changes. Stage2 not closed; earlier installation
+approval window is expired and not reused for new releases or cleanup.
+[Current acceptance checkpoint](handoff/JARVIS_VOICE_ACCEPTANCE_READY_2026-11-28.md).
+
 28 November18:24UTC: PR131/source2a86557 INSTALLED and real reminder rescheduling
 verified. One original apply exited1 on genuine BUSY vs strict PAUSED heartbeat;
 one stock reconcile with bounded actual-PAUSED wait completed both journals
