@@ -122,3 +122,9 @@ def test_spoken_eight_item_bound_including_yo_variant(fourth):
 def test_quote_mask_cannot_swallow_original_words_into_heading_whitespace(value):
     assert not enumeration(value)
     assert item_content(value, 0, len(value)) == value
+
+
+@pytest.mark.parametrize('label', ['0', '01', '1000'])
+def test_invalid_numeric_label_cannot_hide_inside_the_last_item(label):
+    value = '1. Купить упаковку.\n2. Проверить склад.\n' + label + '. Купить коробку.'
+    assert not enumeration(value)

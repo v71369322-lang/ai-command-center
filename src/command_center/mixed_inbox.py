@@ -38,7 +38,7 @@ def enumeration(value):
         return []
     words = list(re.finditer(r'(?<!\w)(?:и\s+)?(' + '|'.join(ORDINALS) +
                             r'|четвертое)(?:\s*[:.)—-]\s*|\s+)', text, re.I))
-    numbers = list(re.finditer(r'(?m)^[ \t]*([1-9][0-9]{0,2})[.)][ \t]+', text))
+    numbers = list(re.finditer(r'(?m)^[ \t]*([0-9]+)[.)][ \t]+', text))
     if bool(words) == bool(numbers):
         return []
     matches = words or numbers
@@ -46,6 +46,8 @@ def enumeration(value):
         return []
     if any(value[m.start():m.end()] != text[m.start():m.end()] for m in matches):
         return []  # Quoted content must never be consumed as heading whitespace.
+    if numbers and any(m[1] not in tuple(str(n) for n in range(1, 9)) for m in numbers):
+        return []
     labels = ([ORDINALS.index(m[1].lower().replace('четвертое', 'четвёртое')) + 1 for m in words]
               if words else [int(m[1]) for m in numbers])
     if labels != list(range(1, len(matches) + 1)):
