@@ -1,5 +1,17 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+28 November16:01UTC: PR130/sourcebfdef13 SERVER PACKAGE PREPARED, NOT INSTALLED.
+Candidate1781229a/preparation4502cd2f stock inspected; encrypted protected PC package
+independently verified, model/Calendar capabilities unchanged except source pins.
+Live8239478/both VERIFIED/OPENepoch105/five original IDs/starts unchanged, voice IDLE;
+no stop/restart/Telegram send/Calendar action/paid call. Three older exact archives
+proposed for rotation16,486,721B, matching protected PC copies and all three full
+isolated audit restores PASS; NONE DELETED. Free backup quota8,689,002B.
+New exact rotation+installation approval required; no old window reuse or more cleanup.
+[Exact package, three-file list and recovery/install acceptance plan](handoff/JARVIS_ENUMERATED_PREPARED_2026-11-28.md).
+
+Historical local implementation checkpoint (server preparation above is later):
+
 28 November local Stage2 slice: explicit “первое/второе/третье” and consecutive
 numbered lines reuse existing per-item mixed review. Original spans preserved,
 no automatic save/guessed dates or new authority. Draft PR130/sourcebfdef13,
