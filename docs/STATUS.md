@@ -1,5 +1,18 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+28 November17:56UTC: PR131/source2a86557 SERVER PACKAGE PREPARED, NOT INSTALLED.
+Candidateb0380e87/preparation0b483fd2 stock inspected; protected encrypted PC
+package and unchanged model/Calendar bindings independently verified. Livebfdef13,
+both journals VERIFIED, all five IDs/starts unchanged/running/noOOM. Read-only
+DB OPENepoch109/actual4/reserved0/uncertain0; fresh Telegram/voiceIDLE heartbeats.
+All19 server archives and73 protected PC copies decrypted/checksummed; four exact
+older archives proposed for22,715,336B rotation, all four isolated audit restores
+PASS. NONE DELETED; free quota4,601,488B. New exact installation/retention approval
+required; no paid calls, stop/restart, Telegram send, Calendar action or new access.
+[Exact package, four-file list and live acceptance/recovery plan](handoff/JARVIS_REMINDER_PREPARED_2026-11-28.md).
+
+Historical local development checkpoint below:
+
 28 November local Stage2: personal reminder rescheduling ready in Draft PR131/
 source2a86557, NOT INSTALLED. Explicit number/date/time preserves source/project;
 old pending time suppressed, new schedule once. Final CI46170199998 SUCCESS:
