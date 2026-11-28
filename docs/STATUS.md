@@ -1,5 +1,10 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+28 November local Stage2: explicit personal reminder rescheduling implemented,
+NOT INSTALLED; preserves source/project and suppresses obsolete queued time.
+No VPS/Google/paid calls. Final PostgreSQL/CI verification pending.
+[Scope and recovery caveat](handoff/JARVIS_REMINDER_RESCHEDULE_2026-11-28.md).
+
 28 November16:18UTC: PR130/sourcebfdef13 INSTALLED, one stock apply exit0,
 both journals VERIFIED, no repair/reconcile/restart needed. Actual owner resume
 OPENepoch109. Real typed “первое/второе/третье” review6.357s intake→SENT, zero

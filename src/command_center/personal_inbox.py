@@ -4,7 +4,7 @@ import re
 from uuid import NAMESPACE_URL, uuid5
 from zoneinfo import ZoneInfo
 
-from sqlalchemy import DateTime, cast, select
+from sqlalchemy import DateTime, cast, select, func
 
 from .models import Audit, Control, TelegramInbox
 from .store import Denied, digest
@@ -50,6 +50,10 @@ def parse(value):
     """Deliberately bounded phrases; no model calls or guessed dates/categories."""
     text = ' '.join(value.strip().split()).rstrip('.!?')
     low = text.lower()
+    from .personal_reminder_schedule import parse as parse_reschedule
+    rescheduled = parse_reschedule(text)
+    if rescheduled:
+        return rescheduled
     view = parse_view(low)
     if view:
         return view
@@ -231,6 +235,8 @@ def render(bridge, session, category='task', *, period=None, limit=12, project_i
         lines.append('Пока нет записей.')
     if len(items) > limit:
         lines.append(f'Показаны последние {limit} записей.')
+    if category == 'reminder' and items:
+        lines.append('Перенос: «Перенеси напоминание №123 на завтра в 10:30» — подставьте номер записи.')
     return '\n'.join(lines)[:3800]
 
 
@@ -259,6 +265,9 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     if intent['action'] == 'invalid_project':
         bridge.finish(session, iid, 'Раздел не изменён. Доступны: кондитерская, автосервис, Capital Lab, Jarvis, без проекта.')
         return True
+    if intent['action'] in {'reschedule', 'invalid_reschedule'}:
+        from .personal_reminder_schedule import handle as reschedule
+        return reschedule(bridge, session, iid, intent, received_at=received_at)
     row = session.get(TelegramInbox, iid)
     all_records = records(bridge, session)
     if intent['action'] in {'status', 'category', 'project'}:
@@ -345,15 +354,29 @@ def collect_reminders(bridge, session):
         return []
     queued = []
     now = bridge.store.now(session)
-    already = select(Audit.event['request_id'].as_string()).where(
-        Audit.event['kind'].as_string() == REMINDER, Audit.event['profile'].as_string() == bridge.profile)
+    from sqlalchemy.orm import aliased
+    from .personal_reminder_schedule import generation_query, generation
+    later, queued_audit, rescheduled = aliased(Audit), aliased(Audit), aliased(Audit)
+    schedule_version = func.coalesce(generation_query(rescheduled, bridge.profile,
+        Audit.event['request_id'].as_string()).correlate(Audit).scalar_subquery(), 1)
+    already = select(queued_audit.sequence).where(
+        queued_audit.event['kind'].as_string() == REMINDER,
+        queued_audit.event['profile'].as_string() == bridge.profile,
+        queued_audit.event['request_id'].as_string() == Audit.event['request_id'].as_string(),
+        func.coalesce(queued_audit.event['schedule_version'].as_integer(), 1) == schedule_version
+    ).correlate(Audit).exists()
+    newer = select(later.sequence).where(later.event['kind'].as_string().in_([CREATED, CHANGED]),
+        later.event['profile'].as_string() == bridge.profile,
+        later.event['request_id'].as_string() == Audit.event['request_id'].as_string(),
+        later.sequence > Audit.sequence).correlate(Audit).exists()
     # Most polls have no due reminders. Avoid walking all saved tasks/ideas on every poll.
     due_ids = list(session.scalars(select(Audit.event['request_id'].as_string()).join(TelegramInbox,
         TelegramInbox.id == Audit.event['request_id'].as_string()).where(
-        Audit.event['kind'].as_string() == CREATED, Audit.event['profile'].as_string() == bridge.profile,
+        Audit.event['kind'].as_string().in_([CREATED, CHANGED]), Audit.event['profile'].as_string() == bridge.profile,
         Audit.event['document']['category'].as_string() == 'reminder', TelegramInbox.state == 'NEEDS_PLANNING',
+        Audit.event['document']['status'].as_string() == 'active',
         cast(Audit.event['document']['due_at'].as_string(), DateTime(timezone=True)) <= now,
-        Audit.event['request_id'].as_string().not_in(already)).limit(MAX_RECORDS + 1)))
+        ~already, ~newer).limit(MAX_RECORDS + 1)))
     if len(due_ids) > MAX_RECORDS:
         raise Denied('personal_inbox_capacity')
     for r in records(bridge, session, due_ids).values():
@@ -362,10 +385,16 @@ def collect_reminders(bridge, session):
         if datetime.fromisoformat(r['due_at']) > now:
             continue
         text = f"Напоминание №{r['id'].rsplit(':', 1)[1]}: {r['title']}\nНазначено: {r['due_at']}"
-        delivery = bridge.enqueue(session, f"personal-reminder:{r['id']}", text)
+        schedule_version = generation(session, bridge.profile, r['id'])
+        if schedule_version > r['version']:
+            raise Denied('personal_reminder_schedule_invalid')
+        key = f"personal-reminder:{r['id']}"
+        if schedule_version > 1:
+            key += f':schedule:{schedule_version}'
+        delivery = bridge.enqueue(session, key, text)
         bridge.store.audit(session, REMINDER, 'system', profile=bridge.profile, request_id=r['id'],
             version=r['version'], document_hash=digest({k: r[k] for k in ('title', 'category', 'status', 'due_at')}),
-            delivery_id=delivery, due_at=r['due_at'])
+            delivery_id=delivery, due_at=r['due_at'], schedule_version=schedule_version)
         queued.append(delivery)
     return queued
 
