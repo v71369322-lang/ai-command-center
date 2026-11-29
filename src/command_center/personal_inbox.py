@@ -50,6 +50,10 @@ def parse(value):
     """Deliberately bounded phrases; no model calls or guessed dates/categories."""
     text = ' '.join(value.strip().split()).rstrip('.!?')
     low = text.lower()
+    from .personal_memory import parse as parse_memory
+    memory = parse_memory(text)
+    if memory:
+        return memory
     from .personal_review import parse as parse_review
     review = parse_review(text)
     if review:
@@ -259,6 +263,10 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     intent = parse(value)
     if intent is None:
         return False
+    if intent['action'] in {'memory_search', 'invalid_memory_search'}:
+        from .personal_memory import render as memory_render
+        bridge.finish(session, iid, memory_render(bridge, session, intent))
+        return True
     if intent['action'] == 'personal_review':
         from .personal_review import render as review_render
         bridge.finish(session, iid, review_render(bridge, session, intent['period']))
