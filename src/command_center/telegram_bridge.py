@@ -1175,6 +1175,31 @@ class TelegramBridge:
             self.store.check_audit(session)
             self.store.audit(session, 'telegram_callback_ack_result', 'system', ack_id=key, state=result)
 
+    def personal_reply_batch(self, updates, offset):
+        """Only authenticated personal text/read bursts may release replies early.
+
+        Inspect the entire fetched batch first: a late control, callback or
+        invalid update retains the existing controls-before-sends ordering.
+        This is delivery scheduling, never an admission or audit shortcut.
+        """
+        from .assistant_policy import assistant_only
+        if not assistant_only() or not updates:
+            return False
+        previous = offset - 1
+        for update in updates:
+            uid = update.get('update_id') if isinstance(update, dict) else None
+            if (type(uid) is not int or not previous <= uid < 2**53 or uid < offset
+                    or 'callback_query' in update):
+                return False
+            previous = uid
+            try:
+                _, intent = self.normalize(update)
+            except Denied:
+                return False
+            if intent['kind'] not in {'capture', 'calendar_agenda'}:
+                return False
+        return True
+
     def poll_once(self, timeout=0):
         self.guard()
         self.recover()
@@ -1194,6 +1219,8 @@ class TelegramBridge:
                                                  'allowed_updates': ['message', 'callback_query']})
         if not isinstance(updates, list) or len(updates) > 20:
             raise Denied('telegram_batch_invalid')
+        stream_replies = self.personal_reply_batch(updates, offset)
+        results = []
         previous = offset - 1
         for update in updates:
             uid = update.get('update_id') if isinstance(update, dict) else None
@@ -1219,10 +1246,13 @@ class TelegramBridge:
                     elif row.state == 'RECEIVED':
                         row.state = 'REJECTED'
                     self.store.audit(session, 'telegram_update_rejected', 'unauthenticated', update_id=uid)
+            if stream_replies and len(results) < 20:
+                result = self.deliver_one()
+                if result is not None:
+                    results.append(result)
         self.guard()
         self.collect_results()
-        results = []
-        for _ in range(20):
+        for _ in range(20 - len(results)):
             result = self.deliver_one()
             if result is None:
                 break

@@ -1,5 +1,17 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+29 November continuation: sourcebf622ca is INSTALLED (both VERIFIED), fresh
+read-only18:36UTC OPEN117/auditPASS/actual4/reserved0/uncertain0, same five pinned
+services/noOOM/restart0/voiceIDLE. Next local implementation: eligible assistant
+personal bursts release durable FIFO replies before later handler work; controls/
+callbacks retain old ordering, single poller/audit/20-delivery budget unchanged.
+Read-only backup-capacity inspection proposes exact rotation, never deletes/grants
+or changes256MiB quota. New code NOT INSTALLED, CI pending; Windows35passed/6Linux-
+only skipped, nine new PG protocol cases require CI. Actual capacity4.42MB still
+insufficient for a fresh dump; proposed three files20.54MB not deleted or newly
+PC-restored. Prior installation window expired; no new deployment/paid/provider call.
+[Current scope, verified baseline and next preparation](handoff/JARVIS_BURST_AND_BACKUP_CAPACITY_2026-11-29.md).
+
 29 November local Stage3: opt-in personal morning/evening/weekly content implemented
 on existing attention schedule/outbox, NOT INSTALLED/ACTIVATED. Default off; owner
 hour choice pending. Critical technical path retained; quiet/freshness/version

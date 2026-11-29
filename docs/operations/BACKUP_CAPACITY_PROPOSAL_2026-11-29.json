@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "status": "EXACT_ROTATION_PROPOSED",
+  "quota": 268435456,
+  "observed_used": 264012294,
+  "free_before": 4423162,
+  "archive_bytes_assumption": 7509762,
+  "fresh_archive_allowance_count": 3,
+  "growth_reserve_bytes": 2097152,
+  "required_free": 24626438,
+  "latest_preserved": "backup_8c03170097314c4fa83418a4fe398693.enc",
+  "current_bundle": "eb834ebd1bb05b84a0d3c26a7aee922c64b827294a48321e6632c833a12edfac",
+  "previous_bundle": "b0380e8707a1ddd9a3aeda53595fd10bbd7ab40978befdf5d950049ca1bcfbc8",
+  "protected_names": [
+    "backup_176f41f97c574a77be6df256c038016a.enc",
+    "backup_1a38d46584a245bf927c40399f353c29.enc",
+    "backup_2b3e34f8fab4439fa56eeaf4ceab75fd.enc",
+    "backup_4522e11e3ac245e18dbea7f1bdcfc844.enc",
+    "backup_4f24caca50f54528acfb67d52357f248.enc",
+    "backup_57f41c096a2f4e02b45363d130416918.enc",
+    "backup_63e731a7126a4b6eb541c598e62d6e13.enc",
+    "backup_663995995a404ea1bc8f700c4e774d6a.enc",
+    "backup_7122448426154819a8523f1dffe2c50a.enc",
+    "backup_8058d5f49dbe413ebb429c522f86bf11.enc",
+    "backup_8c03170097314c4fa83418a4fe398693.enc",
+    "backup_8fd24723caf041fd93f05477fb49f4ca.enc",
+    "backup_9b5919cf448b481d945924728787f1a8.enc",
+    "backup_c0fa8d95f800453dac0792806b66e874.enc",
+    "backup_cbf5789699a848558844295183b01c7d.enc"
+  ],
+  "eligible_count": 3,
+  "remove_exact_files": [
+    {
+      "name": "backup_645863509630449b8d3ccac0b9810d96.enc",
+      "size": 6823670,
+      "sha256": "a7cec4af29b24f08f62bebaca606a54da78be1d361e3dc612e96b5e4af018d84",
+      "bundle": "788296d4d3cadff54c384ebade21c2e6d6948ebd69b0779bb111b39412038ad9",
+      "created_at": "2026-11-28T14:52:20.455407+00:00",
+      "dump_sha256": "7522d652692e59f97732d6d92ce98e5824304bb916ad9f50a2c7c0f1ff247219"
+    },
+    {
+      "name": "backup_752a3a545654486cb856397bb6f5abdf.enc",
+      "size": 6854481,
+      "sha256": "2590d69112a255828034fd1c4d9cfe3c509b4c5c975d1eb86a56f159c9d9aaa7",
+      "bundle": "1781229ab1cdf4d4ed49b0e9e4b5426dfadb0d4ad4fce0f9a3ac8130785e813d",
+      "created_at": "2026-11-28T16:08:51.941529+00:00",
+      "dump_sha256": "ca9433cb5ab9ff282c3278ddbd3bebb9dbccf88a3be0c694ca0f28a5f0b5f4a3"
+    },
+    {
+      "name": "backup_3f20391c56be4d10a3ab3159fb7393c1.enc",
+      "size": 6866459,
+      "sha256": "1ceb9a3c8fc63b785c19da0a99368cfff176054aee512e581319567908669da6",
+      "bundle": "1781229ab1cdf4d4ed49b0e9e4b5426dfadb0d4ad4fce0f9a3ac8130785e813d",
+      "created_at": "2026-11-28T16:16:14.536384+00:00",
+      "dump_sha256": "5a1f966e5b1968c5b30c7a77c7d5fd285c74024e87ffc96c133ebabf1a2d50ad"
+    }
+  ],
+  "remove_bytes": 20544610,
+  "projected_free": 24967772,
+  "capacity_sufficient_after_proposal": true,
+  "file_deletions": 0,
+  "retention_authorized": false,
+  "deployment_authorized": false,
+  "pc_copies_or_restores_verified": false,
+  "read_only": true,
+  "operator_observed_at": "2026-11-29T18:43:54.993125+00:00",
+  "operator_module_sha256": "bbe76ab711069d981c496c4c46b6810f071ff134fbd68867291f5568341bfa43",
+  "installed_source_revision": "bf622ca14d95844cfe85b57eeb07154c0edc923f",
+  "new_code_installed": false,
+  "paid_calls": 0,
+  "calendar_calls": 0
+}
