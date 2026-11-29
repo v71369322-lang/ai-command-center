@@ -42,6 +42,34 @@ Google lock/read/error/epoch guards. They are synthetic tests, not live Telegram
 acoustic recognition, real Google permission or VPS acceptance. Local Docker
 daemon is unavailable; final source/merge-ref CI evidence will be recorded below.
 
+### Final verified evidence — 29November14:57UTC
+
+Draft PR133 remains open/unmerged, based on PR132/codex/personal-decision-log:
+https://github.com/v71369322-lang/ai-command-center/pull/133 .
+
+- Application HEAD7497329b4fbcb6c292f95c0f31a2982321b40223.
+- Basec94c852d98984604305c345b4ff75742c9ad5642.
+- PR merge-ref014d9ad6df4b3d4460b71c17aff474100a16cd7c.
+- Identical HEAD/merge tree2f8a8a05c0e9a5718e5f2f477d70ccd14d50e5d4.
+- CI46274180646 SUCCESS, both jobs success. Full suite3164passed/1skipped/1warning
+  in552.57s;10 new actual PostgreSQL cases and17 new offline cases included.
+- Infrastructure1014 and speech44 passed, overlapping the full suite. Local96
+  offline cases (new17 plus prior personal/decision/reminder cases) also overlap;
+  counts are not summed. Ruff/generated contracts/secret checks passed.
+- Locked security audit: zero Python/npm advisories, zero Bandit medium/high,
+  125 retained reviewed low findings. Scoped local Bandit had one unchanged
+  reviewed B110 in the existing approval acknowledgement handler, none new.
+- Source-pinned cloud images, actual encrypted isolated PostgreSQL restore,
+  restart/persistence, independent watchdog and runtime/permission gates PASS.
+  Legacy coding/mock publisher tests are regression checks; no live coding or
+  real publisher execution was enabled. Ubuntu prerequisite probes PASS.
+
+This is rootful synthetic cloud evidence, not live VPS/rootless/systemd/phone or
+real Google acceptance. No installed revision, production data, service, model,
+expense limit, access scope, Calendar event or reminder schedule changed.
+Evidence is committed on separate descendant codex/daily-focus-evidence, retaining
+the exact tested application HEAD and PR merge-ref. No extra docs PR or worktree.
+
 ## Route and remaining limits
 
 Stage3 now has bounded decision recall plus this daily overview, not complete
