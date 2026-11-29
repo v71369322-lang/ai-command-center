@@ -1,8 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
-29 November local Stage3: evening/weekly personal reviews implemented over existing
-validated task history, NOT INSTALLED. On-demand reads, no invented productivity,
-deadline, rollover, Calendar call or automatic notifications. Final CI pending.
+29 November local Stage3: source-linked lexical personal memory search implemented,
+NOT INSTALLED. Saved tasks/notes/ideas/reminders and decision reasons recalled with
+current project/type/status and source command; no generated answers, new service,
+model or paid call. Exact final CI pending.
+[Current recall scope and route](handoff/JARVIS_MEMORY_SEARCH_2026-11-29.md).
+
+29 November15:24UTC: evening/weekly personal reviews ready in Draft PR134/source
+0b9f619, NOT INSTALLED. CI46276247908 SUCCESS:3184passed/1skipped/1warning, including
+six new PG and14 new offline cases. Infra1014/speech44/local110 overlap. Identical
+head/merge treebcbd6144. On-demand reads over checked task history; no invented
+productivity/deadline, rollover, Calendar call, new notifications or paid operation.
 [Current review scope and continuation](handoff/JARVIS_PERIOD_REVIEW_2026-11-29.md).
 
 29 November14:57UTC: explicit personal task priorities and on-demand “Обзор дня”
