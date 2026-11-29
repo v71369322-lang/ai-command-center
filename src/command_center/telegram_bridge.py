@@ -487,6 +487,7 @@ class TelegramBridge:
                                    '«Обзор дня» покажет активные дела и календарь; '
                                    '«Итоги дня» и «Недельный обзор» покажут изменения задач. '
                                    'Найти сохранённое: «Найди в памяти: каталог». '
+                                   '«Мои брифинги» — расписание; «Предпросмотр утреннего брифинга» — пример. '
                                    '«Приоритет №123: высокий» изменит порядок дел. '
                                    'Сохранённые запросы: /requests; проекты: /projects. '
                                    'Фото и документы сохраняются как ссылки на оригиналы в Telegram; '
@@ -1049,6 +1050,9 @@ class TelegramBridge:
                 return None
             self.store.check_audit(session)
             from .assistant_policy import assistant_only
+            from .personal_briefings import delivery_allowed as briefing_allowed
+            if not briefing_allowed(self, session, row):
+                return {'id': row.id, 'state': row.state}
             if assistant_only():
                 from .personal_inbox import delivery_allowed
                 if not delivery_allowed(self, session, row):
