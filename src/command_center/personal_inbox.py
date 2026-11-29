@@ -50,6 +50,10 @@ def parse(value):
     """Deliberately bounded phrases; no model calls or guessed dates/categories."""
     text = ' '.join(value.strip().split()).rstrip('.!?')
     low = text.lower()
+    from .personal_briefings import parse as parse_briefing
+    briefing = parse_briefing(text)
+    if briefing:
+        return briefing
     from .personal_memory import parse as parse_memory
     memory = parse_memory(text)
     if memory:
@@ -263,6 +267,17 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     intent = parse(value)
     if intent is None:
         return False
+    if intent['action'] == 'briefing_status':
+        from .personal_briefings import status
+        bridge.finish(session, iid, status(bridge, session))
+        return True
+    if intent['action'] == 'briefing_preview':
+        from .personal_briefings import render as briefing_render
+        bridge.finish(session, iid, briefing_render(bridge, session, intent['mode']))
+        return True
+    if intent['action'] == 'briefing_change' and not intent['enabled']:
+        from .personal_briefings import change
+        return change(bridge, session, iid, intent)
     if intent['action'] in {'memory_search', 'invalid_memory_search'}:
         from .personal_memory import render as memory_render
         bridge.finish(session, iid, memory_render(bridge, session, intent))
@@ -285,6 +300,13 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     control = session.get(Control, 1)
     if control.halted or control.recovery:
         bridge.finish(session, iid, 'Изменение личных записей на паузе. Снять остановку: /resume.')
+        return True
+    if intent['action'] == 'briefing_change':
+        from .personal_briefings import change
+        return change(bridge, session, iid, intent)
+    if intent['action'] == 'invalid_briefing':
+        bridge.finish(session, iid, 'Брифинги не изменены. Например: '
+            '«Брифинги: утро 09:00, вечер 21:00, неделя вс 18:00». Времена должны различаться.')
         return True
     if intent['action'] in {'priority', 'invalid_priority'}:
         from .personal_focus import change

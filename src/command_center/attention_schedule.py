@@ -12,6 +12,7 @@ from .store import Denied, digest
 EVENT = 'owner_attention_schedule_changed'
 NOTICE = 'owner_attention_report_queued'
 SUPPRESSED = 'owner_attention_report_suppressed'
+PERSONAL_SUPPRESSED = 'owner_personal_briefing_suppressed'
 OBSERVED = 'owner_attention_observed'
 CRITICAL = 'owner_attention_critical_queued'
 MAX_CHANGES = 1000
@@ -72,6 +73,8 @@ def telegram_reply(session):
                    'доставлена' if health['state'] == 'confirmed' else
                    'критическое изменение отправлено' if item['outcome'] == 'critical' else
                    'подавлена как неизменная')
+        if item.get('reason', '').startswith('personal_'):
+            outcome = 'персональный выпуск пропущен или отменён'
         if health['state'] in {'uncertain', 'stalled'}:
             outcome = ('доставка застряла и требует проверки' if health['state'] == 'stalled'
                        else 'результат доставки неизвестен')
@@ -94,7 +97,7 @@ def activity(session, limit=5):
     if type(limit) is not int or not 1 <= limit <= MAX_ACTIVITY:
         raise Denied('attention_activity_limit_invalid')
     rows = session.scalars(select(Audit).where(
-        Audit.event['kind'].as_string().in_((NOTICE, SUPPRESSED, CRITICAL)),
+        Audit.event['kind'].as_string().in_((NOTICE, SUPPRESSED, CRITICAL, PERSONAL_SUPPRESSED)),
     ).order_by(Audit.sequence.desc()).limit(limit)).all()
     result = []
     for row in rows:
@@ -107,6 +110,7 @@ def activity(session, limit=5):
             raise Denied('attention_activity_history_invalid')
         delivery_state = None
         critical_bypass = False
+        reason = None
         outcome = 'suppressed'
         if event['kind'] in {NOTICE, CRITICAL}:
             delivery_id = event.get('delivery_id')
@@ -117,11 +121,23 @@ def activity(session, limit=5):
             outcome = 'critical' if event['kind'] == CRITICAL else 'queued'
             delivery_state = delivery.state
             critical_bypass = event.get('critical_quiet_bypass') is True
+            if delivery.state == 'CANCELLED' and event.get('personal_briefing'):
+                cancelled = session.scalar(select(Audit).where(
+                    Audit.event['kind'].as_string() == 'owner_personal_briefing_cancelled',
+                    Audit.event['delivery_id'].as_string() == delivery_id,
+                    Audit.event['profile'].as_string() == event.get('profile')).limit(1))
+                if cancelled:
+                    outcome, reason = 'suppressed', 'personal_cancelled'
+        elif event['kind'] == PERSONAL_SUPPRESSED:
+            reason = event.get('reason')
+            if reason not in {'personal_disabled', 'personal_not_due', 'personal_expired',
+                              'personal_stale', 'personal_stopped', 'personal_clock_invalid'}:
+                raise Denied('attention_activity_history_invalid')
         elif event.get('reason') != 'unchanged':
             raise Denied('attention_activity_history_invalid')
         result.append({'sequence': row.sequence, 'slot': slot, 'outcome': outcome,
                        'delivery_state': delivery_state, 'schedule_version': version,
-                       'critical_quiet_bypass': critical_bypass})
+                       'critical_quiet_bypass': critical_bypass, **({'reason': reason} if reason else {})})
     return result
 
 
@@ -186,28 +202,35 @@ def _observe(bridge, session, snapshot, now, schedule):
 def configure(store, role, document, expected_version, operation_id):
     if role != 'owner':
         raise Denied('owner_required')
+    with store.transaction() as session:
+        store.check_audit(session)
+        return configure_locked(store, session, role, document, expected_version, operation_id)
+
+
+def configure_locked(store, session, role, document, expected_version, operation_id):
+    """Caller holds Store.transaction and has checked the audit chain."""
+    if role != 'owner':
+        raise Denied('owner_required')
     document = _validate(document)
     if (type(expected_version) is not int or expected_version < 0 or expected_version > 1000
             or not isinstance(operation_id, str)
             or not re.fullmatch(r'[a-f0-9-]{36}', operation_id)):
         raise Denied('attention_schedule_request_invalid')
     fingerprint = digest({'schedule': document, 'expected_version': expected_version})
-    with store.transaction() as session:
-        store.check_audit(session)
-        rows = _events(session)
-        duplicate = next((row for row in rows if row.event.get('operation_id') == operation_id), None)
-        if duplicate:
-            if duplicate.event.get('input_hash') != fingerprint:
-                raise Denied('attention_schedule_idempotency_conflict')
-            return current(session)
-        state = current(session)
-        if state['version'] != expected_version:
-            raise Denied('attention_schedule_stale_version')
-        if len(rows) >= MAX_CHANGES:
-            raise Denied('attention_schedule_history_limit')
-        store.audit(session, EVENT, 'owner', version=expected_version + 1, schedule=document,
-                    schedule_hash=digest(document), operation_id=operation_id, input_hash=fingerprint)
-        return {'version': expected_version + 1, 'configured': True, **document}
+    rows = _events(session)
+    duplicate = next((row for row in rows if row.event.get('operation_id') == operation_id), None)
+    if duplicate:
+        if duplicate.event.get('input_hash') != fingerprint:
+            raise Denied('attention_schedule_idempotency_conflict')
+        return current(session)
+    state = current(session)
+    if state['version'] != expected_version:
+        raise Denied('attention_schedule_stale_version')
+    if len(rows) >= MAX_CHANGES:
+        raise Denied('attention_schedule_history_limit')
+    store.audit(session, EVENT, 'owner', version=expected_version + 1, schedule=document,
+                schedule_hash=digest(document), operation_id=operation_id, input_hash=fingerprint)
+    return {'version': expected_version + 1, 'configured': True, **document}
 
 
 def _quiet(value, start, end):
@@ -230,11 +253,11 @@ def collect(bridge, session):
         return proactive
     slot = now.date().isoformat() + 'T' + due[-1]
     existing = session.scalar(select(Audit).where(
-        Audit.event['kind'].as_string().in_((NOTICE, SUPPRESSED)),
+        Audit.event['kind'].as_string().in_((NOTICE, SUPPRESSED, PERSONAL_SUPPRESSED)),
         Audit.event['profile'].as_string() == bridge.profile,
         Audit.event['slot'].as_string() == slot).limit(1))
     if existing:
-        if existing.event['kind'] == SUPPRESSED:
+        if existing.event['kind'] in {SUPPRESSED, PERSONAL_SUPPRESSED}:
             return proactive
         delivery = existing.event.get('delivery_id')
         if not isinstance(delivery, str) or not re.fullmatch(r'[a-f0-9]{64}', delivery):
@@ -245,6 +268,18 @@ def collect(bridge, session):
         Audit.event['profile'].as_string() == bridge.profile,
     ).order_by(Audit.sequence.desc()).limit(1))
     summary_hash = snapshot['attention_hash']
+    personal = None
+    from .assistant_policy import assistant_only
+    if assistant_only() and not critical:
+        from .personal_briefings import selection, render as briefing_render
+        personal = selection(bridge, session, schedule, now, slot)
+        if personal is not None and personal['mode'] is None:
+            bridge.store.audit(session, PERSONAL_SUPPRESSED, 'system', profile=bridge.profile, slot=slot,
+                schedule_version=schedule['version'], summary_hash=summary_hash, reason=personal['reason'])
+            return proactive
+        if personal is not None:
+            content = briefing_render(bridge, session, personal['mode'])
+            summary_hash = digest({'mode': personal['mode'], 'version': personal['version'], 'text': content})
     if (latest and latest.event.get('summary_hash') == summary_hash
             and latest.event.get('schedule_version') == schedule['version']):
         bridge.store.audit(session, SUPPRESSED, 'system', profile=bridge.profile, slot=slot,
@@ -255,10 +290,16 @@ def collect(bridge, session):
     heading = 'Критическая сводка AI Commander' if critical else 'Сводка AI Commander'
     text = (heading + '\n' + ('\n'.join(lines) if lines else 'Пунктов, требующих внимания, нет.')
             + '\n\nПросмотр ничего не запускает. Откройте центр для подробностей.')
+    if personal is not None:
+        text = content
     key = 'attention:' + slot + ':' + digest(snapshot)
+    if personal is not None:
+        key = 'attention-personal:' + slot + ':' + summary_hash
     delivery = bridge.enqueue(session, key, text)
     bridge.store.audit(session, NOTICE, 'system', profile=bridge.profile, slot=slot,
                        delivery_id=delivery, schedule_version=schedule['version'],
                        summary_hash=summary_hash, critical_quiet_bypass=bool(
-                           critical and _quiet(clock, schedule['quiet_start'], schedule['quiet_end'])))
+                           critical and _quiet(clock, schedule['quiet_start'], schedule['quiet_end'])),
+                       **({'personal_briefing': personal['mode'], 'briefing_version': personal['version']}
+                          if personal is not None else {}))
     return delivery

@@ -55,7 +55,7 @@ export function AttentionCenter({request}:{request:Request}){
   {view&&<>{view.highest_level&&<p><strong>Высший приоритет:</strong> {view.highest_level==='critical'?'критический':view.highest_level==='warning'?'требует внимания':'информационный'}.</p>}
    {view.items.length?<ul>{view.items.map(item=><li key={item.code} data-level={item.level}><strong>{item.count}</strong> · {item.label} · <a href={'#'+item.target}>Открыть раздел</a></li>)}</ul>:<p>Пунктов, требующих внимания, сейчас нет.</p>}
    {view.reminder_activity.length>0&&<><h3>Последние сводки</h3><ul>{view.reminder_activity.map(item=><li key={item.sequence}>
-    {item.slot}: {item.delivery_state==='UNCERTAIN'?'доставка не подтверждена':item.outcome==='suppressed'?'без повтора — состояние не изменилось':item.outcome==='critical'?'критическое изменение поставлено в доставку':'поставлена в доставку'}
+    {item.slot}: {item.delivery_state==='UNCERTAIN'?'доставка не подтверждена':item.outcome==='suppressed'?'сводка пропущена по правилам доставки':item.outcome==='critical'?'критическое изменение поставлено в доставку':'поставлена в доставку'}
     {item.critical_quiet_bypass?' · критическое уведомление в тихие часы':''}</li>)}</ul></>}
    {view.reminder_delivery_health.action_required&&<p role="alert">Доставка последнего Telegram-напоминания не подтверждена и требует проверки. <a href="#reminders-heading">Открыть напоминания</a></p>}
    <p>{view.reminder_schedule_state==='active'?'Telegram-напоминания включены по сохранённому расписанию.':view.reminder_schedule_state==='disabled'?'Расписание Telegram сохранено, но напоминания выключены.':'Расписание Telegram-напоминаний ещё не настроено.'} AI-планирование запросов ещё не подключено.</p>

@@ -31,7 +31,8 @@ commands or grants. No state, deadline, Calendar or notification mutation.
 
 Up to five complete saved texts with current category/status/project, assigned
 reminder time when present, and source number plus /request command. Matching is
-over saved titles, not a date query over schedule fields. Canonical Telegram wire budget includes the final
+over saved titles, not a date query over schedule fields. Canonical Telegram wire
+budget includes the final
 footer; fewer complete entries are shown when necessary. Negation and reasons
 are not cut to manufacture an answer. Counts and scope are explicit; no match
 suggests changing the query, not that the owner has no memories or made no progress.
@@ -43,10 +44,38 @@ cross-document semantic summaries are not part of this slice.
 Local parser/ranking/transport cases, scoped static checks and existing personal
 regressions run before commit. Eight PG cases cover decision reason/source
 readback, replay/new bridge, halt/recovery, archive/restore/profile authorization,
-current project/type/status/reminder time, query-as-data and corrupted source binding. All
+current project/type/status/reminder time, query-as-data and corrupted source
+binding. All
 fixtures are public/synthetic; no private voice/business text in Git or tests.
-Local Docker remains unavailable; final exact HEAD/merge-ref CI follows after
-verification. Cloud tests do not establish live VPS/phone/Google acceptance.
+Local Docker remains unavailable; final exact HEAD/merge-ref CI follows below.
+Cloud tests do not establish live VPS/phone/Google acceptance.
+
+## Final verified evidence — 29November15:57UTC
+
+Draft PR135 remains open/unmerged, based on PR134/codex/personal-period-review:
+https://github.com/v71369322-lang/ai-command-center/pull/135 .
+
+- Application HEAD3fe634fc17692bfc26fa13427c864547e4d302e8.
+- Base0b9f6193b201116a10f02a319a339875397a987a.
+- Merge-ref889d964cc0b28f09ca32e3d02ca29d10297716a8.
+- Identical HEAD/merge tree6bfc63fc139a22799fe9e34d37a7da4a847bd3b9.
+- Final CI46279644651 SUCCESS, both jobs success. Full suite3214passed/1skipped/
+  1warning in583.02s, including eight actual PG and22 new offline cases.
+- Infrastructure1014, speech44 and local132 offline cases passed and overlap
+  the full suite; counts are not summed. Earlier source5828093/run46279366048
+  was superseded by assigned-reminder-time support and is not final evidence.
+- Ruff/generated contracts/secret checks and scoped new-module Bandit PASS.
+  Full locked audits:0 Python/npm advisories,0 medium/high Bandit,125 retained
+  reviewed low findings; no checks were disabled.
+- Source-pinned cloud builds, encrypted backup into distinct networkless PG,
+  restart/persistence, independent watchdog, runtime/permission gates and Ubuntu
+  prerequisite probes PASS. Legacy coding/mock publisher tests are regression
+  checks, not activation of autonomous coding or real publishing.
+
+Final documentation is a separate descendant codex/memory-search-evidence branch,
+retaining the tested application HEAD/merge-ref. No extra docs PR or worktree.
+This is rootful/synthetic cloud evidence, not live VPS/rootless/systemd/phone/
+real Google acceptance. Production source, controls, data and services unchanged.
 
 Stage3 now has decision recall, personal priorities/day overview, period reviews
 and bounded lexical memory retrieval in code. Semantic context selection and

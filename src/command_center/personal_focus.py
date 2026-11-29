@@ -91,7 +91,7 @@ def fits(bridge, value, limit=7900):
     return len(canonical({'chat_id': bridge.owner, 'text': value}).encode()) <= limit
 
 
-def render(bridge, session, calendar_text):
+def render(bridge, session, calendar_text, *, heading='Обзор дня'):
     from .attention_schedule import current
     from .personal_inbox import records
     from .project_inbox import history, PROJECTS
@@ -104,7 +104,7 @@ def render(bridge, session, calendar_text):
     assigned, _ = history(session)
     labels = dict(PROJECTS)
     counts = Counter(r['status'] for r in items.values() if r['category'] == 'task')
-    text = (f'Обзор дня · {today:%d.%m.%Y} · {zone_name}\n'
+    text = (f'{heading} · {today:%d.%m.%Y} · {zone_name}\n'
         f"Активных дел: {counts['active']}; отложено: {counts['deferred']}; "
         f"делегировано: {counts['delegated']}; ожидание: {counts['waiting']}; блокировано: {counts['blocked']}.\n"
         'До трёх активных дел: ваш приоритет, затем порядок сохранения. Это выборка, не обещание выполнить всё сегодня.\n')
