@@ -68,11 +68,40 @@ Local parser/freshness/DST and existing personal regressions run before commit;
 shared schedule/outbox, replay/restart, weekday/expiry, disabled/stale/stopped
 pre-send cancellation, critical preservation, timezone/quiet safeguards, owner
 isolation, real mock-sender admission, uncertain no-retry and corrupt profile.
-Final exact CI evidence will follow. Mock Telegram/rootful cloud tests are not
+Final exact CI evidence follows. Mock Telegram/rootful cloud tests are not
 live VPS/rootless/systemd/phone/Calendar acceptance. No private business audio or
 transcripts are committed. Docker Desktop Linux engine pipe is absent locally;
 real PG/container verification relies on final CI. Before activation verify the
 existing owner zone matches the separately chosen Moscow hours; no implicit zone change.
+
+## Final verification — 29November16:48UTC
+
+Draft PR136 remains open/unmerged, based on PR135/codex/personal-memory-search:
+https://github.com/v71369322-lang/ai-command-center/pull/136 .
+
+- Application HEADbf622ca14d95844cfe85b57eeb07154c0edc923f.
+- Base3fe634fc17692bfc26fa13427c864547e4d302e8.
+- Merge-refdfe3e6041af719f207b146dd4481ab0774fa21e7.
+- Identical HEAD/merge tree50a7ca681247004abfb7503f358b4848dfc9bc53.
+- CI46284397204 SUCCESS, both jobs success. Full suite3250passed/1skipped/
+  2warnings in575.61s, including14 actual PG and22 new offline cases.
+- Infra1014/speech44/local154 passed and overlap the full suite, not summed.
+  Earlier sourceee8c38c/run46283455614 was superseded by the truthful web-label
+  correction and is not final evidence. npm is absent from the local PATH;
+  actual web build/mobile browser verification passed in final CI.
+- Ruff/generated contracts/secret checks and scoped Bandit PASS. Full locked
+  audits0 Python/npm advisories,0 medium/high Bandit,125 retained reviewed low.
+  The two retained warnings concern Starlette testclient/httpx deprecation and
+  an existing Pydantic alias warning in password tests; no checks were disabled.
+- Source-pinned cloud images, encrypted backup into distinct networkless PG,
+  restart/persistence, independent watchdog, runtime/permission gates and Ubuntu
+  prerequisite probes PASS. Legacy coding/mock publisher tests are regression
+  checks, not activation of an autonomous developer or real publishing.
+
+Evidence is a separate descendant codex/briefing-schedule-evidence branch;
+tested application HEAD/merge-ref remain fixed. No extra docs PR or worktree.
+Rootful/synthetic evidence does not establish live VPS/rootless/systemd/phone/
+real Calendar acceptance. No live schedule, source, controls, data or services changed.
 
 Hour selection remains pending; no live command/configuration is sent. A future
 combined release needs fresh exact VPS reconciliation/preparation/approval and

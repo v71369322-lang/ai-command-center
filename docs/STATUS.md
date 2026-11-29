@@ -1,10 +1,12 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
-29 November local Stage3: opt-in personal morning/evening/weekly content implemented
-on existing attention schedule/outbox, NOT INSTALLED/ACTIVATED. Default off; owner
-hour choice pending. Critical technical path retained; quiet/freshness/version
-and pre-send cancellation guards added. No new services, Calendar or paid calls.
-Exact final CI pending. [Scope and activation boundaries](handoff/JARVIS_PERSONAL_BRIEFINGS_2026-11-29.md).
+29 November16:48UTC: opt-in personal briefings ready in Draft PR136/sourcebf622ca,
+NOT INSTALLED/ACTIVATED; owner hours pending. CI46284397204 SUCCESS:3250passed/
+1skipped/2warnings, including14 new PG/22 new offline cases. Infra1014/speech44/
+local154 overlap. Identical head/merge tree50a7ca68. Existing schedule/outbox and
+critical path retained; quiet/freshness/version/pre-send cancellation tested.
+No new service, Calendar or paid call; production untouched.
+[Scope and activation boundaries](handoff/JARVIS_PERSONAL_BRIEFINGS_2026-11-29.md).
 
 29 November15:57UTC: source-linked lexical personal memory search ready in Draft
 PR135/source3fe634f, NOT INSTALLED. CI46279644651 SUCCESS:3214passed/1skipped/1warning;
