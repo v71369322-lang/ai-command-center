@@ -12,10 +12,10 @@ request131179376. Raw transcript remains exact and retrievable. Five operator-
 assisted ordinary task records created and verified by real Bot API receipts,
 list UI and read-only audit reconstruction20:41:46UTC:
 
--131179377: vanilla-sugar;
--131179378 and131179379: lnauto;
--131179380: unassigned, because the technical branch's project is not established;
--131179381: capital-lab.
+- 131179377: vanilla-sugar;
+- 131179378 and131179379: lnauto;
+- 131179380: unassigned, because the technical branch's project is not established;
+- 131179381: capital-lab.
 
 All active/version1, one creation each, no F1 task, and each title references the
 original request131179376. These are Codex-assisted records, NOT autonomous
@@ -54,11 +54,12 @@ reason or creating an oversized failed send. Up to five recent entries per reply
 The source and older entries remain stored. No source content is used as execution
 authority; even an action described inside a decision remains a note only.
 
-Local15 parser cases, Ruff, scoped Bandit and generated contracts PASS. Eight new
-PostgreSQL cases included for CI: durable source/reason/replay/new reader,
+Local15 new parser cases plus64 existing personal/reminder parser cases PASS
+(79 total, included in the full suite). Ruff, scoped Bandit and contracts PASS.
+Eight new real PostgreSQL cases PASS in final CI: durable source/reason/replay/new reader,
 timezone date, halt/recovery, archive/restore/reclassification, owner isolation,
 forged reason refusal, transport budget and confirmed mock-voice provenance.
-Docker daemon unavailable locally; real PG/container verification awaits final CI.
+Docker daemon unavailable locally; actual PG/container checks passed in CI below.
 Mock voice/HTTP is not real acoustic recognition or Telegram acceptance.
 
 Branch depends on PR131/codex/personal-reminder-reschedule, preserving its unmerged
@@ -66,7 +67,28 @@ implementation/evidence chain. No worktree, merge, new deployment, model activat
 download, new Calendar scope/write or paid call. Installation/retention windows
 are expired and not reused. Latest backup quota6,572,039B remains a fresh-release
 capacity blocker, not permission to delete more archives or increase quota.
-Final application/merge pins and CI will be recorded after verification.
+Final application/merge pins and CI are recorded below.
+
+## Final verification —28NovemberUTC/29NovemberMoscow
+
+Draft PR132: https://github.com/v71369322-lang/ai-command-center/pull/132
+Final application HEADc94c852d98984604305c345b4ff75742c9ad5642;
+base PR131/codex/personal-reminder-reschedule2a86557b02d81e59ec23993eafe51b0ce0f30800;
+merge-ref0682567cd87b1c47a06e29eb0045e991715a86f4.
+Identical head/merge tree dcb452e97db185f4ea5a4abc8ea632c9b9ec8d2f.
+CI46188242456 SUCCESS, both jobs complete. Full suite3137passed/1skipped/1warning
+in746.35s; infra1014passed and speech44passed overlap, not summed. Eight new real
+PG cases and15 new unit cases are included, not additional independent totals.
+The final clean-source container check explicitly passed for the merge-ref above.
+Dependency/static-security, source-pinned builds, restart/persistence, isolated
+encrypted restore/audit anchors and Ubuntu prerequisites PASS. Cloud rootful tests
+do not establish VPS/rootless/systemd/phone/live-provider acceptance for Decision Log.
+No check disabled, no mock transcription promoted into an acoustic-quality claim.
+
+Application HEAD remains unchanged; this evidence is on a separate descendant
+branch. NOT INSTALLED. No server package or deployment approved by this local
+feature work. A later install requires fresh exact preparation, backup-capacity
+reconciliation and owner approval; do not reuse PR131's expired window.
 
 ## Route forward
 
