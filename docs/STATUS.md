@@ -1,8 +1,11 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
-29 November local Stage3: explicit personal task priorities and on-demand “Обзор
-дня” implemented, NOT INSTALLED. Existing personal records/Google read/audit only;
-no new scheduling, guessed deadlines, model or execution authority. Final CI pending.
+29 November14:57UTC: explicit personal task priorities and on-demand “Обзор дня”
+ready in Draft PR133/source7497329, NOT INSTALLED. CI46274180646 SUCCESS:
+3164passed/1skipped/1warning, including10 new PG and17 new offline cases;96 local
+unit cases overlap. Infra1014/speech44 overlap. Identical head/merge tree2f8a8a05.
+Existing personal records/Google read/audit only; no new scheduling, guessed
+deadlines, model, schema, service or execution authority. No VPS or paid calls.
 [Scope, verification and route](handoff/JARVIS_DAILY_FOCUS_2026-11-29.md).
 
 28 November21:08UTC /29November00:08Moscow: first bounded Stage3 memory capability
