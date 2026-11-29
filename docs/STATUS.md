@@ -1,5 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+29 November19:08UTC: PR137/sourceece8924 PREPARED NOT INSTALLED/NO DELETION.
+CI46297050815 SUCCESS:3300passed/1skipped/2warnings;50new cases included, infra1014/
+speech44/local35 overlap. Identical head/merge tree846f36d6. Stock inspected exact
+candidate55a0025c/preparationaebf2c97; encrypted PC package independently verified,
+same model/Calendar keys/capabilities. Three proposed archives20.54MB have new
+PC decrypt/full isolated restore PASS; none removed. Live bf622ca/eb834ebd both
+VERIFIED, same five IDs/images/starts/noOOM/restart0; OPEN117/auditPASS/actual4/
+reserved0/uncertain0/voiceIDLE. Briefings off; no new paid/provider call. Exact
+new installation/three-file rotation approval required; old windows not reused.
+[Reviewable package, exact files and safe installation/acceptance plan](handoff/JARVIS_BURST_AND_BACKUP_CAPACITY_2026-11-29.md).
+
 29 November continuation: sourcebf622ca is INSTALLED (both VERIFIED), fresh
 read-only18:36UTC OPEN117/auditPASS/actual4/reserved0/uncertain0, same five pinned
 services/noOOM/restart0/voiceIDLE. Next local implementation: eligible assistant
