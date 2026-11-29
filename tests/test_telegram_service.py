@@ -392,6 +392,127 @@ def test_inbound_batch_controls_precede_potentially_slow_replies(configured, sto
         client.close()
 
 
+def test_personal_burst_replies_before_next_handler_without_new_sender(configured, store, monkeypatch):
+    monkeypatch.setenv('F1_ASSISTANT_ONLY', '1')
+    fake, order = FakeBot(), []
+    fake.updates = [update(1, 'Заметка: первая'), update(2, 'Заметка: вторая')]
+    client = client_for(configured, fake)
+    service = TelegramService(store, client)
+    receive = service.bridge.receive
+
+    def observe(value):
+        order.append(value['update_id'])
+        if value['update_id'] == 2:
+            assert len(fake.sent) == 1, 'first durable reply must precede later handler work'
+        return receive(value)
+
+    monkeypatch.setattr(service.bridge, 'receive', observe)
+    fake.after = lambda method: order.append('reply') if method == 'sendMessage' else None
+    try:
+        service.run(max_cycles=1)
+        assert order == [1, 'reply', 2, 'reply']
+        service.run(max_cycles=1)
+        assert len(fake.sent) == 2 and store.snapshot()['tasks'] == []
+        with store.transaction() as session:
+            store.check_audit(session)
+    finally:
+        client.close()
+
+
+@pytest.mark.parametrize('last', ['/stop', '/resume', '/archive_request 1'])
+def test_personal_burst_with_late_control_keeps_all_controls_before_sends(configured, store, monkeypatch, last):
+    monkeypatch.setenv('F1_ASSISTANT_ONLY', '1')
+    fake, order = FakeBot(), []
+    fake.updates = [update(1, 'Заметка: публичная проверка'), update(2, last)]
+    client = client_for(configured, fake)
+    service = TelegramService(store, client)
+    receive = service.bridge.receive
+
+    def observe(value):
+        order.append(value['update_id'])
+        return receive(value)
+
+    monkeypatch.setattr(service.bridge, 'receive', observe)
+    fake.after = lambda method: order.append('reply') if method == 'sendMessage' else None
+    try:
+        service.run(max_cycles=1)
+        assert order[:2] == [1, 2] and 'reply' not in order[:2]
+        if last == '/stop':
+            assert store.snapshot()['halted'] is True
+    finally:
+        client.close()
+
+
+def test_personal_burst_keeps_twenty_delivery_budget_with_existing_backlog(configured, store, monkeypatch):
+    monkeypatch.setenv('F1_ASSISTANT_ONLY', '1')
+    fake = FakeBot()
+    client = client_for(configured, fake)
+    service = TelegramService(store, client)
+    try:
+        for uid in range(1, 4):
+            service.bridge.receive(update(uid, f'Заметка: сохранена {uid}'))
+        fake.updates = [update(uid, f'Заметка: новая {uid}') for uid in range(4, 24)]
+        service.run(max_cycles=1)
+        assert len(fake.sent) == 20
+        service.run(max_cycles=1)
+        assert len(fake.sent) == 23 and len({x['text'] for x in fake.sent}) == 23
+    finally:
+        client.close()
+
+
+@pytest.mark.parametrize('interruption', ['stop', 'leadership', 'revocation'])
+def test_personal_stream_stops_after_first_send_on_guard_loss(configured, store, monkeypatch, interruption):
+    monkeypatch.setenv('F1_ASSISTANT_ONLY', '1')
+    fake = FakeBot()
+    fake.updates = [update(1, 'Заметка: первая'), update(2, 'Заметка: вторая')]
+    client = client_for(configured, fake)
+    service, stop = TelegramService(store, client), threading.Event()
+    path, config = configured
+
+    def interrupt(method):
+        if method == 'sendMessage':
+            if interruption == 'stop':
+                stop.set()
+            elif interruption == 'leadership':
+                service._leader.invalidate()
+            else:
+                path.write_text(config.model_copy(update={'mode': 'disabled'}).model_dump_json())
+
+    fake.after = interrupt
+    try:
+        if interruption == 'stop':
+            assert service.run(stop, max_cycles=1)['completed_cycles'] == 0
+        else:
+            with pytest.raises(Denied, match='leadership_lost|revoked'):
+                service.run(stop, max_cycles=1)
+        assert len(fake.sent) == 1
+    finally:
+        client.close()
+
+
+def test_personal_stream_never_retries_an_uncertain_send(configured, store, monkeypatch):
+    monkeypatch.setenv('F1_ASSISTANT_ONLY', '1')
+    fake = FakeBot()
+    fake.updates = [update(1, 'Заметка: первая'), update(2, 'Заметка: вторая')]
+
+    def lose(request):
+        result = fake(request)
+        if request.url.path.endswith('/sendMessage'):
+            raise httpx.ReadTimeout('public fixture response loss')
+        return result
+
+    client = client_for(configured, lose)
+    try:
+        service = TelegramService(store, client)
+        service.run(max_cycles=1)
+        service.run(max_cycles=1)
+        assert len(fake.sent) == 2
+        with store.transaction() as session:
+            assert len(session.scalars(select(TelegramDelivery).where(TelegramDelivery.state == 'UNCERTAIN')).all()) == 2
+    finally:
+        client.close()
+
+
 @pytest.mark.parametrize('saved', [0, 19, 20, 21])
 def test_recovered_and_new_replies_share_one_bounded_cycle_budget(configured, store, saved):
     fake = FakeBot()

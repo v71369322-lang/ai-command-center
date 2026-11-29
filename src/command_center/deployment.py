@@ -24,6 +24,7 @@ from psycopg import sql
 from .deployment_profile import PROJECT, SECRETS, services, atomic_json, checksum, render, validate_manifest, validate_profile
 from .local_docker import environment
 from .recovery import seal, unseal
+from .backup_capacity import BACKUP_QUOTA
 from .runtime_ledger import RuntimeLedger
 
 
@@ -327,7 +328,7 @@ class Deployment:
         archive = seal(json.dumps(payload).encode() + b'\n' + dump, key)
         directory = self.root / 'backups'
         directory.mkdir(mode=0o700, exist_ok=True)
-        if (sum(p.stat().st_size for p in directory.iterdir() if p.is_file()) + len(archive) > 256 * 1024 * 1024
+        if (sum(p.stat().st_size for p in directory.iterdir() if p.is_file()) + len(archive) > BACKUP_QUOTA
                 or shutil.disk_usage(directory).free < 1024 * 1024 * 1024):
             raise ValueError('backup_quota_or_disk_reserve')
         path = directory / ('backup_' + uuid4().hex + '.enc')
@@ -610,7 +611,7 @@ class Deployment:
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=['init-state', 'prepare', 'inspect', 'boot', 'install', 'update', 'rollback', 'backup', 'backup-status', 'verify-backup', 'restore-check', 'postcheck'])
+    parser.add_argument('action', choices=['init-state', 'prepare', 'inspect', 'boot', 'install', 'update', 'rollback', 'backup', 'backup-status', 'backup-capacity', 'verify-backup', 'restore-check', 'postcheck'])
     parser.add_argument('--bundle')
     parser.add_argument('--active-state')
     parser.add_argument('--source', default='.')
@@ -619,6 +620,8 @@ def main():
     parser.add_argument('--execution-uid', type=int)
     parser.add_argument('--approved-bundle')
     parser.add_argument('--backup-file')
+    parser.add_argument('--archive-bytes', type=int)
+    parser.add_argument('--reserve-copies', type=int, choices=(1, 2, 3), default=3)
     parser.add_argument('--owner-password-origin')
     parser.add_argument('--password-loopback-http', action='store_true')
     parser.add_argument('--telegram-connection-digest')
@@ -630,6 +633,8 @@ def main():
     parser.add_argument('--planning-key-directory')
     parser.add_argument('--assistant-only', action='store_true')
     args = parser.parse_args()
+    if args.action != 'backup-capacity' and (args.archive_bytes is not None or args.reserve_copies != 3):
+        parser.error('capacity assumptions only apply to backup-capacity')
     if args.assistant_only and args.action != 'prepare':
         parser.error('assistant-only only applies to prepare')
     if args.action != 'prepare' and (args.planning_profile_directory is not None or args.planning_key_directory is not None):
@@ -642,7 +647,7 @@ def main():
         print('Private synthetic state initialized; no external credentials generated or displayed.')
         return
     if args.active_state:
-        if args.action not in {'boot', 'backup', 'backup-status'} or args.bundle:
+        if args.action not in {'boot', 'backup', 'backup-status', 'backup-capacity'} or args.bundle:
             parser.error('active-state only selects a verified boot/backup release')
         state_path = Path(args.active_state) / 'deployment.json'
         if state_path.is_symlink() or state_path.stat().st_uid != os.getuid() or state_path.stat().st_mode & 0o077:
@@ -670,7 +675,10 @@ def main():
                              or checksum(bundle) != state['bundle']):
         raise ValueError('active_state_release_mismatch')
     deployment = Deployment(bundle, args.bundle)
-    if args.action == 'inspect':
+    if args.action == 'backup-capacity':
+        from .backup_capacity import inspect as inspect_capacity
+        print(json.dumps(inspect_capacity(deployment, args.archive_bytes, args.reserve_copies)))
+    elif args.action == 'inspect':
         print(json.dumps({'bundle_digest': checksum(bundle), 'revision': bundle['manifest']['revision'],
                           'changes_host': False, 'go_live': False}))
     elif args.action in {'install', 'update', 'rollback'}:
