@@ -1,5 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+29 November17:24UTC: combined PR132–136/sourcebf622ca SERVER PACKAGE PREPARED,
+NOT INSTALLED; NO ARCHIVE DELETED. Candidateeb834ebd/preparation4909bbc5 stock
+inspected, encrypted protected-PC package independently verified. Existing2a86557/
+both journals VERIFIED, same five IDs/starts/images/noOOM/restart0. Audit/OPEN113/
+actual4/reserved0/uncertain0 unchanged, fresh Telegram/voiceIDLE. All18 server DB
+archives and78 PC copies verified; three exact proposed files fully isolated-
+restored. Proposed20343132B rotation, NONE DELETED; free6572039B still insufficient
+for a fresh dump. Briefing hours unchosen/off. New exact installation/retention
+approval required, previous windows not reused. No merge/paid/Calendar calls.
+[Exact reviewable package, three-file list and acceptance/recovery plan](handoff/JARVIS_STAGE3_RELEASE_PREPARED_2026-11-29.md).
+
 29 November16:48UTC: opt-in personal briefings ready in Draft PR136/sourcebf622ca,
 NOT INSTALLED/ACTIVATED; owner hours pending. CI46284397204 SUCCESS:3250passed/
 1skipped/2warnings, including14 new PG/22 new offline cases. Infra1014/speech44/
