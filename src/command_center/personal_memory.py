@@ -70,7 +70,10 @@ def render(bridge, session, intent):
         number = item['id'].rsplit(':', 1)[1]
         label = labels.get(assigned.get(item['id'], {}).get('project_id'), 'Не распределён')
         entry = (f"\n№{number} · {LABELS[item['category']]} · {STATES[item['status']]} · {label}\n"
-                 + item['title'] + f'\nИсходная запись: /request {number}\n')
+                 + item['title'])
+        if item.get('due_at'):
+            entry += '\nВремя напоминания: ' + item['due_at']
+        entry += f'\nИсходная запись: /request {number}\n'
         # Full saved text, including reasons/negation; choose fewer complete records.
         if not fits(bridge, text + entry + footer(shown + 1), 8000):
             break

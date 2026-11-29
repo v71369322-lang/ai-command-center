@@ -29,8 +29,9 @@ unchecked intake. A replay returns the durable existing response; stop/recovery
 allows ordinary owner recall. Search text and saved content remain data, never
 commands or grants. No state, deadline, Calendar or notification mutation.
 
-Up to five complete saved texts with current category/status/project and source
-number plus /request command. Canonical Telegram wire budget includes the final
+Up to five complete saved texts with current category/status/project, assigned
+reminder time when present, and source number plus /request command. Matching is
+over saved titles, not a date query over schedule fields. Canonical Telegram wire budget includes the final
 footer; fewer complete entries are shown when necessary. Negation and reasons
 are not cut to manufacture an answer. Counts and scope are explicit; no match
 suggests changing the query, not that the owner has no memories or made no progress.
@@ -40,9 +41,9 @@ cross-document semantic summaries are not part of this slice.
 ## Verification and continuation
 
 Local parser/ranking/transport cases, scoped static checks and existing personal
-regressions run before commit. Seven PG cases cover decision reason/source
+regressions run before commit. Eight PG cases cover decision reason/source
 readback, replay/new bridge, halt/recovery, archive/restore/profile authorization,
-current project/type/status, query-as-data and corrupted source binding. All
+current project/type/status/reminder time, query-as-data and corrupted source binding. All
 fixtures are public/synthetic; no private voice/business text in Git or tests.
 Local Docker remains unavailable; final exact HEAD/merge-ref CI follows after
 verification. Cloud tests do not establish live VPS/phone/Google acceptance.

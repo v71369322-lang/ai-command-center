@@ -56,10 +56,12 @@ def test_case_yo_and_current_project_filter():
 
 
 @pytest.mark.parametrize('symbol', ['я', '😀'])
-def test_whole_matches_and_footer_fit_wire(monkeypatch, symbol):
+@pytest.mark.parametrize('category', ['note', 'reminder'])
+def test_whole_matches_and_footer_fit_wire(monkeypatch, symbol, category):
     from command_center import personal_inbox, project_inbox
     items = {'test:'+str(n): {'id': 'test:'+str(n), 'title': 'каталог '+symbol*480,
-        'category': 'note', 'status': 'active'} for n in range(8)}
+        'category': category, 'status': 'active',
+        'due_at': '2026-11-30T11:00:00+03:00' if category == 'reminder' else None} for n in range(8)}
     bridge = SimpleNamespace(owner=OWNER)
     monkeypatch.setattr(personal_inbox, 'records', lambda *_: items)
     monkeypatch.setattr(project_inbox, 'history', lambda *_: ({}, None))
@@ -67,6 +69,7 @@ def test_whole_matches_and_footer_fit_wire(monkeypatch, symbol):
     assert len(canonical({'chat_id': OWNER, 'text': shown}).encode()) <= 8192
     assert items['test:7']['title'] in shown and '/request 7' in shown
     assert 'Найдено 8, показано' in shown
+    assert ('2026-11-30T11:00:00+03:00' in shown) == (category == 'reminder')
 
 
 def test_integration_recall_preserves_decision_reason_source_replay_and_authority(personal, store):
@@ -144,3 +147,16 @@ def test_integration_changed_source_binding_is_not_used_for_recall(personal, sto
     with store.transaction() as tx:
         with pytest.raises(Denied, match='personal_inbox_source_changed'):
             render(bridge, tx, {'action': 'memory_search', 'query': 'каталог', 'project_id': 'all'})
+
+
+def test_integration_recalled_reminder_keeps_its_assigned_time(personal, store):
+    from test_personal_inbox import schedule
+    bridge, _ = personal
+    schedule(store)
+    response(bridge, message(1, 'Напомни завтра в 11:00 Проверить каталог'))
+    with store.transaction() as tx:
+        saved = records(bridge, tx)[bridge.profile+':1']
+    shown = response(bridge, message(2, 'Найди в памяти: каталог'))
+    assert saved['due_at'] in shown and 'Время напоминания' in shown
+    with store.transaction() as tx:
+        assert records(bridge, tx)[bridge.profile+':1'] == saved
