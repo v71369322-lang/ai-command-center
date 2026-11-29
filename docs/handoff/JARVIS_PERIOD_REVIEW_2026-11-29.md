@@ -31,9 +31,34 @@ audit verification and outbound reply replay remain authoritative.
 Local parser/history-boundary tests plus scoped Ruff/Bandit/contract checks run
 before commit. Six PostgreSQL cases cover persistence/replay/new bridge, stop and
 recovery recall, archive/profile boundaries, local-week transitions/reopening and
-long transport output with unchanged full records. Final CI/source/merge pins
-will be recorded after verification. Local Docker daemon remains unavailable;
+long transport output with unchanged full records. Final evidence follows.
+Local Docker daemon remains unavailable;
 mock Telegram/real PG cloud verification is not live phone/VPS acceptance.
+
+## Final verification — 29November15:24UTC
+
+Draft PR134 remains open/unmerged, based on PR133/codex/personal-daily-focus:
+https://github.com/v71369322-lang/ai-command-center/pull/134 .
+
+- HEAD0b9f6193b201116a10f02a319a339875397a987a.
+- Base7497329b4fbcb6c292f95c0f31a2982321b40223.
+- Merge-refe079c8d8528026f1fb1d9eb97556e39d8deef3b5.
+- Identical HEAD/merge treebcbd6144c0cc888d50aa33bf4fc81c8f7f06a471.
+- CI46276247908 SUCCESS, both jobs success. Full suite3184passed/1skipped/1warning
+  in754.49s. Six new actual PG cases and14 new offline cases included.
+- Infrastructure1014, speech44 and local110 offline cases passed, overlapping
+  the full suite; counts are not summed. Ruff/generated contracts/secret checks
+  passed. Scoped new-module Bandit clean; full audit0 Python/npm advisories,
+  0 medium/high Bandit findings,125 retained reviewed low findings.
+- Source-pinned cloud builds, encrypted backup into distinct networkless PG,
+  restart/persistence, independent watchdog, runtime/permission gates and Ubuntu
+  prerequisite probes PASS. Legacy coding/mock publisher tests are regression
+  checks, not activation of autonomous coding or real publishing.
+
+Final evidence is a separate descendant branch codex/period-review-evidence;
+the tested application HEAD and PR merge-ref remain fixed. No extra docs PR or
+worktree. Cloud evidence is rootful/synthetic, not live VPS/rootless/systemd/
+phone/real Calendar acceptance. Production revision/data/controls are untouched.
 
 Remaining route: controlled relevant-memory retrieval, then scheduled personal
 briefings using the existing outbox only with an explicit schedule choice.
