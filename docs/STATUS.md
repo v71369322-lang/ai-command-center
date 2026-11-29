@@ -1,5 +1,10 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+29 November local Stage3: explicit personal task priorities and on-demand “Обзор
+дня” implemented, NOT INSTALLED. Existing personal records/Google read/audit only;
+no new scheduling, guessed deadlines, model or execution authority. Final CI pending.
+[Scope, verification and route](handoff/JARVIS_DAILY_FOCUS_2026-11-29.md).
+
 28 November21:08UTC /29November00:08Moscow: first bounded Stage3 memory capability
 ready in Draft PR132/sourcec94c852, NOT INSTALLED. Explicit decision+reason stored
 over existing notes/audit, recalled by “Мои решения”; existing owner/source/lifecycle

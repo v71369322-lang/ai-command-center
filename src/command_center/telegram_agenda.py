@@ -10,6 +10,8 @@ from .store import Denied
 
 def parse(value):
     words = ' '.join(value.lower().strip().rstrip('?!.,').split())
+    if words in {'обзор дня', 'мой день', 'что главное сегодня'}:
+        return {'kind': 'calendar_agenda', 'period': 'today', 'focus': True}
     aliases = {'/agenda': 'today', '/agenda сегодня': 'today', '/agenda завтра': 'tomorrow',
         '/agenda неделя': 'week', 'расписание на сегодня': 'today',
         'что у меня сегодня': 'today', 'расписание на завтра': 'tomorrow',
@@ -78,13 +80,22 @@ def reply(bridge, iid, intent):
             text = 'Google Calendar ещё не подключён. События не изменены.'
             from .assistant_policy import assistant_only
             if assistant_only():
-                from .personal_inbox import render as personal_render
-                text += '\n\n' + personal_render(bridge, session, period=intent['period'], limit=4)
-                text += '\n\n' + personal_render(bridge, session, 'reminder', period=intent['period'], limit=4)
-            bridge.finish(session, iid, text[:4000])
+                if intent.get('focus'):
+                    from .personal_focus import render as focus_render
+                    text = focus_render(bridge, session, text)
+                else:
+                    from .personal_inbox import render as personal_render
+                    text += '\n\n' + personal_render(bridge, session, period=intent['period'], limit=4)
+                    text += '\n\n' + personal_render(bridge, session, 'reminder', period=intent['period'], limit=4)
+            bridge.finish(session, iid, text)
             return
         if control.halted or control.recovery:
-            bridge.finish(session, iid, 'Внешнее чтение календаря на паузе. События не изменены.')
+            text = 'Внешнее чтение календаря на паузе. События не изменены.'
+            from .assistant_policy import assistant_only
+            if assistant_only() and intent.get('focus'):
+                from .personal_focus import render as focus_render
+                text = focus_render(bridge, session, text)
+            bridge.finish(session, iid, text)
             return
         epoch = control.epoch
         profile = bridge.calendar.profile
@@ -116,11 +127,15 @@ def reply(bridge, iid, intent):
         if assistant_only() and status != 'discarded':
             from .personal_inbox import render as personal_render
             # Keep provider errors explicit while still showing local owner records.
-            local = personal_render(bridge, session, period=intent['period'], limit=4)
-            local += '\n\n' + personal_render(bridge, session, 'reminder', period=intent['period'], limit=4)
-            if len(text) > 1800:
-                text = text[:1740] + '\nЧасть расписания; полный список в Google Calendar.'
-            text += '\n\n' + local[:2100]
+            if intent.get('focus'):
+                from .personal_focus import render as focus_render
+                text = focus_render(bridge, session, text)
+            else:
+                local = personal_render(bridge, session, period=intent['period'], limit=4)
+                local += '\n\n' + personal_render(bridge, session, 'reminder', period=intent['period'], limit=4)
+                if len(text) > 1800:
+                    text = text[:1740] + '\nЧасть расписания; полный список в Google Calendar.'
+                text += '\n\n' + local[:2100]
         bridge.finish(session, iid, text)
         bridge.store.audit(session, 'telegram_google_agenda_read', 'owner', profile=bridge.profile,
                            inbox_id=iid, period=intent['period'], status=status,

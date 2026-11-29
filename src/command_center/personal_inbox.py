@@ -50,6 +50,10 @@ def parse(value):
     """Deliberately bounded phrases; no model calls or guessed dates/categories."""
     text = ' '.join(value.strip().split()).rstrip('.!?')
     low = text.lower()
+    from .personal_focus import parse as parse_priority
+    priority = parse_priority(text)
+    if priority:
+        return priority
     from .personal_decisions import parse as parse_decision
     decision = parse_decision(text)
     if decision:
@@ -266,6 +270,9 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     if control.halted or control.recovery:
         bridge.finish(session, iid, 'Изменение личных записей на паузе. Снять остановку: /resume.')
         return True
+    if intent['action'] in {'priority', 'invalid_priority'}:
+        from .personal_focus import change
+        return change(bridge, session, iid, intent)
     if intent['action'] == 'invalid_decision':
         bridge.finish(session, iid, 'Решение не сохранено: укажите решение и причину, всего до 500 символов. '
                       'Например: «Решение: отложить каталог. Причина: сначала закрыть текущие задачи».')
