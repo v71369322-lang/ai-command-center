@@ -1,5 +1,17 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+29 November17:52UTC: combined PR132–136/sourcebf622ca INSTALLED, both journals
+VERIFIED, one stock apply/exit0/reconcile0. Real owner Telegram resume OPEN117;
+19 actual command replies SENT, three public tests archived, final memory0;
+one actual Calendar read/no writes, paid0. Five pinned services running/noOOM/
+restart0, voiceIDLE; developer services off. Fresh pre/post backups fully isolated-
+restored and independently decrypted on protected PC; installed recovery delta
+also verified. Only three approved old ciphertexts removed (PC copies retained).
+Briefings remain off (hours unchosen). Queue latency remains debt: first four
+7.989–15.924s; burst19 median20.19/max63.71s. Backup quota free4423162B cannot fit
+another fresh dump: new exact retention/quota decision required before next backup.
+[Installed evidence, acceptance, recovery and next work](handoff/JARVIS_STAGE3_INSTALLED_2026-11-29.md).
+
 29 November17:24UTC: combined PR132–136/sourcebf622ca SERVER PACKAGE PREPARED,
 NOT INSTALLED; NO ARCHIVE DELETED. Candidateeb834ebd/preparation4909bbc5 stock
 inspected, encrypted protected-PC package independently verified. Existing2a86557/

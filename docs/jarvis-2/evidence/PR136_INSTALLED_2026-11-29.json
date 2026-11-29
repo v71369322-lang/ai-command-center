@@ -1,0 +1,567 @@
+{
+  "apply_attempts": 1,
+  "apply_exit": 0,
+  "attention": {
+    "configured": true,
+    "enabled": false,
+    "quiet_end": "08:00",
+    "quiet_start": "23:00",
+    "report_times": [
+      "09:00"
+    ],
+    "timezone": "Europe/Moscow",
+    "version": 1
+  },
+  "audit_verified": true,
+  "backup_free": 4423162,
+  "backup_headroom_for_another_fresh_archive": false,
+  "backup_used": 264012294,
+  "briefing_activation_authorized": false,
+  "bundle": "eb834ebd1bb05b84a0d3c26a7aee922c64b827294a48321e6632c833a12edfac",
+  "calendar_reads": [
+    {
+      "events_changed": false,
+      "model_called": false,
+      "status": "read"
+    }
+  ],
+  "calendar_writes": 0,
+  "calendar_writes_authorized": false,
+  "checked_at": "2026-11-29T17:52:15.371738+00:00",
+  "control": {
+    "actual": 4,
+    "epoch": 117,
+    "halted": false,
+    "recovery": false,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "developer_services_stopped": true,
+  "heartbeats": {
+    "telegram_service_heartbeat": {
+      "age_seconds": 16.06,
+      "state": null,
+      "time": "2026-11-29T17:51:50.690422+00:00"
+    },
+    "telegram_voice_worker_heartbeat": {
+      "age_seconds": 3.15,
+      "state": "IDLE",
+      "time": "2026-11-29T17:52:03.593658+00:00"
+    }
+  },
+  "host_memory": {
+    "MemAvailable": "5677976 kB",
+    "MemTotal": "8025552 kB",
+    "SwapFree": "3936764 kB",
+    "SwapTotal": "4012540 kB"
+  },
+  "installed_recovery_pc": {
+    "bytes": 2716130,
+    "contains_db_dump": false,
+    "contains_model_or_image_payloads": false,
+    "journals": "VERIFIED",
+    "plaintext_keys_or_dump_written": false,
+    "same_voice_and_calendar_profiles_and_keys": true,
+    "sha256": "723b4bf1b8c113ce88c0b1851e6926337a5f7008491844fd28986f910ff59a4c",
+    "source_preparation_and_all_file_pins_verified": true,
+    "source_revision": "bf622ca14d95844cfe85b57eeb07154c0edc923f",
+    "status": "INDEPENDENT_PC_INSTALLED_RECOVERY_VERIFIED"
+  },
+  "journal": {
+    "oom_mentions": 0,
+    "priorities": {
+      "6": 272
+    },
+    "raw_messages_not_published": true,
+    "records": 272
+  },
+  "journals": "VERIFIED",
+  "latency": {
+    "first_four": [
+      9.323,
+      7.989,
+      15.924,
+      11.195
+    ],
+    "max": 63.71,
+    "median": 20.19,
+    "min": 7.989,
+    "sample_count": 19,
+    "scope": "server intake to observed SENT; synthetic command burst, not ASR or guaranteed end-to-end SLA"
+  },
+  "live_acceptance_checks_passed": true,
+  "paid_calls": 0,
+  "paid_calls_authorized": false,
+  "personal_briefing_profile_events": 0,
+  "postbackup_pc": {
+    "bytes": 7509762,
+    "file": "backup_8c03170097314c4fa83418a4fe398693.enc",
+    "full_isolated_restore": true,
+    "independent_pc_decrypt_verified": true,
+    "phase": "post",
+    "plaintext_written": false,
+    "sha256": "0f6c4b3a7ea54cc807ff96b72b17682d056c506f70e38d6e6ca2f503da4e641f"
+  },
+  "prebackup_pc": {
+    "bytes": 7489988,
+    "file": "backup_2b3e34f8fab4439fa56eeaf4ceab75fd.enc",
+    "full_isolated_restore": true,
+    "independent_pc_decrypt_verified": true,
+    "phase": "pre",
+    "plaintext_written": false,
+    "sha256": "8b7ec81e6079f0b55baf351304bcaa7bcced7a7ffd32af56c4547efd4ca7b8f1"
+  },
+  "real_owner_resume_confirmed": true,
+  "reconcile_attempts": 0,
+  "restore_targets_removed": true,
+  "retention_bytes_freed": 20343132,
+  "retention_files_removed": 3,
+  "rootless_docker_service": "active",
+  "services": [
+    {
+      "id": "22fe11b4d9f9615640cf19fb354c8f047d5eb77990c89c4c09d8408819580c5e",
+      "image": "sha256:7cbdd057038f6e92e6aac4c9c227f22cc3e3d0c6a69f654d047e0a245d115009",
+      "name": "api",
+      "oom": false,
+      "restarts": 0,
+      "running": true,
+      "started_at": "2026-11-29T17:40:40.487019002Z"
+    },
+    {
+      "id": "624e0bdd479ed7b4fc74234e30509f37c5823b0ce52d179e76bb9b837a1156cc",
+      "image": "sha256:7cbdd057038f6e92e6aac4c9c227f22cc3e3d0c6a69f654d047e0a245d115009",
+      "name": "telegram",
+      "oom": false,
+      "restarts": 0,
+      "running": true,
+      "started_at": "2026-11-29T17:40:40.728831346Z"
+    },
+    {
+      "id": "b18052461d6f09d6fc4119da8a549ae13fddb470cb0d6309d511a4d2acfb8544",
+      "image": "sha256:15ec4e4282feaab96c91908366798374ba33438745374ec36377503c7560c138",
+      "name": "voice",
+      "oom": false,
+      "restarts": 0,
+      "running": true,
+      "started_at": "2026-11-29T17:40:40.971483907Z"
+    },
+    {
+      "id": "e5a5feb649c66e6ea13a03d8d059ea4c30a47da615af81ef671760fb73afc028",
+      "image": "sha256:392c708576858a9a583a1b937503a99df57ca5dae63890748f4d0f2fc848abc6",
+      "name": "db",
+      "oom": false,
+      "restarts": 0,
+      "running": true,
+      "started_at": "2026-10-27T11:11:21.809184753Z"
+    },
+    {
+      "id": "8d3ca22a1ea2c01925e60b1ac052493f448fd5748db02dd9566115f0a48e875f",
+      "image": "sha256:e965140ddfcc015d5ad17b0d56f3d0195834a0bdcba3c490b253e45ce81138b0",
+      "name": "redis",
+      "oom": false,
+      "restarts": 0,
+      "running": true,
+      "started_at": "2026-11-29T17:40:39.247982608Z"
+    }
+  ],
+  "source_revision": "bf622ca14d95844cfe85b57eeb07154c0edc923f",
+  "test_records_archived": 3,
+  "test_reply_count": 19,
+  "schema": 1,
+  "status": "INSTALLED_VERIFIED_OWNER_ACCEPTANCE_PASS",
+  "ci_run": 46284397204,
+  "ci_source_revision": "bf622ca14d95844cfe85b57eeb07154c0edc923f",
+  "ci_merge_ref": "dfe3e6041af719f207b146dd4481ab0774fa21e7",
+  "ci_tests": {
+    "passed": 3250,
+    "skipped": 1,
+    "warnings": 2
+  },
+  "preparation_digest": "4909bbc533a2571246d1e456d8324a825ead80fc18a9c073013a94aa697d4bad",
+  "retention_plan_sha256": "dfaf4eb0ee4c33b4f924d3a1a833a85a21dbfe2dc516af1876b8f076a1f82e9a",
+  "pc_selected_original_archives_retained": 3,
+  "telegram_checks": [
+    {
+      "number": "131179385",
+      "state": "ARCHIVED",
+      "reply_state": "SENT",
+      "message_id": 533,
+      "intake_to_sent_seconds": 9.323,
+      "checks": {
+        "decision_saved": true,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": true
+      }
+    },
+    {
+      "number": "131179386",
+      "state": "ARCHIVED",
+      "reply_state": "SENT",
+      "message_id": 537,
+      "intake_to_sent_seconds": 7.989,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": true,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": true
+      }
+    },
+    {
+      "number": "131179387",
+      "state": "ARCHIVED",
+      "reply_state": "SENT",
+      "message_id": 545,
+      "intake_to_sent_seconds": 15.924,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": true,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": true
+      }
+    },
+    {
+      "number": "131179388",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 546,
+      "intake_to_sent_seconds": 11.195,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": true,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": true
+      }
+    },
+    {
+      "number": "131179389",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 548,
+      "intake_to_sent_seconds": 63.71,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": true,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": true,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179390",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 549,
+      "intake_to_sent_seconds": 54.513,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": true,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179391",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 550,
+      "intake_to_sent_seconds": 48.38,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": true,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179392",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 551,
+      "intake_to_sent_seconds": 41.775,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": true,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179393",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 552,
+      "intake_to_sent_seconds": 38.801,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": true,
+        "google_not_queried": true,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179394",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 553,
+      "intake_to_sent_seconds": 32.364,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": true,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179395",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 555,
+      "intake_to_sent_seconds": 25.64,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": true,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179396",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 556,
+      "intake_to_sent_seconds": 19.891,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": true,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": true,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179397",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 557,
+      "intake_to_sent_seconds": 14.407,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": true,
+        "google_not_queried": true,
+        "test_title_present": true
+      }
+    },
+    {
+      "number": "131179398",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 563,
+      "intake_to_sent_seconds": 20.19,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179399",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 564,
+      "intake_to_sent_seconds": 14.867,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": true,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": true
+      }
+    },
+    {
+      "number": "131179400",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 565,
+      "intake_to_sent_seconds": 27.438,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179401",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 566,
+      "intake_to_sent_seconds": 21.504,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179402",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 567,
+      "intake_to_sent_seconds": 16.787,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    },
+    {
+      "number": "131179403",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 569,
+      "intake_to_sent_seconds": 11.062,
+      "checks": {
+        "decision_saved": false,
+        "note_saved": false,
+        "task_saved": false,
+        "memory_matches": false,
+        "day": false,
+        "evening": false,
+        "weekly": false,
+        "briefings_off": false,
+        "priority": false,
+        "google_not_queried": false,
+        "test_title_present": false
+      }
+    }
+  ],
+  "no_new_acoustic_or_calendar_write_acceptance_claim": true,
+  "merged": false
+}
