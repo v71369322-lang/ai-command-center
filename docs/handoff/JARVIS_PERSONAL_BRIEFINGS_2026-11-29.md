@@ -52,6 +52,8 @@ are checked again before NEW→SENDING. Disable, stop, expiry or schedule change
 cancels an unsent personal row with an actual journal receipt. Health distinguishes
 known cancellation from unknown delivery. SENDING already admitted HTTP cannot
 be unsent; lost replies remain UNCERTAIN and are not automatically retried.
+The web activity label says a summary was skipped under delivery rules, rather
+than falsely attributing every new suppression/cancellation to unchanged data.
 
 Critical technical receipts are never reclassified as personal. New personal
 suppression reasons have their own event kind; historical “unchanged” journals
