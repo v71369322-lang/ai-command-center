@@ -50,6 +50,10 @@ def parse(value):
     """Deliberately bounded phrases; no model calls or guessed dates/categories."""
     text = ' '.join(value.strip().split()).rstrip('.!?')
     low = text.lower()
+    from .personal_review import parse as parse_review
+    review = parse_review(text)
+    if review:
+        return review
     from .personal_focus import parse as parse_priority
     priority = parse_priority(text)
     if priority:
@@ -255,6 +259,10 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     intent = parse(value)
     if intent is None:
         return False
+    if intent['action'] == 'personal_review':
+        from .personal_review import render as review_render
+        bridge.finish(session, iid, review_render(bridge, session, intent['period']))
+        return True
     if intent['action'] == 'decisions':
         from .personal_decisions import render as decisions
         bridge.finish(session, iid, decisions(bridge, session))

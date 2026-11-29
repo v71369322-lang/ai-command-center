@@ -1,5 +1,10 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+29 November local Stage3: evening/weekly personal reviews implemented over existing
+validated task history, NOT INSTALLED. On-demand reads, no invented productivity,
+deadline, rollover, Calendar call or automatic notifications. Final CI pending.
+[Current review scope and continuation](handoff/JARVIS_PERIOD_REVIEW_2026-11-29.md).
+
 29 November14:57UTC: explicit personal task priorities and on-demand “Обзор дня”
 ready in Draft PR133/source7497329, NOT INSTALLED. CI46274180646 SUCCESS:
 3164passed/1skipped/1warning, including10 new PG and17 new offline cases;96 local
