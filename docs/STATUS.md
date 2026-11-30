@@ -5,8 +5,12 @@ budget implemented over existing Audit/source/profile/title/version guards.
 Active tasks due today only, missing estimates explicit,20% reserve rounded up;
 no guessed availability/Calendar/reminder/status changes. Local103passed/31PG
 deselected (Docker unavailable), new23pure+12PG cases; Ruff/API contract PASS.
-Final CI pending, NOT INSTALLED; live remains PR142/fe918a4. New VPS/Google/paid
-calls0, briefings off, whole Stage3 partial.
+Draft PR143/89ec856, CI46400170503 SUCCESS:3440passed/1skipped/1warning за584.92с;
+all35new cases included, overlap103/1014/44 not added. Mergeafc940ad/treeed03ce5d
+matches source. Advisories0/Bandit0MED-HIGH/125reviewedLOW; Starlette and Actions
+Node20/forced24/punycode warnings retained. Rootful/Ubuntu PASS, not live VPS.
+NOT INSTALLED; live remains PR142/fe918a4. New VPS/Telegram/Google/paid calls0,
+briefings off, whole Stage3 partial.
 [Scope and verification](handoff/JARVIS_TASK_EFFORT_2026-11-30.md).
 
 30 November 2026-11-30T10:20:36.267839+00:00: **PR142/fe918a4 INSTALLED**, both VERIFIED,
