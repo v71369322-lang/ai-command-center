@@ -392,6 +392,88 @@ def test_inbound_batch_controls_precede_potentially_slow_replies(configured, sto
         client.close()
 
 
+@pytest.mark.parametrize('collector_fails', [False, True])
+def test_personal_durable_reply_does_not_wait_for_background_collection(
+    configured, store, monkeypatch, collector_fails
+):
+    monkeypatch.setenv('F1_ASSISTANT_ONLY', '1')
+    fake = FakeBot()
+    fake.updates = [update(1, '/help'), update(2, '/stop')]
+    client = client_for(configured, fake)
+    service = TelegramService(store, client, poll_seconds=0)
+    collect = service.bridge.collect_results
+
+    def slow_or_failed_collection():
+        assert store.snapshot()['halted'] is True
+        assert len(fake.sent) == 2, 'ready replies must not wait for background work'
+        if collector_fails:
+            raise RuntimeError('public-collector-failure')
+        return collect()
+
+    monkeypatch.setattr(service.bridge, 'collect_results', slow_or_failed_collection)
+    try:
+        if collector_fails:
+            with pytest.raises(RuntimeError, match='public-collector-failure'):
+                service.run(max_cycles=1)
+            monkeypatch.setattr(service.bridge, 'collect_results', collect)
+            fake.updates = []
+            service.run(max_cycles=1)
+        else:
+            service.run(max_cycles=1)
+        assert len(fake.sent) == 2 and store.snapshot()['tasks'] == []
+        with store.transaction() as session:
+            store.check_audit(session)
+            assert all(d.state == 'SENT' for d in session.scalars(select(TelegramDelivery)))
+    finally:
+        client.close()
+
+
+def test_developer_mode_keeps_background_collection_before_reply(configured, store, monkeypatch):
+    monkeypatch.delenv('F1_ASSISTANT_ONLY', raising=False)
+    fake = FakeBot()
+    fake.updates = [update(1, '/help')]
+    client = client_for(configured, fake)
+    service = TelegramService(store, client, poll_seconds=0)
+    collect = service.bridge.collect_results
+
+    def observe():
+        assert fake.sent == []
+        return collect()
+
+    monkeypatch.setattr(service.bridge, 'collect_results', observe)
+    try:
+        service.run(max_cycles=1)
+        assert len(fake.sent) == 1
+    finally:
+        client.close()
+
+
+def test_personal_background_collection_still_delivers_with_shared_budget(configured, store, monkeypatch):
+    monkeypatch.setenv('F1_ASSISTANT_ONLY', '1')
+    fake = FakeBot()
+    client = client_for(configured, fake)
+    service = TelegramService(store, client, poll_seconds=0)
+    try:
+        for uid in range(1, 20):
+            service.bridge.receive(update(uid, '/help'))
+
+        def collect():
+            assert len(fake.sent) == 19
+            with store.transaction() as session:
+                store.check_audit(session)
+                service.bridge.enqueue(session, 'public-background-one', 'Public background one')
+                service.bridge.enqueue(session, 'public-background-two', 'Public background two')
+
+        monkeypatch.setattr(service.bridge, 'collect_results', collect)
+        service.run(max_cycles=1)
+        assert len(fake.sent) == 20 and fake.sent[-1]['text'] == 'Public background one'
+        monkeypatch.setattr(service.bridge, 'collect_results', lambda: None)
+        service.run(max_cycles=1)
+        assert len(fake.sent) == 21 and fake.sent[-1]['text'] == 'Public background two'
+    finally:
+        client.close()
+
+
 def test_personal_burst_replies_before_next_handler_without_new_sender(configured, store, monkeypatch):
     monkeypatch.setenv('F1_ASSISTANT_ONLY', '1')
     fake, order = FakeBot(), []
