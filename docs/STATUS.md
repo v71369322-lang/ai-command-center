@@ -1,5 +1,18 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November 2026-11-30T11:51:12.873249+00:00: PR143/89ec856 **PREPARED NOT INSTALLED**.
+CI3440pass/1skip/1warning, one exact image-build pair/stock prepare+inspect PASS;
+initial CRLF helper launch failed before clone/build, LF bounded repair only.
+Protected PC package independently decrypted/all pins/model/Calendar keys same.
+Live PR142 both VERIFIED/same5IDs/start/images/noOOM/restart0/OPEN129/audit+ledger
+PASS/voiceIDLE. All30archives preserved, cap512MiB unchanged/free178384619B.
+Fresh RAM dump8055547B; stock measured forecast2x(dump+65536B),
+3copies+2MiB reserve need50823650B, no rotation. Not3x65MiB universal
+guarantee; fresh measurement+actual remaining-budget check required before install.
+Apply/Telegram/Google/paid0, briefings off. Separate exact installation approval
+required; preparation window ends2026-11-30T12:43:30+00:00. Whole Stage3 partial.
+[Ready package and bounded acceptance](handoff/JARVIS_TASK_EFFORT_RELEASE_PREPARED_2026-11-30.md).
+
 30 November local continuation: owner task estimates and explicit per-request daily
 budget implemented over existing Audit/source/profile/title/version guards.
 Active tasks due today only, missing estimates explicit,20% reserve rounded up;
