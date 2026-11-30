@@ -1,5 +1,13 @@
 # Проверка запаса и предложение ротации резервных копий
 
+30Nov PR142/fe918a4 installed: all27previous archives preserved+3new, delete0,
+active512MiB unchanged; used358486293B/free178384619B.
+Fresh RAM dump7991677B; measured stock forecast2x(dump+65536B)/copy +2MiB shared
+reserve requires50440430B for3copies; not universal3x65MiB guarantee. Writer/per-dump/
+filesystem hard limits unchanged; actual post-prebackup budget checked before apply.
+Pre/post PC decrypt/full isolated restores and installed recovery PC proof PASS.
+[Current installed evidence](../handoff/JARVIS_TASK_DEADLINES_INSTALLED_2026-11-30.md).
+
 30Nov PR141/77b6846 installed: all24previous archives preserved +3new, delete0,
 active512MiB unchanged; used334481520B/free202389392B.
 Pre/post PC decrypt/full isolated restores and installed recovery PC proof PASS.
