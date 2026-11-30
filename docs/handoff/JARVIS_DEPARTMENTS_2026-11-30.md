@@ -41,10 +41,43 @@ read-only просмотр, не новый структурированный �
 Из них29новых pure cases; четыре новых PG protocol cases требуют CI, локально
 не запущены (Docker Desktop Linux engine unavailable). Full Ruff, export_contract,
 diff и current-runtime-secret guard PASS; последний не универсальный детектор.
-Parent CI3332pass не является CI нового кода. Итоговый exact HEAD/merge-ref CI
-проверить после Draft PR; до этого новый код не считается полностью проверенным.
+Draft [PR141](https://github.com/v71369322-lang/ai-command-center/pull/141),
+HEAD `77b68460a68cc2adb0d2807be306376d94c19c31`; merge-ref
+`17c6a6e512bc4ae4a6e166f25702eada707090f7`; одинаковое дерево
+`def5be057a42e0e7510bc29e3d7e8116dfc95abe` проверено после CI.
+Итоговый CI46374174684 SUCCESS: **3365passed/1skipped/1warning за801.15с**.
+Все33новых cases (29pure/4PG) включены. Parent3332 и пересекающиеся
+infra1014/speech44/local71 не прибавляются. Предупреждение pytest:
+Starlette TestClient/httpx deprecation. Дополнительно runner сообщает deprecation
+Node20 в pinned Actions с forced Node24; pins не менялись ради обхода проверки.
+Python/npm advisories0; Bandit0MED/HIGH/125retained reviewedLOW.
+Web/browser, rootful encrypted isolated restore/restart/persistence/permissions,
+Ubuntu probes PASS. Mock AI/PR, rootful/Ubuntu probes не заменяют live VPS,
+rootless/systemd/phone acceptance. [Машиночитаемое доказательство](../operations/PR141_CI_2026-11-30.json).
 
 НЕ УСТАНОВЛЕНО. VPS/Telegram/Google/paid calls в этом этапе0, auto briefings off.
 Предыдущее часовое разрешение PR140 не распространяется на этот source/выпуск.
-Следующий безопасный шаг — итоговый CI и отдельная подготовка exact release.
+Следующий безопасный шаг — отдельно согласованная подготовка exact release.
 Весь этап3 и весь Jarvis не объявляются завершёнными.
+
+## Отдельная приёмка после разрешённого выпуска
+
+Перед будущей установкой заново проверить exact source/HEAD/merge-ref CI,
+действующий target и журналы, архивы и запас backup storage. Существующие stock
+prepare/inspect/exact approval/install/postcheck interlocks обязательны; окно
+старого PR140 не использовать. Платные вызовы, Google и авторассылки не нужны.
+
+В согласованной Telegram-проверке использовать только публичные disposable
+records: несколько CRM-задач, задачу другого направления и запись без метки,
+проверить authoritative project, две страницы без пропусков/дублей, полные
+исходные записи и исключение done/archive/idea/note. В частности, направление
+«Общие» не должно включать запись без явной метки. Проверить дословную следующую
+команду для LNAuto: display label не является допустимым alias, поэтому ответ
+использует «автосервис». Не выводить клиентские данные в публичные proofs.
+
+Только согласованные тестовые IDs архивировать. Сверить реальные документы,
+назначения и приоритеты до/после; ни один старый срок/напоминание не менять.
+Pre/post защищённые backups и изолированное восстановление, journals/source/
+heartbeat/permissions/ledger проверки обязательны. До такой приёмки CI не
+выдавать за live-проверку. Ни создание этого плана, ни текущая разработка не
+разрешают автоматически доступ к VPS или развёртывание.
