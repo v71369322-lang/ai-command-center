@@ -1,5 +1,17 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November local continuation: Draft PR139/sourcec184266 VERIFIED IN CI, NOT INSTALLED.
+Ready personal replies drain through the existing guarded sender after all fetched
+controls and before background collection; same20budget, audit/FIFO/source/recipient/
+UNCERTAIN checks, developer order unchanged. Four new PG/mock cases included in
+CI46350617717 SUCCESS:3306passed/1skipped/1warning; mergec26d227/tree442f8c69 equals
+HEAD tree. Infra1014/speech44/local37 overlap, not added. Local PG not run (Docker
+engine unavailable); full Linux CI passed. No new VPS/provider/Google/paid calls or
+briefing activation. Last verified live source remains3cf2e05/PR138; no new live speed
+claim. Root cause of prior strict heartbeat maintenance RuntimeError remains unconfirmed.
+[Current local change and exact proof](handoff/JARVIS_REPLY_COLLECTION_2026-11-30.md).
+[Updated six-stage route and next product result](jarvis-2/ROADMAP.md).
+
 30 November 2026-11-30T03:47:44.680782+00:00: **PR138/3cf2e05 INSTALLED**, both VERIFIED,
 OPEN120/auditPASS/ledger actual4/reserved0/uncertain0, five exact services/noOOM/
 restart0/voiceIDLE, same authoritative DB. Storage cap512MiB active, all18 original
