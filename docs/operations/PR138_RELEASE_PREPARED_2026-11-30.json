@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "status": "PREPARED_NOT_INSTALLED_NEW_SOURCE_AND_512MIB_APPROVAL_REQUIRED",
+  "observed_at": "2026-11-30T03:17:23.747100+00:00",
+  "source_revision": "3cf2e052c6043981ed5cc80bfd0fdff140bfeec4",
+  "candidate_bundle": "d64250c58f4211550eff89b0b33e93a3748b9108a096720b3d27210d63ba0327",
+  "preparation_digest": "7e5ae76dd40e0d9209edda7808bed38501808b3191920f27d9f872d06489e864",
+  "source_bundle_sha256": "b2403cbeb65aa2f68e0c5e669da868d2276a7869f0810e5861e1f51b4b1a8ee9",
+  "ci": {
+    "pr": 138,
+    "run_id": 46343171482,
+    "conclusion": "success",
+    "head_sha": "3cf2e052c6043981ed5cc80bfd0fdff140bfeec4",
+    "merge_sha": "480d93c8b9cada1e99f6b3a586412bee5216d461",
+    "identical_tree": "f89b7014f73a19d8e2c330559a9b9b3e8e56e637",
+    "full_suite": {
+      "passed": 3302,
+      "skipped": 1,
+      "warnings": 2,
+      "seconds": 853.77
+    },
+    "overlapping_infra_passed": 1014,
+    "overlapping_speech_passed": 44,
+    "new_cases_this_revision": 2,
+    "new_cases_including_parent": 52,
+    "bandit_medium_high": 0,
+    "bandit_reviewed_low": 125,
+    "python_advisories": 0,
+    "npm_advisories": 0,
+    "new_live_acceptance_performed": false,
+    "paid_calls": 0
+  },
+  "images": {
+    "app": "sha256:28ba95e1b8c6495e312ac12ef5baa89fd9f204c71280f291a5f83e6ea7e89422",
+    "speech": "sha256:158555f6415429f6b8894db57a77500393f9e31f0f0252a86cce6dc078a96a74"
+  },
+  "live_source": "bf622ca14d95844cfe85b57eeb07154c0edc923f",
+  "live_bundle": "eb834ebd1bb05b84a0d3c26a7aee922c64b827294a48321e6632c833a12edfac",
+  "journals": "VERIFIED",
+  "services_same_id_start_image": true,
+  "services_running_no_oom": true,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 117,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "heartbeats": {
+    "telegram_service_heartbeat": {
+      "time": "2026-11-30T03:17:19.309298+00:00",
+      "state": null,
+      "age_seconds": 8.07
+    },
+    "telegram_voice_worker_heartbeat": {
+      "time": "2026-11-30T03:17:15.420318+00:00",
+      "state": "IDLE",
+      "age_seconds": 11.96
+    }
+  },
+  "journal": {
+    "journal_records": 15,
+    "priority_counts": {
+      "6": 15
+    },
+    "oom_mentions": 0,
+    "messages_not_published": true,
+    "disposable_targets_removed": true,
+    "only_five_intended_running": true
+  },
+  "active_backup_quota": 268435456,
+  "proposed_backup_quota": 536870912,
+  "backup_used": 264012294,
+  "free_current_limit": 4423162,
+  "free_proposed_limit": 272858618,
+  "worst_case_three_65mib_archives_plus_2mib": 206569472,
+  "no_deletions_needed": true,
+  "preserve_all_archives": true,
+  "file_deletions": 0,
+  "apply_attempts": 0,
+  "quota_activated": false,
+  "deployment_authorized": false,
+  "quota_activation_authorized": false,
+  "retention_authorized": false,
+  "package_sha256": "a86ba59cd9b821236be9400a5ce385dd383a6f48995d1c1a819dbc5e667fa9d6",
+  "package_bytes": 2757884,
+  "independent_pc_package_verified": true,
+  "same_model_and_calendar_keys_and_capabilities": true,
+  "contains_db_dump": false,
+  "contains_model_or_image_payloads": false,
+  "paid_calls": 0,
+  "calendar_calls": 0,
+  "briefing_activation": false,
+  "new_live_latency_verified": false
+}

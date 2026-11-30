@@ -1,5 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November 2026-11-30T03:17:23.747100+00:00: PR138/source3cf2e05 PREPARED NOT INSTALLED.
+CI46343171482 SUCCESS:3302passed/1skipped/2warnings. Exact new
+candidate/preparation/images and protected encrypted PC package verified, model/
+Calendar keys/capabilities unchanged. Proposes512MiB backup storage cap (not active),
+no archive deletions needed; all18 hashes/latest/size preserved. Live bf622ca/
+eb834ebd both VERIFIED/same five IDs/starts/images/noOOM/restart0/OPEN117/auditPASS/
+actual4/reserved0/uncertain0/voiceIDLE; briefings off. PR137 authorized install was
+blocked before mutation by308946B fresh capacity shortfall. Its approval does not
+cover new source/cap; new exact approval needed. Paid/provider calls0, apply0/delete0.
+[Ready package and changed-action approval boundaries](handoff/JARVIS_BACKUP_HEADROOM_2026-11-30.md).
+
 30 November02:45UTC: approved PR137/ece8924 NOT APPLIED; fresh RAM dump growth
 failed its exact three-backup+2MiB capacity gate by308946B. No archive removed,
 no halt/apply/paid/provider call. Existing bf622ca/eb834ebd both VERIFIED/OPEN117/
