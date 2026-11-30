@@ -1,0 +1,382 @@
+{
+  "source_revision": "fe918a44ccbffa271e3022fa050976347d9f2e14",
+  "observed_at": "2026-11-30T10:16:42.723974+00:00",
+  "audit_verified": true,
+  "ledger_verified": true,
+  "control": {
+    "actual": 4,
+    "epoch": 129,
+    "halted": false,
+    "recovery": false,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "event_counts": {
+    "owner_personal_briefings_changed": 0,
+    "personal_inbox_reminder_queued": 0,
+    "telegram_google_agenda_read": 0,
+    "telegram_resume_card_consumed": 1
+  },
+  "counts_delta": {
+    "active": 0,
+    "blocked": 0,
+    "deferred": 0,
+    "delegated": 0,
+    "waiting": 0
+  },
+  "non_test_records_unchanged": true,
+  "checks_passed": true,
+  "test_record_limit": 4,
+  "paid_calls": 0,
+  "calendar_writes": 0,
+  "briefing_activation": false,
+  "inputs": [
+    {
+      "intake_to_sent_seconds": 6.994,
+      "kind": "resume_request",
+      "matches_checked_snapshot": null,
+      "message_id": 806,
+      "number": "131179523",
+      "reply_sha256": "c4794128bcbc1cce9354544196d45c4af0bc41a445351a230a93e6851bcc2a79",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 15.352,
+      "kind": "resume_confirm",
+      "matches_checked_snapshot": null,
+      "message_id": 807,
+      "number": "131179524",
+      "reply_sha256": "a11afa5a2339f6973d21ccb2cdb451c3266c2b47f165cea61679762968ab22c7",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 8.938,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 812,
+      "number": "131179525",
+      "reply_sha256": "8303da2c509df460a151e67a61c5a482dfab1700b8ed92310f88226e0043ab96",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 10.543,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 813,
+      "number": "131179526",
+      "reply_sha256": "55c4b7836608e3e58752216698b1a1c6337764a005293812b8cc56571ce4d2aa",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 8.866,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 814,
+      "number": "131179527",
+      "reply_sha256": "bdcc5689e234261dbca7dd66f6691feb98adb78027cf6957b5448d805c947c99",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 11.636,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 815,
+      "number": "131179528",
+      "reply_sha256": "db58a99695a68c53003e84f10709f7cbccc4f9805bbc7705eb428bfb1949f775",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 13.201,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 821,
+      "number": "131179529",
+      "reply_sha256": "76169b13ff2e8ccdd7f867f0ba712de615c5f988fe6f9a3a18a9fb725d103453",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 12.566,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 822,
+      "number": "131179530",
+      "reply_sha256": "431082989167468a2a7fc5f97f95d6007abb2d7786941b1fcb6678c2e5075034",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 11.172,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 823,
+      "number": "131179531",
+      "reply_sha256": "34955ecf08f32e1250d3257391189736bc35200142bb253bcaefd32f33386383",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 13.01,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 824,
+      "number": "131179532",
+      "reply_sha256": "b25f009675edb5583ac98019b29b023dfe8f30e0014a8f979c8c22a9299fcbba",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 6.17,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 825,
+      "number": "131179533",
+      "reply_sha256": "1c6b15af129729428a43c46afab04046fe175747602828f1bd8fa86451ab4113",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 12.547,
+      "kind": "capture",
+      "matches_checked_snapshot": true,
+      "message_id": 831,
+      "number": "131179534",
+      "reply_sha256": "c7460fc251117870c08f5134aaf4e9c407657da93901e2be04c2a4d915dbe2e3",
+      "reply_state": "SENT",
+      "report": "\u0417\u0430\u0434\u0430\u0447\u0438 \u043d\u0430 \u0441\u0435\u0433\u043e\u0434\u043d\u044f"
+    },
+    {
+      "intake_to_sent_seconds": 11.244,
+      "kind": "capture",
+      "matches_checked_snapshot": true,
+      "message_id": 832,
+      "number": "131179535",
+      "reply_sha256": "8a7544d7d84eeb205d854d77ee39fc93cf7d27f56c5636ffed05c55e766b8e68",
+      "reply_state": "SENT",
+      "report": "\u0417\u0430\u0434\u0430\u0447\u0438 \u043d\u0430 \u0437\u0430\u0432\u0442\u0440\u0430"
+    },
+    {
+      "intake_to_sent_seconds": 12.965,
+      "kind": "capture",
+      "matches_checked_snapshot": true,
+      "message_id": 833,
+      "number": "131179536",
+      "reply_sha256": "628f4ea394beb5ef303435654f382e6b09f79918c90b031cbc178d47203b2966",
+      "reply_state": "SENT",
+      "report": "\u041f\u0440\u043e\u0441\u0440\u043e\u0447\u0435\u043d\u043d\u044b\u0435 \u0437\u0430\u0434\u0430\u0447\u0438"
+    },
+    {
+      "intake_to_sent_seconds": 17.243,
+      "kind": "capture",
+      "matches_checked_snapshot": true,
+      "message_id": 834,
+      "number": "131179537",
+      "reply_sha256": "d388a768ddf6404498e2b09757b05133ef94e2812347f457cff7be587d8066e1",
+      "reply_state": "SENT",
+      "report": "\u0417\u0430\u0434\u0430\u0447\u0438 \u0431\u0435\u0437 \u0441\u0440\u043e\u043a\u0430"
+    },
+    {
+      "intake_to_sent_seconds": 10.415,
+      "kind": "capture",
+      "matches_checked_snapshot": true,
+      "message_id": 835,
+      "number": "131179538",
+      "reply_sha256": "321381fa1c53fcbbb849aaf27ff8414eb83bdc2b69d076dcaef21888a36762f4",
+      "reply_state": "SENT",
+      "report": "undated_last_page"
+    },
+    {
+      "intake_to_sent_seconds": 12.544,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 839,
+      "number": "131179539",
+      "reply_sha256": "795daab4e8fe81544f6c683d591dbe5efb54ae2be579c8a99a13eeed6305091e",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 19.992,
+      "kind": "capture",
+      "matches_checked_snapshot": null,
+      "message_id": 840,
+      "number": "131179540",
+      "reply_sha256": "a12b0ae88bf2bd3a26e87454720511f12a3e1a8c16766cd8e48b67d720da2783",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 10.315,
+      "kind": "archive_request",
+      "matches_checked_snapshot": null,
+      "message_id": 841,
+      "number": "131179541",
+      "reply_sha256": "a1eb924edc72735f21ac03e5c99ee948582245db6a7f54276758034f987bffbc",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 12.496,
+      "kind": "capture",
+      "matches_checked_snapshot": true,
+      "message_id": 845,
+      "number": "131179542",
+      "reply_sha256": "d9b4a07288f54e4912642d2a9305301aa09917850d873ebb222d80946d4bcee4",
+      "reply_state": "SENT",
+      "report": "\u0417\u0430\u0434\u0430\u0447\u0438 \u043d\u0430 \u0441\u0435\u0433\u043e\u0434\u043d\u044f \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 1"
+    },
+    {
+      "intake_to_sent_seconds": 13.2,
+      "kind": "capture",
+      "matches_checked_snapshot": true,
+      "message_id": 846,
+      "number": "131179543",
+      "reply_sha256": "2f3d67c74e779f5c1d65d87126d365d468362466c8c13b4c74fdd5d086c4fe4f",
+      "reply_state": "SENT",
+      "report": "\u0417\u0430\u0434\u0430\u0447\u0438 \u043d\u0430 \u0437\u0430\u0432\u0442\u0440\u0430 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 1"
+    },
+    {
+      "intake_to_sent_seconds": 13.117,
+      "kind": "capture",
+      "matches_checked_snapshot": true,
+      "message_id": 847,
+      "number": "131179544",
+      "reply_sha256": "536915f5a9d5c9dc7ef219d76e6c14c64f64100a23a01fc1e093b8fcc70e482e",
+      "reply_state": "SENT",
+      "report": "\u041f\u0440\u043e\u0441\u0440\u043e\u0447\u0435\u043d\u043d\u044b\u0435 \u0437\u0430\u0434\u0430\u0447\u0438 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 1"
+    },
+    {
+      "intake_to_sent_seconds": 33.228,
+      "kind": "archive_request",
+      "matches_checked_snapshot": null,
+      "message_id": 852,
+      "number": "131179545",
+      "reply_sha256": "164288c430fff8d59ec54ed12cc9a3e6ff127533fa40c4a39a35bee4bb2584dd",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 28.173,
+      "kind": "archive_request",
+      "matches_checked_snapshot": null,
+      "message_id": 853,
+      "number": "131179546",
+      "reply_sha256": "1311b287f3ab17957be67c577cbdf917411f4af18e58643c32e832dd6fd1ab4f",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 20.907,
+      "kind": "archive_request",
+      "matches_checked_snapshot": null,
+      "message_id": 854,
+      "number": "131179547",
+      "reply_sha256": "d634904c0d4c80ab410121e111b8f3920900051755c885c44f5cb6a54f1d2dca",
+      "reply_state": "SENT",
+      "report": null
+    },
+    {
+      "intake_to_sent_seconds": 16.348,
+      "kind": "archive_request",
+      "matches_checked_snapshot": null,
+      "message_id": 855,
+      "number": "131179548",
+      "reply_sha256": "17717b73d18d65e22a3603afd6befb6e727c023951fc4cadbfaf11c0d1cd5227",
+      "reply_state": "SENT",
+      "report": null
+    }
+  ],
+  "configured_tests": [
+    {
+      "category": "task",
+      "deadline": "2026-11-30",
+      "deadline_events": 1,
+      "number": "131179525",
+      "record_version": 1,
+      "reminder_due_at": null,
+      "state": "NEEDS_PLANNING",
+      "status": "active"
+    },
+    {
+      "category": "task",
+      "deadline": "2026-12-01",
+      "deadline_events": 1,
+      "number": "131179526",
+      "record_version": 1,
+      "reminder_due_at": null,
+      "state": "NEEDS_PLANNING",
+      "status": "active"
+    },
+    {
+      "category": "task",
+      "deadline": "2026-11-29",
+      "deadline_events": 1,
+      "number": "131179527",
+      "record_version": 1,
+      "reminder_due_at": null,
+      "state": "NEEDS_PLANNING",
+      "status": "active"
+    },
+    {
+      "category": "task",
+      "deadline": null,
+      "deadline_events": 0,
+      "number": "131179528",
+      "record_version": 1,
+      "reminder_due_at": null,
+      "state": "NEEDS_PLANNING",
+      "status": "active"
+    }
+  ],
+  "archived_tests": [
+    {
+      "category": "task",
+      "deadline": null,
+      "deadline_events": 2,
+      "number": "131179525",
+      "record_version": null,
+      "reminder_due_at": null,
+      "state": "ARCHIVED",
+      "status": "active"
+    },
+    {
+      "category": "task",
+      "deadline": null,
+      "deadline_events": 1,
+      "number": "131179526",
+      "record_version": null,
+      "reminder_due_at": null,
+      "state": "ARCHIVED",
+      "status": "done"
+    },
+    {
+      "category": "task",
+      "deadline": null,
+      "deadline_events": 1,
+      "number": "131179527",
+      "record_version": null,
+      "reminder_due_at": null,
+      "state": "ARCHIVED",
+      "status": "active"
+    },
+    {
+      "category": "task",
+      "deadline": null,
+      "deadline_events": 0,
+      "number": "131179528",
+      "record_version": null,
+      "reminder_due_at": null,
+      "state": "ARCHIVED",
+      "status": "active"
+    }
+  ],
+  "all_eight_report_bodies_observed_in_telegram_ui": true,
+  "real_record_project_priority_deadline_fingerprints_unchanged": true,
+  "real_business_titles_counts_and_fingerprints_not_published": true
+}

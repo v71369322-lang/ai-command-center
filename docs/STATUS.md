@@ -1,11 +1,47 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November local continuation: owner task estimates and explicit per-request daily
+budget implemented over existing Audit/source/profile/title/version guards.
+Active tasks due today only, missing estimates explicit,20% reserve rounded up;
+no guessed availability/Calendar/reminder/status changes. Local103passed/31PG
+deselected (Docker unavailable), new23pure+12PG cases; Ruff/API contract PASS.
+Final CI pending, NOT INSTALLED; live remains PR142/fe918a4. New VPS/Google/paid
+calls0, briefings off, whole Stage3 partial.
+[Scope and verification](handoff/JARVIS_TASK_EFFORT_2026-11-30.md).
+
+30 November 2026-11-30T10:20:36.267839+00:00: **PR142/fe918a4 INSTALLED**, both VERIFIED,
+one apply exit0/reconcile0. OPEN129/audit+ledgerPASS/4/0/0, five pinned services
+noOOM/restart0/voiceIDLE, same primary DB. Four public test tasks/eight Telegram
+snapshot reports PASS; only4IDs archived, real records/projects/priorities/deadlines/
+reminder docs unchanged, open-state deltas0. All26replies SENT.
+All27old archives preserved+3new, cap512MiB unchanged; pre/post PC decrypt/full
+isolated restore and installed recovery PC verify PASS. Paid/Google0, briefings off.
+CI3405pass/1skip/1warning. Whole Stage3 remains partial.
+[Installed release and limits](handoff/JARVIS_TASK_DEADLINES_INSTALLED_2026-11-30.md).
+Earlier PREPARED/NOT INSTALLED entries are historical and superseded.
+
+30 November 2026-11-30T09:45:30.332617+00:00: PR142/fe918a4 **PREPARED NOT INSTALLED**.
+CI3405pass/1skip/1warning; one exact-source build/stock prepare/inspect PASS.
+Protected PC package independently decrypted/all pins/model/Calendar keys same.
+Live PR141 both VERIFIED/same5IDs/start/images/noOOM/restart0/OPEN126/audit+ledgerPASS/
+voiceIDLE. All27archives preserved, cap512MiB unchanged/free202389392B.
+Fresh RAM dump7986960B; stock measured forecast x2+
+65536B envelope/copy+2MiB reserve needs50412128B, no rotation.
+This is NOT a3×65MiB universal guarantee; fresh measurement/actual remaining-budget
+checks mandatory before install. Apply0/Telegram/Google/paid calls0, briefings off.
+Separate exact install approval required; prep window ends2026-11-30T10:39:17+00:00.
+[Ready package and bounded4-task acceptance plan](handoff/JARVIS_TASK_DEADLINES_RELEASE_PREPARED_2026-11-30.md).
+
 30 November local next step: explicit date-only task deadlines, separate from
 reminder due_at, plus today/tomorrow/overdue/undated paginated read-only views.
 Existing Audit/profile/source/title/hash/version bindings, no schema/services/
 permissions or notification/Calendar actions. Local80passed/19deselected, new31pure/
-9PG cases; local PG NOT RUN (Docker unavailable). Ruff/contracts/diff PASS,
-final CI pending. NOT INSTALLED; new VPS/Telegram/Google/paid calls0, briefings off.
+9PG cases; local PG NOT RUN (Docker unavailable). Ruff/contracts/diff/secret guard
+PASS. Draft PR142/fe918a4 CI46387654397 SUCCESS:3405passed/1skipped/1warning за676.11с;
+merge0c2f5ec5/tree a76ce232 reverified equal HEAD. All40new cases included, overlap
+1014/44/80 not added. Starlette pytest + Node20/forced24 workflow warnings retained;
+advisories0/Bandit0MED-HIGH/125reviewedLOW. Rootful/Ubuntu probes PASS, not live VPS.
+NOT INSTALLED; new VPS/Telegram/Google/paid calls0, briefings off. Stage3 partial.
 [Scope and verification](handoff/JARVIS_TASK_DEADLINES_2026-11-30.md).
 
 30 November 2026-11-30T08:44:50.865414+00:00: **PR141/77b6846 INSTALLED**, both VERIFIED,
