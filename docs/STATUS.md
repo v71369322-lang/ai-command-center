@@ -1,5 +1,13 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November local continuation: project department views and complete paginated
+open-task lists implemented; explicit leading title labels only, authoritative
+project binding, no AI inference/migration/writes. New29pure+4PG cases; local
+71passed/18deselected across departments/workload/memory, PG NOT RUN locally
+(Docker unavailable). Ruff/contract/diff/current-secret guard PASS. Final CI pending,
+NOT INSTALLED, new VPS/Telegram/Google/paid calls0; whole Stage3 remains partial.
+[Scope, examples and verification](handoff/JARVIS_DEPARTMENTS_2026-11-30.md).
+
 30 November 2026-11-30T05:33:19.752512+00:00: **PR140/d497f17 INSTALLED**, includes PR139;
 one apply exit0, reconcile0, both VERIFIED. OPEN123/audit+ledgerPASS/actual4/
 reserved0/uncertain0; five exact services/noOOM/restart0/voiceIDLE, same primary DB.

@@ -50,6 +50,10 @@ def parse(value):
     """Deliberately bounded phrases; no model calls or guessed dates/categories."""
     text = ' '.join(value.strip().split()).rstrip('.!?')
     low = text.lower()
+    from .personal_departments import parse as parse_departments
+    departments = parse_departments(text)
+    if departments:
+        return departments
     from .personal_workload import parse as parse_workload
     workload = parse_workload(text)
     if workload:
@@ -271,6 +275,10 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     intent = parse(value)
     if intent is None:
         return False
+    if intent['action'] in {'personal_departments', 'invalid_departments'}:
+        from .personal_departments import render as departments_render
+        bridge.finish(session, iid, departments_render(bridge, session, intent))
+        return True
     if intent['action'] == 'personal_workload':
         from .personal_workload import render as workload_render
         bridge.finish(session, iid, workload_render(bridge, session))
