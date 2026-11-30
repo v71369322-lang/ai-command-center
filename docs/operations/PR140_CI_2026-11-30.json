@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "pr": 140,
+  "status": "IMPLEMENTED_VERIFIED_NOT_INSTALLED",
+  "stage": 3,
+  "stage_complete": false,
+  "source_revision": "d497f1771f32427ac48d609956146244a78c4c92",
+  "merge_ref": "237ddd2d2a3d97602426586beb2ee35dea0976d7",
+  "identical_tree": "03ed9891f0fe2a4fa2cfe9f0ddd45090ac581974",
+  "ci_run": 46353754628,
+  "conclusion": "success",
+  "full_suite": {
+    "passed": 3332,
+    "skipped": 1,
+    "warnings": 2,
+    "seconds": 790.21
+  },
+  "warnings": [
+    "Starlette TestClient/httpx deprecation",
+    "Pydantic unsupported field alias"
+  ],
+  "new_cases": {
+    "pure": 20,
+    "pg_mock": 6,
+    "total": 26
+  },
+  "overlapping_infra_passed": 1014,
+  "overlapping_speech_passed": 44,
+  "local_pure_overlapping_passed": 36,
+  "local_pg": "NOT_RUN_DOCKER_ENGINE_UNAVAILABLE",
+  "bandit_medium_high": 0,
+  "bandit_reviewed_low": 125,
+  "python_advisories": 0,
+  "npm_advisories": 0,
+  "installed": false,
+  "live_acceptance": false,
+  "new_vps_access": false,
+  "provider_calls": 0,
+  "paid_calls": 0,
+  "calendar_calls": 0,
+  "new_schema": false,
+  "new_services": false,
+  "new_permissions": false,
+  "briefing_activation": false,
+  "unknown_task_duration_and_structured_deadlines": true,
+  "occupancy_and_overload_not_inferred": true,
+  "last_verified_live_source": "3cf2e052c6043981ed5cc80bfd0fdff140bfeec4"
+}

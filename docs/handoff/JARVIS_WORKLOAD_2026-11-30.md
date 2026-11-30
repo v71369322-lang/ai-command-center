@@ -35,13 +35,46 @@ Telegram update возвращает прежний snapshot. Чужие sender/
 
 Локально20новых pure cases PASS; вместе с существующей eligibility suite36passed,
 6PG cases deselected (это NOT RUN, неPASS). Ruff/diff/current runtime secret guard
-проверяются; local Docker engine недоступен, PG подтверждает только финальный CI.
+PASS; local Docker engine недоступен, PG подтверждает только финальный CI.
 Новые PG/mock cases: все состояния/проекты/приоритет/replay без side effects,
 halt/recovery (два), owner/profile isolation, отказ corrupt priority и настоящий
-polling protocol/restart без дубликатов. Итоговый exact HEAD/merge-ref CI pending.
+polling protocol/restart без дубликатов. Итоговый CI46353754628 SUCCESS:3332passed/1skipped/2warnings за790.21с.
+Все26новых cases (20pure/6PG mock) входят в полный набор. Перекрывающиеся
+infra1014/speech44/local36 не прибавляются. Exact HEAD `d497f1771f32427ac48d609956146244a78c4c92`,
+merge-ref `237ddd2d2a3d97602426586beb2ee35dea0976d7`, одинаковое дерево `03ed9891f0fe2a4fa2cfe9f0ddd45090ac581974`.
+Python/npm advisories0, Bandit0MED/HIGH/125 reviewed LOW; web/browser, rootful
+isolated restore/restart/persistence/permissions и Ubuntu probes PASS.
+CI не является VPS/rootless/phone/ASR acceptance. Исходники после CI не менялись.
+[Проверяемые итоговые данные](../operations/PR140_CI_2026-11-30.json).
 
 Новые VPS/provider/Telegram/Google calls, paid AI, merge/deployment, очистка и
 настройки брифингов не разрешались и не выполнялись. Future exact server package/
 install требуют отдельного scope. Общий этап3 этим обзором не завершается: память,
 согласованная проактивность, нагрузка со временем, наставнический интеллект и
 оставшиеся ограничения этапа2 не объявляются готовыми.
+
+## Проверяемый план будущего выпуска (не разрешение)
+
+1. Отдельный scope на свежую read-only серверную сверку и подготовку exact
+   источника PR140 с сохранением PR139. Проверить фактический predecessor,
+   исходники/CI/images, quota/dump reserve и неизменность model/Calendar keys.
+2. После exact package/inspect и отдельного разрешения установки — stock
+   backup/PC decrypt/full isolated restore, один apply/interlocks/postcheck.
+   При ошибке сначала actual target reconciliation, без apply retry или
+   ручной подмены журналов. Не ослаблять strict heartbeat/source checks.
+3. Снять baseline реальных личных записей. В live Telegram использовать только
+   отдельно разрешённые public test IDs: по одной записи на каждый open state,
+   явно назначить два существующих раздела и приоритет. Сверять приращения к
+   baseline, а не требовать нулевой реальный реестр. Получить обзор, проверить
+   отсутствие done/archive/non-task и порядок активных дел. Новая акустическая
+   проверка этим не подменяется; mock replay не выдавать за real update replay.
+4. Архивировать только созданные public test IDs. Повторный обзор возвращает
+   исходные счётчики; owner business records/даты/приоритеты неизменны.
+   Проверить outbox/ledger/heartbeats и postbackup/PC/full isolated restore.
+   Google/paid AI/автобрифинги/чужие проекты не затрагивать.
+
+Этот план не запускался в текущем локальном этапе. Часовое разрешение прошлого
+выпуска PR138 не распространяется на новый source и не продлевается.
+
+Документация и доказательства сохранены отдельно в `codex/workload-verified-evidence`;
+code PR140 остаётся Draft/unmerged. Общий этап3 не закрыт.
