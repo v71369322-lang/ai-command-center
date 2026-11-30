@@ -50,6 +50,10 @@ def parse(value):
     """Deliberately bounded phrases; no model calls or guessed dates/categories."""
     text = ' '.join(value.strip().split()).rstrip('.!?')
     low = text.lower()
+    from .personal_deadlines import parse as parse_deadlines
+    deadline = parse_deadlines(text)
+    if deadline:
+        return deadline
     from .personal_departments import parse as parse_departments
     departments = parse_departments(text)
     if departments:
@@ -227,10 +231,12 @@ def select_view(items, assignments, category, *, project_id='all', status=None, 
     if status:
         result = [r for r in result if r['status'] == status]
     if undated:
-        result = [r for r in result if r['due_at'] is None]
+        result = [r for r in result if r['due_at'] is None and r.get('task_deadline') is None]
     if through:
         result = [r for r in result if not r['due_at']
                   or datetime.fromisoformat(r['due_at']).astimezone(ZoneInfo(timezone)).date() <= through]
+        result = [r for r in result if not r.get('task_deadline')
+                  or date.fromisoformat(r['task_deadline']) <= through]
     return result
 
 
@@ -244,7 +250,12 @@ def render(bridge, session, category='task', *, period=None, limit=12, project_i
         timezone = current(session).get('timezone', 'Europe/Moscow')
         today = bridge.store.now(session).astimezone(ZoneInfo(timezone)).date()
         through = today + timedelta(days=1 if period == 'tomorrow' else 6 if period == 'week' else 0)
-    items = select_view(list(records(bridge, session).values()), assigned, category,
+    saved = records(bridge, session)
+    if category == 'task':
+        from .personal_deadlines import deadlines
+        dates = deadlines(bridge, session, saved)
+        saved = {rid: {**item, 'task_deadline': dates.get(rid, {}).get('date')} for rid, item in saved.items()}
+    items = select_view(list(saved.values()), assigned, category,
         project_id=project_id, status=status, undated=undated, through=through, timezone=timezone)
     title = {'task': 'Личные задачи', 'idea': 'Банк идей', 'note': 'Заметки', 'reminder': 'Личные напоминания'}[category]
     if undated:
@@ -257,6 +268,8 @@ def render(bridge, session, category='task', *, period=None, limit=12, project_i
     for r in items[-limit:]:
         project = labels.get(assigned.get(r['id'], {}).get('project_id'), 'Не распределён')
         when = ' · ' + r['due_at'] if r['due_at'] else ' · без срока'
+        if r.get('task_deadline'):
+            when = ' · срок ' + r['task_deadline']
         title = r['title'][:140] + ('…' if len(r['title']) > 140 else '')
         lines.append(f"• №{r['id'].rsplit(':', 1)[1]} {title} · {project} · {STATES[r['status']]}{when}")
     if not items:
@@ -275,6 +288,10 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     intent = parse(value)
     if intent is None:
         return False
+    if intent['action'] == 'deadline_view':
+        from .personal_deadlines import render as deadlines_render
+        bridge.finish(session, iid, deadlines_render(bridge, session, intent))
+        return True
     if intent['action'] in {'personal_departments', 'invalid_departments'}:
         from .personal_departments import render as departments_render
         bridge.finish(session, iid, departments_render(bridge, session, intent))
@@ -317,6 +334,9 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     if control.halted or control.recovery:
         bridge.finish(session, iid, 'Изменение личных записей на паузе. Снять остановку: /resume.')
         return True
+    if intent['action'] in {'deadline_change', 'invalid_deadline'}:
+        from .personal_deadlines import change as deadline_change
+        return deadline_change(bridge, session, iid, intent, received_at=received_at)
     if intent['action'] == 'briefing_change':
         from .personal_briefings import change
         return change(bridge, session, iid, intent)

@@ -1,11 +1,45 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November local next step: explicit date-only task deadlines, separate from
+reminder due_at, plus today/tomorrow/overdue/undated paginated read-only views.
+Existing Audit/profile/source/title/hash/version bindings, no schema/services/
+permissions or notification/Calendar actions. Local80passed/19deselected, new31pure/
+9PG cases; local PG NOT RUN (Docker unavailable). Ruff/contracts/diff PASS,
+final CI pending. NOT INSTALLED; new VPS/Telegram/Google/paid calls0, briefings off.
+[Scope and verification](handoff/JARVIS_TASK_DEADLINES_2026-11-30.md).
+
+30 November 2026-11-30T08:44:50.865414+00:00: **PR141/77b6846 INSTALLED**, both VERIFIED,
+one apply exit0/reconcile0, same primary DB, OPEN126/audit+ledgerPASS/voiceIDLE,
+five pinned services/noOOM/restart0. Real Telegram8test records/7snapshot reports
+PASS, only8IDs archived; real documents/projects/priorities unchanged and deltas0.
+29replies SENT; reports11.970–36.171s, whole sample max73.121s (not all-speed/ASR SLA).
+All24old archives preserved+3new, cap512MiB unchanged, pre/post PC decrypt/full
+isolated restore + installed encrypted recovery PC verify PASS. Paid/Google calls0,
+briefings off. CI3365pass/1skip/1warning. Whole Stage3 remains partial.
+[Installed release and limits](handoff/JARVIS_DEPARTMENTS_INSTALLED_2026-11-30.md).
+Older PREPARED/NOT INSTALLED entries below are historical and superseded.
+
+30 November 2026-11-30T08:15:06.749254+00:00: PR141/77b6846 **PREPARED NOT INSTALLED**.
+Final CI3365pass/1skip/1warning; one exact-source build/stock prepare/inspect PASS,
+protected PC encrypted package independently decrypted/pins/model/Calendar keys
+unchanged. Live PR140/d497f17 both VERIFIED/same5IDs/start/images/noOOM/restart0,
+OPEN123/audit+ledgerPASS/voiceIDLE. All24archives preserved, active512MiB cap
+unchanged/free226217055B; rotation0/apply0/paid/Telegram/Google calls0,
+briefings off. Separate exact installation approval required; prep window ends
+2026-11-30T09:11:34+00:00; it does not authorize deployment or a new stage.
+[Ready package and bounded8-test install plan](handoff/JARVIS_DEPARTMENTS_RELEASE_PREPARED_2026-11-30.md).
+
 30 November local continuation: project department views and complete paginated
 open-task lists implemented; explicit leading title labels only, authoritative
 project binding, no AI inference/migration/writes. New29pure+4PG cases; local
 71passed/18deselected across departments/workload/memory, PG NOT RUN locally
-(Docker unavailable). Ruff/contract/diff/current-secret guard PASS. Final CI pending,
-NOT INSTALLED, new VPS/Telegram/Google/paid calls0; whole Stage3 remains partial.
+(Docker unavailable). Ruff/contract/diff/current-secret guard PASS. Draft PR141/
+77b6846 CI46374174684 SUCCESS:3365passed/1skipped/1warning за801.15с;
+merge17c6a6e5/tree def5be05 matches HEAD. New33cases included; overlap1014/44/71
+not added. Starlette pytest warning and pinned Actions Node20/forced24 warning
+retained; advisories0/Bandit0MED-HIGH/125reviewedLOW. Rootful/Ubuntu probes PASS,
+NOT live VPS/rootless acceptance. NOT INSTALLED, new VPS/Telegram/Google/paid calls0;
+whole Stage3 remains partial.
 [Scope, examples and verification](handoff/JARVIS_DEPARTMENTS_2026-11-30.md).
 
 30 November 2026-11-30T05:33:19.752512+00:00: **PR140/d497f17 INSTALLED**, includes PR139;
