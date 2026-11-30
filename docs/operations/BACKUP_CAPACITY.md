@@ -1,5 +1,12 @@
 # Проверка запаса и предложение ротации резервных копий
 
+30Nov03:47UTC: PR138/3cf2e05 installed and both journals VERIFIED after explicit owner
+approval. Current shared storage cap512MiB, used287252446B/free249618466B. All18
+original DB archives preserved, +3 new, no deletions. Automatic retention remains off.
+[Installed proof and recovery](../handoff/JARVIS_PR138_INSTALLED_2026-11-30.md).
+
+Earlier proposed/not-activated paragraph below records the pre-install state.
+
 Предлагаемая поправка30Nov повышает shared ciphertext storage cap до512MiB.
 На действующем bf622ca остаётся256MiB; новый cap не активирован и требует
 отдельного точного deployment/operator approval. Размер одного dump64MiB и

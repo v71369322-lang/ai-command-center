@@ -1251,6 +1251,17 @@ class TelegramBridge:
                 if result is not None:
                     results.append(result)
         self.guard()
+        # All fetched controls have now run. In personal-assistant mode, durable
+        # replies need not wait for background reminder/result collection. The
+        # existing sender still checks audit, source, recipient and revocation;
+        # both drains share the same twenty-delivery budget.
+        from .assistant_policy import assistant_only
+        if assistant_only() and (reply_pending or updates):
+            for _ in range(20 - len(results)):
+                result = self.deliver_one()
+                if result is None:
+                    break
+                results.append(result)
         self.collect_results()
         for _ in range(20 - len(results)):
             result = self.deliver_one()

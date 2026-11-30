@@ -1,0 +1,200 @@
+{
+  "source_revision": "3cf2e052c6043981ed5cc80bfd0fdff140bfeec4",
+  "checked_at": "2026-11-30 03:46:10.217872+00:00",
+  "inputs": [
+    {
+      "number": "131179405",
+      "kind": "resume_confirm",
+      "test_input": null,
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 572,
+      "intake_at": "2026-11-30T03:42:30.161758+00:00",
+      "sent_at": "2026-11-30T03:42:48.384779+00:00",
+      "intake_to_sent_seconds": 18.223,
+      "reply_sha256": "a11afa5a2339f6973d21ccb2cdb451c3266c2b47f165cea61679762968ab22c7",
+      "saved_note": false,
+      "memory_matches": false
+    },
+    {
+      "number": "131179406",
+      "kind": "capture",
+      "test_input": "Запиши заметку: PR138 тест скорости один, служебная запись без срока.",
+      "state": "ARCHIVED",
+      "reply_state": "SENT",
+      "message_id": 577,
+      "intake_at": "2026-11-30T03:42:54.710818+00:00",
+      "sent_at": "2026-11-30T03:43:01.785549+00:00",
+      "intake_to_sent_seconds": 7.075,
+      "reply_sha256": "d2089b29c653624ca21da155294abfc4ea60f0f63a392d529320dbd070e4e7b5",
+      "saved_note": true,
+      "memory_matches": false
+    },
+    {
+      "number": "131179407",
+      "kind": "capture",
+      "test_input": "Запиши заметку: PR138 тест скорости два, служебная запись без срока.",
+      "state": "ARCHIVED",
+      "reply_state": "SENT",
+      "message_id": 578,
+      "intake_at": "2026-11-30T03:43:11.205542+00:00",
+      "sent_at": "2026-11-30T03:43:19.057091+00:00",
+      "intake_to_sent_seconds": 7.852,
+      "reply_sha256": "02b3eede7d9e22a25c958c3cb8b10a526c650d4a41fefe180a648202edaef889",
+      "saved_note": true,
+      "memory_matches": false
+    },
+    {
+      "number": "131179408",
+      "kind": "capture",
+      "test_input": "Запиши заметку: PR138 тест скорости три, служебная запись без срока.",
+      "state": "ARCHIVED",
+      "reply_state": "SENT",
+      "message_id": 579,
+      "intake_at": "2026-11-30T03:43:20.541343+00:00",
+      "sent_at": "2026-11-30T03:43:26.698154+00:00",
+      "intake_to_sent_seconds": 6.157,
+      "reply_sha256": "a9fd4dd6c02542cb46cb911228626ea13411929e10a2b11e95b697f5dd85c27c",
+      "saved_note": true,
+      "memory_matches": false
+    },
+    {
+      "number": "131179409",
+      "kind": "capture",
+      "test_input": "Запиши заметку: PR138 тест скорости четыре, служебная запись без срока.",
+      "state": "ARCHIVED",
+      "reply_state": "SENT",
+      "message_id": 580,
+      "intake_at": "2026-11-30T03:43:28.338723+00:00",
+      "sent_at": "2026-11-30T03:43:37.575371+00:00",
+      "intake_to_sent_seconds": 9.237,
+      "reply_sha256": "c8b24820ad57def80fe33e3ee8b19303777c4c4a21b85f84a57799f3af29bb2d",
+      "saved_note": true,
+      "memory_matches": false
+    },
+    {
+      "number": "131179410",
+      "kind": "capture",
+      "test_input": "Найди в памяти PR138",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 582,
+      "intake_at": "2026-11-30T03:43:51.671870+00:00",
+      "sent_at": "2026-11-30T03:44:00.980721+00:00",
+      "intake_to_sent_seconds": 9.309,
+      "reply_sha256": "a4e244737c9f86f13b89a1948b3d108274ffb21d6319b71fc3472320a2d8e2b8",
+      "saved_note": false,
+      "memory_matches": true
+    },
+    {
+      "number": "131179411",
+      "kind": "archive_request",
+      "test_input": null,
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 587,
+      "intake_at": "2026-11-30T03:44:18.342687+00:00",
+      "sent_at": "2026-11-30T03:44:28.287037+00:00",
+      "intake_to_sent_seconds": 9.944,
+      "reply_sha256": "6142cdc8ec5f51e38cff39d9d6e8c747567bcf65922209a8f785882e367655e4",
+      "saved_note": false,
+      "memory_matches": false
+    },
+    {
+      "number": "131179412",
+      "kind": "archive_request",
+      "test_input": null,
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 588,
+      "intake_at": "2026-11-30T03:44:34.546141+00:00",
+      "sent_at": "2026-11-30T03:45:02.551373+00:00",
+      "intake_to_sent_seconds": 28.005,
+      "reply_sha256": "6ba0a6e4bc5c498991265b827457e3ed8fbbdcc3d763604f26e3dca321a66311",
+      "saved_note": false,
+      "memory_matches": false
+    },
+    {
+      "number": "131179413",
+      "kind": "archive_request",
+      "test_input": null,
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 589,
+      "intake_at": "2026-11-30T03:44:45.176837+00:00",
+      "sent_at": "2026-11-30T03:45:05.301968+00:00",
+      "intake_to_sent_seconds": 20.125,
+      "reply_sha256": "5cada85b4e434e4273a29e99647e0dc24cdb5a551416d757093cdc423b764142",
+      "saved_note": false,
+      "memory_matches": false
+    },
+    {
+      "number": "131179414",
+      "kind": "archive_request",
+      "test_input": null,
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 590,
+      "intake_at": "2026-11-30T03:44:51.567699+00:00",
+      "sent_at": "2026-11-30T03:45:07.494213+00:00",
+      "intake_to_sent_seconds": 15.927,
+      "reply_sha256": "3dbc46307da1ef48f24cf190f29057bda88b7d2c595731946beabc82ee7f1d2f",
+      "saved_note": false,
+      "memory_matches": false
+    },
+    {
+      "number": "131179415",
+      "kind": "capture",
+      "test_input": "Найди в памяти PR138",
+      "state": "DONE",
+      "reply_state": "SENT",
+      "message_id": 592,
+      "intake_at": "2026-11-30T03:45:13.232829+00:00",
+      "sent_at": "2026-11-30T03:45:22.792141+00:00",
+      "intake_to_sent_seconds": 9.559,
+      "reply_sha256": "ed9906eff941871700f2d236b88b32c92647a617c476e115142a1135af10669f",
+      "saved_note": false,
+      "memory_matches": false
+    }
+  ],
+  "test_records": {
+    "131179406": {
+      "state": "ARCHIVED",
+      "task_id": null
+    },
+    "131179407": {
+      "state": "ARCHIVED",
+      "task_id": null
+    },
+    "131179408": {
+      "state": "ARCHIVED",
+      "task_id": null
+    },
+    "131179409": {
+      "state": "ARCHIVED",
+      "task_id": null
+    }
+  },
+  "audit_verified": true,
+  "financial_ledger_verified": true,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 120,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "event_counts": {
+    "telegram_google_agenda_read": 0,
+    "owner_personal_briefings_changed": 0,
+    "telegram_resume_card_consumed": 1
+  },
+  "read_only": true,
+  "checks_passed": true,
+  "real_telegram_ui_verified": true,
+  "final_memory_zero_matches_ui_verified": true,
+  "paid_calls": 0,
+  "calendar_writes": 0,
+  "scheduled_briefings_activated": false
+}
