@@ -1,5 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November local Stage3: Draft PR140/sourced497f17 implements on-demand personal
+workload by project and five open states, saved owner-priority suggestions, explicit
+unknown hours/deadlines. Reuses checked records/history and existing delivery,
+read-only during halt/recovery; no schema/services/permissions added. CI46353754628 SUCCESS:3332passed/1skipped/2warnings за790.21с.
+New26cases (20pure/6PG mock) included; local36/infra1014/speech44 overlap. Linux
+CI passed, local PG not run (Docker engine unavailable). Exact merge237ddd2d/
+tree03ed9891 verified. NOT INSTALLED; new VPS/provider/Calendar/paid calls0,
+briefings off. Last verified live remains PR138/3cf2e05; PR139 also not installed.
+Whole Stage3 NOT complete; no hours/capacity/overload or fresh voice acceptance claim.
+[Current feature, limits and separate release acceptance plan](handoff/JARVIS_WORKLOAD_2026-11-30.md).
+
 30 November local continuation: Draft PR139/sourcec184266 VERIFIED IN CI, NOT INSTALLED.
 Ready personal replies drain through the existing guarded sender after all fetched
 controls and before background collection; same20budget, audit/FIFO/source/recipient/
