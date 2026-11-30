@@ -1,5 +1,12 @@
 # Проверка запаса и предложение ротации резервных копий
 
+30Nov05:33UTC: current PR140/d497f17 installed, both VERIFIED. Storage cap512MiB
+unchanged, used310653857B/free226217055B. All21previous DB archives
+preserved+3new, delete0. Pre/post independent PC decrypt/full isolated restore PASS.
+[Current installed proof](../handoff/JARVIS_WORKLOAD_INSTALLED_2026-11-30.md).
+
+Older snapshots below retain their dates.
+
 30Nov03:47UTC: PR138/3cf2e05 installed and both journals VERIFIED after explicit owner
 approval. Current shared storage cap512MiB, used287252446B/free249618466B. All18
 original DB archives preserved, +3 new, no deletions. Automatic retention remains off.
