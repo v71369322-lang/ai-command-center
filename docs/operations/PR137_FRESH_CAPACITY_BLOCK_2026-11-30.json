@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-30T02:45:24.035167+00:00",
+  "current_dump_bytes": 7721986,
+  "estimated_archive_upper_bound": 7726522,
+  "required_free": 25276718,
+  "projected_free": 24967772,
+  "capacity_fits": false,
+  "source_and_package_inspection": "PASS",
+  "file_deletions": 0,
+  "backup_created": false,
+  "status": "PR137_NOT_APPLIED_FRESH_CAPACITY_PRECONDITION_FAILED",
+  "source_revision": "ece89243742cf1ccd7ad6cca4178af70eb85cda8",
+  "live_source": "bf622ca14d95844cfe85b57eeb07154c0edc923f",
+  "live_bundle": "eb834ebd1bb05b84a0d3c26a7aee922c64b827294a48321e6632c833a12edfac",
+  "current_quota": 268435456,
+  "proposed_quota": 536870912,
+  "extra_storage_cap_bytes": 268435456,
+  "shortfall_bytes": 308946,
+  "disk_free": 21012901888,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 117,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "audit_verified": true,
+  "apply_attempts": 0,
+  "new_limit_activated": false,
+  "paid_calls": 0,
+  "calendar_writes": 0
+}

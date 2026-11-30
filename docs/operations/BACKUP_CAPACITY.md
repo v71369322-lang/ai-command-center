@@ -1,9 +1,16 @@
 # Проверка запаса и предложение ротации резервных копий
 
+Предлагаемая поправка30Nov повышает shared ciphertext storage cap до512MiB.
+На действующем bf622ca остаётся256MiB; новый cap не активирован и требует
+отдельного точного deployment/operator approval. Размер одного dump64MiB и
+filesystem reserve1GiB сохраняются. При текущих264012294B это позволяет оставить
+архивы на сервере; для ближайшей установки ротация не понадобится.
+
 Новая операторская команда `python -m command_center.deployment backup-capacity
 --active-state /home/acc-control/f30/state` только читает. Она не является
 разрешением на ротацию, не удаляет файлы, не создаёт backup/lock, не меняет quota
-и не включает автоматическое удаление. Текущая quota остаётся256MiB.
+и не включает автоматическое удаление. Cap задаётся версией stock writer/helper;
+его изменение не разрешается одним результатом capacity inspection.
 
 Используются существующий verified deployment и VERIFIED activation, shared lock
 уже существующего deployment.lock и штатная криптографическая verify_backup.
