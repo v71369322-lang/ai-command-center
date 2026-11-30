@@ -50,6 +50,10 @@ def parse(value):
     """Deliberately bounded phrases; no model calls or guessed dates/categories."""
     text = ' '.join(value.strip().split()).rstrip('.!?')
     low = text.lower()
+    from .personal_workload import parse as parse_workload
+    workload = parse_workload(text)
+    if workload:
+        return workload
     from .personal_briefings import parse as parse_briefing
     briefing = parse_briefing(text)
     if briefing:
@@ -267,6 +271,10 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     intent = parse(value)
     if intent is None:
         return False
+    if intent['action'] == 'personal_workload':
+        from .personal_workload import render as workload_render
+        bridge.finish(session, iid, workload_render(bridge, session))
+        return True
     if intent['action'] == 'briefing_status':
         from .personal_briefings import status
         bridge.finish(session, iid, status(bridge, session))
