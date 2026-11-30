@@ -1,5 +1,17 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November 2026-11-30T03:47:44.680782+00:00: **PR138/3cf2e05 INSTALLED**, both VERIFIED,
+OPEN120/auditPASS/ledger actual4/reserved0/uncertain0, five exact services/noOOM/
+restart0/voiceIDLE, same authoritative DB. Storage cap512MiB active, all18 original
+archives preserved +3 new, delete0; pre/post PC decrypt/full isolated restore PASS,
+installed encrypted recovery independently PC verified. One apply exit1 then two
+stock reconcile attempts (final SUCCESS), no apply retry/manual journals/guard weakening.
+Real owner resume + four Telegram notes/search/archive acceptance PASS; notes6.157–9.237s
+intake→SENT, whole four-note span42.865s, service replies up to28.005s; no guaranteed
+phone/ASR SLA. Paid AI/Google calls0, briefings remain off. CI3302pass/1skip/2warnings.
+[Installed version, evidence, remaining scope](handoff/JARVIS_PR138_INSTALLED_2026-11-30.md).
+Older PREPARED/approval-needed paragraphs below are historical and superseded by this entry.
+
 30 November 2026-11-30T03:17:23.747100+00:00: PR138/source3cf2e05 PREPARED NOT INSTALLED.
 CI46343171482 SUCCESS:3302passed/1skipped/2warnings. Exact new
 candidate/preparation/images and protected encrypted PC package verified, model/
