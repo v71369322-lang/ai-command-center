@@ -50,6 +50,10 @@ def parse(value):
     """Deliberately bounded phrases; no model calls or guessed dates/categories."""
     text = ' '.join(value.strip().split()).rstrip('.!?')
     low = text.lower()
+    from .personal_effort import parse as parse_effort
+    effort = parse_effort(text)
+    if effort:
+        return effort
     from .personal_deadlines import parse as parse_deadlines
     deadline = parse_deadlines(text)
     if deadline:
@@ -288,6 +292,10 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     intent = parse(value)
     if intent is None:
         return False
+    if intent['action'] in {'effort_view', 'invalid_effort_view'}:
+        from .personal_effort import render as effort_render
+        bridge.finish(session, iid, effort_render(bridge, session, intent))
+        return True
     if intent['action'] == 'deadline_view':
         from .personal_deadlines import render as deadlines_render
         bridge.finish(session, iid, deadlines_render(bridge, session, intent))
@@ -334,6 +342,9 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     if control.halted or control.recovery:
         bridge.finish(session, iid, 'Изменение личных записей на паузе. Снять остановку: /resume.')
         return True
+    if intent['action'] in {'effort_change', 'invalid_effort'}:
+        from .personal_effort import change as effort_change
+        return effort_change(bridge, session, iid, intent)
     if intent['action'] in {'deadline_change', 'invalid_deadline'}:
         from .personal_deadlines import change as deadline_change
         return deadline_change(bridge, session, iid, intent, received_at=received_at)

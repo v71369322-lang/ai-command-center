@@ -1,5 +1,14 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November local continuation: owner task estimates and explicit per-request daily
+budget implemented over existing Audit/source/profile/title/version guards.
+Active tasks due today only, missing estimates explicit,20% reserve rounded up;
+no guessed availability/Calendar/reminder/status changes. Local103passed/31PG
+deselected (Docker unavailable), new23pure+12PG cases; Ruff/API contract PASS.
+Final CI pending, NOT INSTALLED; live remains PR142/fe918a4. New VPS/Google/paid
+calls0, briefings off, whole Stage3 partial.
+[Scope and verification](handoff/JARVIS_TASK_EFFORT_2026-11-30.md).
+
 30 November 2026-11-30T10:20:36.267839+00:00: **PR142/fe918a4 INSTALLED**, both VERIFIED,
 one apply exit0/reconcile0. OPEN129/audit+ledgerPASS/4/0/0, five pinned services
 noOOM/restart0/voiceIDLE, same primary DB. Four public test tasks/eight Telegram
