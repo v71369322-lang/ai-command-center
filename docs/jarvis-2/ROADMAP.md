@@ -4,7 +4,8 @@
 
 Следующий локальный пункт: явная дата выполнения задачи отдельно от времени
 напоминания, просмотр today/tomorrow/overdue/undated без выдуманного времени,
-автоуведомлений и Google writes. **НЕ УСТАНОВЛЕН**, final CI pending.
+автоуведомлений и Google writes. Draft PR142/fe918a4, CI3405passed/1skipped/1warning.
+**НЕ УСТАНОВЛЕН**; завершение всего этапа3 не заявлено.
 [Scope](../handoff/JARVIS_TASK_DEADLINES_2026-11-30.md).
 
 Последняя подтверждённая установка — **PR141/77b6846**, оба журнала VERIFIED,

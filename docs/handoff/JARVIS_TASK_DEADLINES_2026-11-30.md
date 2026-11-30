@@ -43,11 +43,25 @@ Replay прежнего Telegram update не создаёт повторного
 
 Локально80passed/19deselected на deadlines/workload/departments: new31pure,
 previous49pure overlap. New9real-PG protocol cases локально NOT RUN:
-Docker Desktop Linux engine unavailable. CI должен проверить set/clear/replay/
+Docker Desktop Linux engine unavailable. Linux CI проверил set/clear/replay/
 restart, старые reminders/records без изменений, stop/recovery, owner/profile
 isolation, отсутствие timezone, unknown/done/archive и corrupt date/hash/version/
-actor. Ruff/contract/coding-requirements/diff PASS. Финальный CI ожидается после PR;
-родительский3365pass не является проверкой нового source.
+actor. Ruff/contract/coding-requirements/diff/current-runtime-secret guard PASS;
+последний не универсальный детектор секретов.
+
+Draft [PR142](https://github.com/v71369322-lang/ai-command-center/pull/142),
+HEAD `fe918a44ccbffa271e3022fa050976347d9f2e14`; merge-ref
+`0c2f5ec5f494a371024a89b0fc5d41d81f522b51`; одинаковое дерево
+`a76ce2327d050de51f96a3c47e2d60ff22bb0181` сверено после итогового CI.
+CI46387654397 SUCCESS: **3405passed/1skipped/1warning за676.11с**.
+Все40new cases (31pure/9PG) включены. Parent3365 и overlap infra1014/speech44/
+local80 не прибавляются. Pytest warning: Starlette TestClient/httpx deprecation;
+отдельный workflow warning: pinned Actions Node20 deprecated, forced Node24.
+Python/npm advisories0; Bandit0MED-HIGH/125retained reviewedLOW. Web/browser,
+rootful encrypted isolated restore/restart/persistence/permissions и Ubuntu
+probes PASS. Synthetic/rootful/mock CI не заменяет VPS/rootless/systemd/phone
+acceptance; нового live speed/ASR/SLA claim нет.
+[Точные доказательства](../operations/PR142_CI_2026-11-30.json).
 
 НЕ УСТАНОВЛЕНО. VPS/Telegram/Google/paid calls0, briefing activation0, merge0.
 Прежнее разрешение установки PR141 не переносится на новый код или подготовку
@@ -56,5 +70,24 @@ actor. Ruff/contract/coding-requirements/diff PASS. Финальный CI ожи
 Весь этап3 остаётся частичным: duration/capacity, более полная память и
 согласованная проактивность/наставничество не заявлены.
 
-Следующий безопасный шаг: exact final CI/merge-ref proof, затем отдельная
-подготовка выпуска. Новая live acceptance потребует точного отдельного разрешения.
+Следующий безопасный шаг: отдельно согласованная подготовка exact release;
+новая установка/live acceptance потребует точного отдельного разрешения.
+
+## Ограниченная будущая приёмка
+
+После отдельного exact release preparation/approval использовать публичные
+disposable task records, не реальные задачи владельца: задать сегодня/завтра/
+явную прошлую дату, оставить одну без срока. Сверить каждый список, категории и
+состояния, снять один срок, повторить прежний update и проверить отсутствие
+дубля. Невалидная дата, неоднозначное время, done/archive, чужой sender/profile и
+обычная остановка должны отказать в изменении; чтение при остановке допустимо.
+Проверить original documents/reminder due_at/права/ledger до/после и отсутствие
+нового Calendar event, reminder delivery или расписания брифинга. Архивировать
+только согласованные тестовые IDs. Telegram tests/PG mocks не означают новую
+акустическую или телефонную проверку и не доказывают устранение всех задержек.
+
+Fresh server/journal/source/image/backup-capacity reconciliation, stock pre/post
+backups и PC decrypt/full isolated restores, install/postcheck interlocks и
+rollback/data-compatibility обязательны. Не удалять прежние архивы и не менять
+quota ради прохождения gate без отдельного точного согласования. Любая новая
+подготовка или установка получает собственный scope и срок, не старое окно PR141.

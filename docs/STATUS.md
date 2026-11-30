@@ -4,8 +4,12 @@
 reminder due_at, plus today/tomorrow/overdue/undated paginated read-only views.
 Existing Audit/profile/source/title/hash/version bindings, no schema/services/
 permissions or notification/Calendar actions. Local80passed/19deselected, new31pure/
-9PG cases; local PG NOT RUN (Docker unavailable). Ruff/contracts/diff PASS,
-final CI pending. NOT INSTALLED; new VPS/Telegram/Google/paid calls0, briefings off.
+9PG cases; local PG NOT RUN (Docker unavailable). Ruff/contracts/diff/secret guard
+PASS. Draft PR142/fe918a4 CI46387654397 SUCCESS:3405passed/1skipped/1warning за676.11с;
+merge0c2f5ec5/tree a76ce232 reverified equal HEAD. All40new cases included, overlap
+1014/44/80 not added. Starlette pytest + Node20/forced24 workflow warnings retained;
+advisories0/Bandit0MED-HIGH/125reviewedLOW. Rootful/Ubuntu probes PASS, not live VPS.
+NOT INSTALLED; new VPS/Telegram/Google/paid calls0, briefings off. Stage3 partial.
 [Scope and verification](handoff/JARVIS_TASK_DEADLINES_2026-11-30.md).
 
 30 November 2026-11-30T08:44:50.865414+00:00: **PR141/77b6846 INSTALLED**, both VERIFIED,
