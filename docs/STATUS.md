@@ -1,5 +1,15 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November 2026-11-30T05:09:07.114967+00:00: PR140/d497f17 **SERVER PACKAGE PREPARED, NOT INSTALLED**.
+CI3332pass/1skip/2warnings; exact source images/candidate/preparation stock-inspected,
+protected encrypted PC package independently decrypted/pins/model/Calendar keys
+unchanged. Live PR138/3cf2e05 both VERIFIED/same5IDs/starts/images/noOOM/restart0,
+OPEN120/auditPASS/ledger4/0/0/voiceIDLE. All21archives preserved, active512MiB quota
+unchanged/free249618466B; no rotation needed. First shell failed before checkout
+(CRLF), newline-only repair then build PASS; prepare1/apply0/paid/provider calls0.
+Separate exact install approval required; prep scope expires2026-11-30T05:58:16.740600+00:00.
+[Ready package, exact pins and bounded8-test acceptance](handoff/JARVIS_WORKLOAD_RELEASE_PREPARED_2026-11-30.md).
+
 30 November local Stage3: Draft PR140/sourced497f17 implements on-demand personal
 workload by project and five open states, saved owner-priority suggestions, explicit
 unknown hours/deadlines. Reuses checked records/history and existing delivery,
