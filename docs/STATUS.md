@@ -1,5 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November 2026-11-30T08:44:50.865414+00:00: **PR141/77b6846 INSTALLED**, both VERIFIED,
+one apply exit0/reconcile0, same primary DB, OPEN126/audit+ledgerPASS/voiceIDLE,
+five pinned services/noOOM/restart0. Real Telegram8test records/7snapshot reports
+PASS, only8IDs archived; real documents/projects/priorities unchanged and deltas0.
+29replies SENT; reports11.970–36.171s, whole sample max73.121s (not all-speed/ASR SLA).
+All24old archives preserved+3new, cap512MiB unchanged, pre/post PC decrypt/full
+isolated restore + installed encrypted recovery PC verify PASS. Paid/Google calls0,
+briefings off. CI3365pass/1skip/1warning. Whole Stage3 remains partial.
+[Installed release and limits](handoff/JARVIS_DEPARTMENTS_INSTALLED_2026-11-30.md).
+Older PREPARED/NOT INSTALLED entries below are historical and superseded.
+
 30 November 2026-11-30T08:15:06.749254+00:00: PR141/77b6846 **PREPARED NOT INSTALLED**.
 Final CI3365pass/1skip/1warning; one exact-source build/stock prepare/inspect PASS,
 protected PC encrypted package independently decrypted/pins/model/Calendar keys

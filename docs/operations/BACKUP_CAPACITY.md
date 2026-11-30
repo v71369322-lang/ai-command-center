@@ -1,5 +1,11 @@
 # Проверка запаса и предложение ротации резервных копий
 
+30Nov PR141/77b6846 installed: all24previous archives preserved +3new, delete0,
+active512MiB unchanged; used334481520B/free202389392B.
+Pre/post PC decrypt/full isolated restores and installed recovery PC proof PASS.
+[Current installed evidence](../handoff/JARVIS_DEPARTMENTS_INSTALLED_2026-11-30.md).
+
+
 30Nov05:33UTC: current PR140/d497f17 installed, both VERIFIED. Storage cap512MiB
 unchanged, used310653857B/free226217055B. All21previous DB archives
 preserved+3new, delete0. Pre/post independent PC decrypt/full isolated restore PASS.
