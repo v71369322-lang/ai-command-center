@@ -1,5 +1,17 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November 2026-11-30T09:45:30.332617+00:00: PR142/fe918a4 **PREPARED NOT INSTALLED**.
+CI3405pass/1skip/1warning; one exact-source build/stock prepare/inspect PASS.
+Protected PC package independently decrypted/all pins/model/Calendar keys same.
+Live PR141 both VERIFIED/same5IDs/start/images/noOOM/restart0/OPEN126/audit+ledgerPASS/
+voiceIDLE. All27archives preserved, cap512MiB unchanged/free202389392B.
+Fresh RAM dump7986960B; stock measured forecast x2+
+65536B envelope/copy+2MiB reserve needs50412128B, no rotation.
+This is NOT a3×65MiB universal guarantee; fresh measurement/actual remaining-budget
+checks mandatory before install. Apply0/Telegram/Google/paid calls0, briefings off.
+Separate exact install approval required; prep window ends2026-11-30T10:39:17+00:00.
+[Ready package and bounded4-task acceptance plan](handoff/JARVIS_TASK_DEADLINES_RELEASE_PREPARED_2026-11-30.md).
+
 30 November local next step: explicit date-only task deadlines, separate from
 reminder due_at, plus today/tomorrow/overdue/undated paginated read-only views.
 Existing Audit/profile/source/title/hash/version bindings, no schema/services/
