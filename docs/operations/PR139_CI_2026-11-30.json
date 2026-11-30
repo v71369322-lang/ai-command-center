@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "pr": 139,
+  "status": "LOCAL_IMPLEMENTATION_VERIFIED_NOT_INSTALLED",
+  "source_revision": "c18426688eb8e3d3dbb9c9f1e14df55b53463c40",
+  "merge_ref": "c26d2270431e7990e960ac38199d69500cf6f92c",
+  "identical_tree": "442f8c69d37692899e2c2f75083f28de775184ca",
+  "ci_run": 46350617717,
+  "conclusion": "success",
+  "full_suite": {
+    "passed": 3306,
+    "skipped": 1,
+    "warnings": 1,
+    "seconds": 792
+  },
+  "new_pg_mock_cases": 4,
+  "overlapping_infra_passed": 1014,
+  "overlapping_speech_passed": 44,
+  "local_pure": {
+    "passed": 37,
+    "linux_filesystem_skipped": 6
+  },
+  "local_pg": "NOT_RUN_DOCKER_ENGINE_UNAVAILABLE",
+  "bandit_medium_high": 0,
+  "bandit_reviewed_low": 125,
+  "python_advisories": 0,
+  "npm_advisories": 0,
+  "new_vps_access": false,
+  "installed": false,
+  "new_live_speed_measurement": false,
+  "paid_calls": 0,
+  "calendar_calls": 0,
+  "briefing_activation": false,
+  "heartbeat_failure_root_cause": "UNCONFIRMED_NOT_FIXED_BY_THIS_SCHEDULING_CHANGE"
+}
