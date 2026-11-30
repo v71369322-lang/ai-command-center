@@ -1,5 +1,15 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November 2026-11-30T08:15:06.749254+00:00: PR141/77b6846 **PREPARED NOT INSTALLED**.
+Final CI3365pass/1skip/1warning; one exact-source build/stock prepare/inspect PASS,
+protected PC encrypted package independently decrypted/pins/model/Calendar keys
+unchanged. Live PR140/d497f17 both VERIFIED/same5IDs/start/images/noOOM/restart0,
+OPEN123/audit+ledgerPASS/voiceIDLE. All24archives preserved, active512MiB cap
+unchanged/free226217055B; rotation0/apply0/paid/Telegram/Google calls0,
+briefings off. Separate exact installation approval required; prep window ends
+2026-11-30T09:11:34+00:00; it does not authorize deployment or a new stage.
+[Ready package and bounded8-test install plan](handoff/JARVIS_DEPARTMENTS_RELEASE_PREPARED_2026-11-30.md).
+
 30 November local continuation: project department views and complete paginated
 open-task lists implemented; explicit leading title labels only, authoritative
 project binding, no AI inference/migration/writes. New29pure+4PG cases; local

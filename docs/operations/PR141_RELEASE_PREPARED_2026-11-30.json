@@ -1,0 +1,107 @@
+{
+  "observed_at": "2026-11-30T08:15:06.749254+00:00",
+  "live_source": "d497f1771f32427ac48d609956146244a78c4c92",
+  "live_bundle": "f89f358333e9df81e46302439b89c75417597d1c80dc509f7abe2dbb3eba7d49",
+  "candidate_source": "77b68460a68cc2adb0d2807be306376d94c19c31",
+  "candidate_bundle": "137b5245df95eff76fbec6afbab857bf05cf07c0304fa8662fc6e3e84657af97",
+  "preparation_digest": "226e3fa9539e9fcbb8224c862b0705b283a775b616de8d23dfa3c46a2af9df50",
+  "deployment_and_activation": "VERIFIED",
+  "services_same_id_start_image": true,
+  "services_running_no_oom": true,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 123,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "heartbeats": {
+    "telegram_service_heartbeat": {
+      "time": "2026-11-30T08:15:07.078318+00:00",
+      "state": null,
+      "age_seconds": 3.65
+    },
+    "telegram_voice_worker_heartbeat": {
+      "time": "2026-11-30T08:15:05.019902+00:00",
+      "state": "IDLE",
+      "age_seconds": 5.71
+    }
+  },
+  "backup_used": 310653857,
+  "backup_free": 226217055,
+  "active_backup_quota": 536870912,
+  "proposed_backup_quota": 536870912,
+  "backup_free_proposed_limit": 226217055,
+  "quota_activated": false,
+  "preserve_all_archives": true,
+  "no_deletions_needed": true,
+  "briefing_activation": false,
+  "attention_unchanged": true,
+  "paid_calls": 0,
+  "retention_deletions": 0,
+  "journal": {
+    "journal_records": 15,
+    "priority_counts": {
+      "6": 15
+    },
+    "oom_mentions": 0,
+    "messages_not_published": true,
+    "disposable_targets_removed": true,
+    "only_five_intended_running": true
+  },
+  "pc_package_verified": "PC_PACKAGE_INDEPENDENTLY_DECRYPTED_VERIFIED",
+  "pc_package_sha256": "f142c10cef13461e22192f30759c5d8f5f10aeeeb8ea31c22e8cf40aeefc985e",
+  "status": "PREPARED_NOT_INSTALLED",
+  "source_bundle_sha256": "f2de929c64f88a77a0d8ae4df48d5e8e2b270dbeef5b59ec8d40f763b7d27993",
+  "images": {
+    "app": "sha256:309713b73ca481eabe0b18e41d5c0fb476b5041306600be5269311b3e7da6332",
+    "speech": "sha256:077fd2a0eeab81af565f719a13e1ba5c672fef15b63f656b65387ae26f624e14"
+  },
+  "package_bytes": 2792456,
+  "pc_package_verification": {
+    "status": "PC_PACKAGE_INDEPENDENTLY_DECRYPTED_VERIFIED",
+    "source_revision": "77b68460a68cc2adb0d2807be306376d94c19c31",
+    "candidate_bundle": "137b5245df95eff76fbec6afbab857bf05cf07c0304fa8662fc6e3e84657af97",
+    "preparation_digest": "226e3fa9539e9fcbb8224c862b0705b283a775b616de8d23dfa3c46a2af9df50",
+    "source_and_all_prepared_file_pins": true,
+    "same_model_and_calendar_keys_and_capabilities": true,
+    "proposed_backup_quota": 536870912,
+    "active_quota": 536870912,
+    "quota_activated": false,
+    "preserve_all_archives": true,
+    "no_deletions_needed": true,
+    "plaintext_key_or_dump_written": false,
+    "installed": false,
+    "file_deletions": 0
+  },
+  "archive_count_preserved": 24,
+  "preparation_authorization": {
+    "schema": 1,
+    "pr": 141,
+    "source_revision": "77b68460a68cc2adb0d2807be306376d94c19c31",
+    "approved_at": "2026-11-30T08:11:34+00:00",
+    "approved_until": "2026-11-30T09:11:34+00:00",
+    "preparation_authorized": true,
+    "read_only_reconciliation_authorized": true,
+    "deployment_authorized": false,
+    "retention_authorized": false,
+    "quota_activation_authorized": false,
+    "paid_calls_authorized": false,
+    "calendar_calls_authorized": false,
+    "briefing_activation_authorized": false,
+    "owner_instruction": "\u0434\u0430\u0432\u0430\u0439 \u2014 bounded PR141 release preparation following final CI and stated next step; no deployment, deletion, quota change or provider calls"
+  },
+  "build_attempts": 1,
+  "prepare_attempts": 1,
+  "apply_attempts": 0,
+  "calendar_calls": 0,
+  "telegram_calls": 0,
+  "ci_run": 46374174684,
+  "ci_full_suite": {
+    "passed": 3365,
+    "skipped": 1,
+    "warnings": 1,
+    "seconds": 801.15
+  }
+}
