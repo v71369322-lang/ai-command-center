@@ -2,7 +2,9 @@
 from datetime import datetime
 import re
 
-BACKUP_QUOTA = 256 * 1024 * 1024
+# One shared, bounded ciphertext storage cap for the writer and inspection.
+# Changing this release constant is an operator-approved deployment decision.
+BACKUP_QUOTA = 512 * 1024 * 1024
 
 
 def plan(rows, used, latest, current, previous, archive_bytes, copies=3, growth_bytes=2 * 1024 * 1024):

@@ -1,5 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November02:45UTC: approved PR137/ece8924 NOT APPLIED; fresh RAM dump growth
+failed its exact three-backup+2MiB capacity gate by308946B. No archive removed,
+no halt/apply/paid/provider call. Existing bf622ca/eb834ebd both VERIFIED/OPEN117/
+auditPASS/actual4/reserved0/uncertain0, same five running services/noOOM/restart0.
+Preparing bounded shared backup-storage cap512MiB instead of256MiB (not activated),
+preserving64MiB dump and1GiB filesystem reserve. New source/cap needs its own exact
+approval; no archive rotation will then be needed for this installation. PR137
+3300pass CI is not claimed as final CI of the cap change. Local37passed/6Linux-
+only skipped; final CI and package pending.
+[Fresh blocker, proposed repair and approval boundaries](handoff/JARVIS_BACKUP_HEADROOM_2026-11-30.md).
+
 29 November continuation: sourcebf622ca is INSTALLED (both VERIFIED), fresh
 read-only18:36UTC OPEN117/auditPASS/actual4/reserved0/uncertain0, same five pinned
 services/noOOM/restart0/voiceIDLE. Next local implementation: eligible assistant

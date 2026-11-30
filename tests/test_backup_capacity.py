@@ -58,6 +58,22 @@ def test_latest_pointer_is_protected_even_if_older_than_bundle_latest(rows):
     assert p['remove_exact_files'] == [rows[1], rows[3]]
 
 
+def test_release_headroom_accepts_existing_history_above_old_cap_without_deleting():
+    rows = [row(1, 'a', 29)]
+    p = capacity.plan(rows, used=300 * 1024 * 1024, latest=rows[0]['name'],
+        current='a' * 64, previous='b' * 64, archive_bytes=8 * 1024 * 1024)
+    assert p['quota'] == 512 * 1024 * 1024 and p['free_before'] == 212 * 1024 * 1024
+    assert p['status'] == 'READY_WITHOUT_ROTATION' and p['remove_exact_files'] == []
+    assert p['file_deletions'] == 0 and not p['retention_authorized']
+
+
+def test_release_storage_cap_remains_bounded():
+    rows = [row(1, 'a', 29)]
+    with pytest.raises(ValueError, match='limits_invalid'):
+        capacity.plan(rows, used=512 * 1024 * 1024 + 1, latest=rows[0]['name'],
+            current='a' * 64, previous='b' * 64, archive_bytes=8 * 1024 * 1024)
+
+
 @pytest.mark.parametrize('changes', [{'used': 1001}, {'archive_bytes': 0}, {'archive_bytes': True},
     {'copies': 4}, {'copies': True}, {'growth_bytes': -1}, {'current': 'bad'}, {'latest': 'missing'}])
 def test_invalid_capacity_inputs_fail_closed(rows, changes):
