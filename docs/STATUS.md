@@ -1,5 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November 2026-11-30T12:28:39.819781+00:00: **PR143/89ec856 INSTALLED**, both VERIFIED,
+one apply exit0/reconcile0, same primary DB, OPEN132/audit+ledgerPASS/4/0/0,
+five pinned services/noOOM/restart0/voiceIDLE. Four public tests/five report snapshots
+PASS, only4IDs archived; real records/projects/priorities/deadlines/effort/reminder
+docs unchanged, open-state deltas0. All27replies SENT; reports
+11.019–13.301s intake→SENT, not pre-intake/phone/batch SLA.
+All30old archives preserved+3new, cap512MiB unchanged; pre/post PC decrypt/full
+isolated restore and installed recovery PC verify PASS. Paid/Google0, briefings off.
+CI3440pass/1skip/1warning. Whole Stage3 partial; historical PREPARED entries below
+are superseded. [Installed scope and limits](handoff/JARVIS_TASK_EFFORT_INSTALLED_2026-11-30.md).
+
 30 November 2026-11-30T11:51:12.873249+00:00: PR143/89ec856 **PREPARED NOT INSTALLED**.
 CI3440pass/1skip/1warning, one exact image-build pair/stock prepare+inspect PASS;
 initial CRLF helper launch failed before clone/build, LF bounded repair only.
