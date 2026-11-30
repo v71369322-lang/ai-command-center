@@ -1,5 +1,13 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+30 November local next step: explicit date-only task deadlines, separate from
+reminder due_at, plus today/tomorrow/overdue/undated paginated read-only views.
+Existing Audit/profile/source/title/hash/version bindings, no schema/services/
+permissions or notification/Calendar actions. Local80passed/19deselected, new31pure/
+9PG cases; local PG NOT RUN (Docker unavailable). Ruff/contracts/diff PASS,
+final CI pending. NOT INSTALLED; new VPS/Telegram/Google/paid calls0, briefings off.
+[Scope and verification](handoff/JARVIS_TASK_DEADLINES_2026-11-30.md).
+
 30 November 2026-11-30T08:44:50.865414+00:00: **PR141/77b6846 INSTALLED**, both VERIFIED,
 one apply exit0/reconcile0, same primary DB, OPEN126/audit+ledgerPASS/voiceIDLE,
 five pinned services/noOOM/restart0. Real Telegram8test records/7snapshot reports
