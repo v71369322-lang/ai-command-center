@@ -121,7 +121,7 @@ def render(bridge, session, intent, *, query_number=None):
         row = session.get(TelegramInbox, bridge.profile + ':' + intent['number'])
         if (row is None or row.profile != bridge.profile or row.state != 'DONE'
                 or row.task_id is not None or row.fingerprint != digest(row.intent)
-                or row.intent.get('kind') != 'capture'):
+                or row.intent.get('kind') not in {'capture', 'voice_confirm'}):
             return 'Исходный поиск недоступен. Начните заново: «Найди в памяти: каталог».'
         anchor = session.scalar(select(Audit.sequence).where(
             Audit.event['kind'].as_string() == 'telegram_update_received',
@@ -131,7 +131,22 @@ def render(bridge, session, intent, *, query_number=None):
             Audit.event['intent_hash'].as_string() == row.fingerprint).limit(1))
         if anchor is None:
             return 'Исходный поиск недоступен. Начните заново: «Найди в памяти: каталог».'
-        original = inbox_parse(row.intent.get('text', ''))
+        value = row.intent.get('text', '')
+        if row.intent['kind'] == 'voice_confirm':
+            from .telegram_voice_transcripts import ACCEPTED
+            accepted = session.scalar(select(Audit).where(
+                Audit.event['kind'].as_string() == ACCEPTED,
+                Audit.event['actor'].as_string() == 'owner',
+                Audit.event['profile'].as_string() == bridge.profile,
+                Audit.event['request_id'].as_string() == row.id,
+                Audit.event['request_fingerprint'].as_string() == row.fingerprint).limit(1))
+            if (not row.intent.get('confirm') or accepted is None
+                    or not isinstance(accepted.event.get('text'), str)
+                    or accepted.event.get('text_hash') != digest(accepted.event['text'])
+                    or accepted.event.get('task_created') is not False):
+                return 'Подтверждённый поиск недоступен. Начните заново: «Найди в памяти: каталог».'
+            value = accepted.event['text']
+        original = inbox_parse(value)
         if not original or original['action'] != 'memory_search':
             return 'Нужен номер исходного поиска. Начните заново: «Найди в памяти: каталог».'
         query_number = intent['number']

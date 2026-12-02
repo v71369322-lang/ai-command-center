@@ -131,3 +131,22 @@ def test_integration_page_reuses_current_project_and_archive_state(personal, sto
     assert 'Совпадений нет' in response(bridge, message(5, 'Память №2: страница 1'))
     response(bridge, message(6, '/archive_request 1'))
     assert 'Совпадений нет' in response(bridge, message(7, 'Найди в памяти: каталог; страница 1'))
+
+
+def test_integration_confirmed_voice_search_continues_from_accepted_text(personal, store):
+    from command_center.telegram_voice_requests import transcription_contract
+    from command_center.telegram_voice_transcripts import propose
+    from test_telegram_voice_requests import transcript_callback, voice
+    bridge, fake = personal
+    response(bridge, message(1, 'Заметка: Синтетический каталог'))
+    original = bridge.receive(voice(uid=2))
+    request = transcription_contract({'kind': 'voice_request'}, 'a' * 64)
+    proposal = propose(bridge, original['inbox_id'], {'audio_sha256': 'a' * 64,
+        'language': 'ru', 'text': 'Найди в памяти: каталог', 'duration_seconds': 20.5}, request)
+    assert 'недоступен' in response(bridge, message(3, 'Память №2: страница 1'))
+    callback = transcript_callback(bridge, fake, proposal['proposal_id'], uid=4)
+    first = response(bridge, callback)
+    assert '/request 1' in first
+    before = authority(store)
+    assert '/request 1' in response(bridge, message(5, 'Память №4: страница 1'))
+    assert authority(store) == before
