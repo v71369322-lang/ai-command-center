@@ -108,7 +108,7 @@ def test_integration_reference_is_owner_bound_nonrecursive_and_fingerprint_check
     response(bridge, message(2, 'Найди в памяти: каталог'))
     response(bridge, message(3, 'Память №2: страница 1'))
     assert 'Нужен номер исходного поиска' in response(bridge, message(4, 'Память №3: страница 1'))
-    assert 'Нужен номер исходного поиска' in response(bridge, message(5, 'Память №1: страница 1'))
+    assert 'Исходный поиск недоступен' in response(bridge, message(5, 'Память №1: страница 1'))
     with store.transaction() as tx:
         other = TelegramBridge(store, bridge.client, OWNER + 1)
         assert 'недоступен' in render(other, tx, {'action': 'memory_page', 'number': '2', 'page': 1})
