@@ -115,12 +115,21 @@ def render(bridge, session, intent, *, query_number=None):
     from .personal_inbox import records
     from .project_inbox import history
     if intent['action'] == 'memory_page':
-        from .models import TelegramInbox
+        from sqlalchemy import select
+        from .models import Audit, TelegramInbox
         from .store import digest
         row = session.get(TelegramInbox, bridge.profile + ':' + intent['number'])
         if (row is None or row.profile != bridge.profile or row.state != 'DONE'
                 or row.task_id is not None or row.fingerprint != digest(row.intent)
                 or row.intent.get('kind') != 'capture'):
+            return 'Исходный поиск недоступен. Начните заново: «Найди в памяти: каталог».'
+        anchor = session.scalar(select(Audit.sequence).where(
+            Audit.event['kind'].as_string() == 'telegram_update_received',
+            Audit.event['actor'].as_string() == 'owner',
+            Audit.event['profile'].as_string() == bridge.profile,
+            Audit.event['update_id'].as_integer() == int(intent['number']),
+            Audit.event['intent_hash'].as_string() == row.fingerprint).limit(1))
+        if anchor is None:
             return 'Исходный поиск недоступен. Начните заново: «Найди в памяти: каталог».'
         original = parse(row.intent.get('text', ''))
         if not original or original['action'] != 'memory_search':

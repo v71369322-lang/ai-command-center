@@ -114,6 +114,12 @@ def test_integration_reference_is_owner_bound_nonrecursive_and_fingerprint_check
         assert 'недоступен' in render(other, tx, {'action': 'memory_page', 'number': '2', 'page': 1})
         tx.get(TelegramInbox, bridge.profile + ':2').fingerprint = 'f' * 64
     assert 'недоступен' in response(bridge, message(6, 'Память №2: страница 1'))
+    from command_center.store import digest
+    with store.transaction() as tx:
+        row = tx.get(TelegramInbox, bridge.profile + ':2')
+        row.intent = {**row.intent, 'text': 'Найди в памяти: другой запрос'}
+        row.fingerprint = digest(row.intent)
+    assert 'недоступен' in response(bridge, message(7, 'Память №2: страница 1'))
 
 
 def test_integration_page_reuses_current_project_and_archive_state(personal, store):
