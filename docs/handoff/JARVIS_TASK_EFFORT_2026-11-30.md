@@ -30,13 +30,41 @@ Stop/recovery блокирует изменения, но допускает ч�
 
 ## Проверки и состояние
 
-Локально103passed/31integration deselected по effort/deadlines/workload/departments.
-Из них23новых pure cases,12новых PG protocol cases подготовлены; локальный PG
-NOT RUN: Docker engine недоступен. Ruff по src/tests/scripts/infra и API contract
-PASS. Итоговые exact-source CI и PR merge-ref проверить после создания Draft PR.
-Полный PASS до этого не заявляется; пересекающиеся наборы не складывать.
+Draft PR143/source `89ec8569849c5b836a4160da33917aea22ab94a6`, база PR142
+`codex/task-deadlines`, open/unmerged. CI46400170503 SUCCESS:3440passed/1skipped/
+1warning за584.92с, включая все35новых cases (23pure+12real-PG/mock protocol).
+Merge `afc940adb3442e7b0efe68b4192e4dcfbc5820ca` и HEAD имеют одно дерево
+`ed03ce5d73064d638b62ed6e9c349afe8221db1c`; проверены повторно после CI.
+Локально103passed/31integration deselected по effort/deadlines/workload/departments;
+PG NOT RUN локально: Docker engine недоступен. Пересекающиеся103/1014infra/44speech
+и parent3405 не складывать. Ruff/API+coding contracts/secret guard/diff PASS.
+Python/npm advisories0, Bandit0MED-HIGH/125retained reviewedLOW. Starlette
+TestClient/httpx warning сохранён, отдельно Actions Node20/forced24 и Node
+punycode DEP0040 warnings. Rootful encrypted restore/persistence/restart/permissions,
+web и Ubuntu prerequisite probes PASS; это не rootless VPS/systemd/phone acceptance.
+[Машиночитаемый итог CI](../operations/PR143_CI_2026-11-30.json).
 
 VPS/Telegram/Google/платные вызовы на этом этапе не выполнялись. Последняя
 подтверждённая установка остаётся PR142/fe918a4. Новый выпуск/установка отдельно.
 Этап3 остаётся частичным: автоматическая доступность Calendar, релевантная память
 и согласованная проактивность не завершены; этапы4–6 не начаты этим изменением.
+
+## Ограниченная будущая серверная проверка — ещё не разрешена
+
+После отдельной подготовки exact source/image/package и проверки свежего запаса
+backup quota получить конкретное разрешение на установку. Исторические окна PR142
+не продлевать и не использовать для PR143. Штатные prepare/inspect/install/postcheck,
+pre/post encrypted backup, независимое PC decrypt/checksum и полное одноразовое
+изолированное восстановление обязательны. Сохранить все старые архивы; при
+недостатке места отдельно согласовать точное решение, не увеличивать quota автоматически.
+
+Максимум четыре публичные тестовые задачи: две active со сроком сегодня (30минут
+и без оценки), одна blocked сегодня, одна завтра. Проверить бюджет120: известны30,
+неизвестна1, результат неполон; blocked и завтрашняя не добавляют часы. Затем второй
+задаче задать100минут: сумма130 превышает96доступных на34. Завершить только вторую:
+сумма30, неизвестных0. Снять оценку первой: снова неизвестная длительность.
+Повтор команды не добавляет новую версию; просмотр без бюджета ничего не сохраняет.
+Все реальные records/projects/priorities/deadlines/reminders сравнить с приватным
+baseline; архивировать только четыре тестовых IDs, открытые дельты вернуть к нулю.
+Наблюдать настоящие ответы в owner Telegram UI, измерить intake→SENT, не подменять
+их mock-результатами. Paid AI/Google calls/briefing activation0, новых расписаний нет.

@@ -1,12 +1,50 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+2 December local continuation: complete paginated lexical memory search over
+existing owner records. Whole entries/source links/reasons retained; short page
+continuations bind to checked original search intake, no recursive references.
+Dynamic wire-aware packing, current project/archive state and replay semantics.
+Local40passed/13PG deselected, new18pure+5PG cases; PG NOT RUN locally (Docker
+unavailable), Ruff/API+coding contracts/diff PASS. Final CI pending, NOT INSTALLED.
+Last confirmed VPS release remains PR143/89ec856 on30Nov; no fresh VPS access,
+Telegram sends, Google/paid calls or briefing activation. Old install windows expired.
+[Scope and verification](handoff/JARVIS_MEMORY_PAGES_2026-12-02.md).
+
+30 November 2026-11-30T12:28:39.819781+00:00: **PR143/89ec856 INSTALLED**, both VERIFIED,
+one apply exit0/reconcile0, same primary DB, OPEN132/audit+ledgerPASS/4/0/0,
+five pinned services/noOOM/restart0/voiceIDLE. Four public tests/five report snapshots
+PASS, only4IDs archived; real records/projects/priorities/deadlines/effort/reminder
+docs unchanged, open-state deltas0. All27replies SENT; reports
+11.019–13.301s intake→SENT, not pre-intake/phone/batch SLA.
+All30old archives preserved+3new, cap512MiB unchanged; pre/post PC decrypt/full
+isolated restore and installed recovery PC verify PASS. Paid/Google0, briefings off.
+CI3440pass/1skip/1warning. Whole Stage3 partial; historical PREPARED entries below
+are superseded. [Installed scope and limits](handoff/JARVIS_TASK_EFFORT_INSTALLED_2026-11-30.md).
+
+30 November 2026-11-30T11:51:12.873249+00:00: PR143/89ec856 **PREPARED NOT INSTALLED**.
+CI3440pass/1skip/1warning, one exact image-build pair/stock prepare+inspect PASS;
+initial CRLF helper launch failed before clone/build, LF bounded repair only.
+Protected PC package independently decrypted/all pins/model/Calendar keys same.
+Live PR142 both VERIFIED/same5IDs/start/images/noOOM/restart0/OPEN129/audit+ledger
+PASS/voiceIDLE. All30archives preserved, cap512MiB unchanged/free178384619B.
+Fresh RAM dump8055547B; stock measured forecast2x(dump+65536B),
+3copies+2MiB reserve need50823650B, no rotation. Not3x65MiB universal
+guarantee; fresh measurement+actual remaining-budget check required before install.
+Apply/Telegram/Google/paid0, briefings off. Separate exact installation approval
+required; preparation window ends2026-11-30T12:43:30+00:00. Whole Stage3 partial.
+[Ready package and bounded acceptance](handoff/JARVIS_TASK_EFFORT_RELEASE_PREPARED_2026-11-30.md).
+
 30 November local continuation: owner task estimates and explicit per-request daily
 budget implemented over existing Audit/source/profile/title/version guards.
 Active tasks due today only, missing estimates explicit,20% reserve rounded up;
 no guessed availability/Calendar/reminder/status changes. Local103passed/31PG
 deselected (Docker unavailable), new23pure+12PG cases; Ruff/API contract PASS.
-Final CI pending, NOT INSTALLED; live remains PR142/fe918a4. New VPS/Google/paid
-calls0, briefings off, whole Stage3 partial.
+Draft PR143/89ec856, CI46400170503 SUCCESS:3440passed/1skipped/1warning за584.92с;
+all35new cases included, overlap103/1014/44 not added. Mergeafc940ad/treeed03ce5d
+matches source. Advisories0/Bandit0MED-HIGH/125reviewedLOW; Starlette and Actions
+Node20/forced24/punycode warnings retained. Rootful/Ubuntu PASS, not live VPS.
+NOT INSTALLED; live remains PR142/fe918a4. New VPS/Telegram/Google/paid calls0,
+briefings off, whole Stage3 partial.
 [Scope and verification](handoff/JARVIS_TASK_EFFORT_2026-11-30.md).
 
 30 November 2026-11-30T10:20:36.267839+00:00: **PR142/fe918a4 INSTALLED**, both VERIFIED,

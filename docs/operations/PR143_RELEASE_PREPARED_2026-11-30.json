@@ -1,0 +1,126 @@
+{
+  "observed_at": "2026-11-30T11:51:12.873249+00:00",
+  "live_source": "fe918a44ccbffa271e3022fa050976347d9f2e14",
+  "live_bundle": "ad5edc0700018648028fef8c2db6e2bc87df016f8257bd61edbea2ef51deecb0",
+  "candidate_source": "89ec8569849c5b836a4160da33917aea22ab94a6",
+  "candidate_bundle": "aa4d9b9bba1c88232555e3988a355c5c4bef426e5bca600ca415f723e2898403",
+  "preparation_digest": "d9afdeeebd93d41b249c46a96b98a8d7e8b0fd8fabbcd45221290840a39bbfd6",
+  "deployment_and_activation": "VERIFIED",
+  "audit_verified": true,
+  "ledger_verified": true,
+  "services_same_id_start_image": true,
+  "services_running_no_oom": true,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 129,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "heartbeats": {
+    "telegram_service_heartbeat": {
+      "time": "2026-11-30T11:51:11.655462+00:00",
+      "state": null,
+      "age_seconds": 5.66
+    },
+    "telegram_voice_worker_heartbeat": {
+      "time": "2026-11-30T11:51:14.324838+00:00",
+      "state": "IDLE",
+      "age_seconds": 2.99
+    }
+  },
+  "backup_used": 358486293,
+  "backup_free": 178384619,
+  "active_backup_quota": 536870912,
+  "proposed_backup_quota": 536870912,
+  "backup_free_proposed_limit": 178384619,
+  "quota_activated": false,
+  "preserve_all_archives": true,
+  "no_deletions_needed": true,
+  "briefing_activation": false,
+  "attention_unchanged": true,
+  "paid_calls": 0,
+  "retention_deletions": 0,
+  "journal": {
+    "journal_records": 15,
+    "priority_counts": {
+      "6": 15
+    },
+    "oom_mentions": 0,
+    "messages_not_published": true,
+    "disposable_targets_removed": true,
+    "only_five_intended_running": true
+  },
+  "pc_package_verified": "PC_PACKAGE_INDEPENDENTLY_DECRYPTED_VERIFIED",
+  "pc_package_sha256": "3dafe109ade7afb518a98c96855de576ba85fa78c886ee63ba8640a7e0541438",
+  "status": "PREPARED_NOT_INSTALLED",
+  "source_bundle_sha256": "4ca4b164fc01948011f4b239a137aaae5f51edae3e8d6536519eb09594ecd3d1",
+  "images": {
+    "app": "sha256:2b3343a6f483e7792f0253332bf559663284dbd0120ed861fb643612da05bc20",
+    "speech": "sha256:eba047e2d0a6a1d1f1b343213f9bf399ca69f246e0a7f69819acba751769bd38"
+  },
+  "package_bytes": 2843839,
+  "pc_package_verification": {
+    "status": "PC_PACKAGE_INDEPENDENTLY_DECRYPTED_VERIFIED",
+    "source_revision": "89ec8569849c5b836a4160da33917aea22ab94a6",
+    "candidate_bundle": "aa4d9b9bba1c88232555e3988a355c5c4bef426e5bca600ca415f723e2898403",
+    "preparation_digest": "d9afdeeebd93d41b249c46a96b98a8d7e8b0fd8fabbcd45221290840a39bbfd6",
+    "source_and_all_prepared_file_pins": true,
+    "same_model_and_calendar_keys_and_capabilities": true,
+    "proposed_backup_quota": 536870912,
+    "active_quota": 536870912,
+    "quota_activated": false,
+    "preserve_all_archives": true,
+    "no_deletions_needed": true,
+    "plaintext_key_or_dump_written": false,
+    "installed": false,
+    "file_deletions": 0
+  },
+  "archive_count_preserved": 30,
+  "preparation_authorization": {
+    "schema": 1,
+    "pr": 143,
+    "source_revision": "89ec8569849c5b836a4160da33917aea22ab94a6",
+    "approved_at": "2026-11-30T11:43:30+00:00",
+    "approved_until": "2026-11-30T12:43:30+00:00",
+    "preparation_authorized": true,
+    "read_only_reconciliation_authorized": true,
+    "deployment_authorized": false,
+    "retention_authorized": false,
+    "quota_activation_authorized": false,
+    "paid_calls_authorized": false,
+    "calendar_calls_authorized": false,
+    "briefing_activation_authorized": false,
+    "owner_instruction": "Explicit owner approval for one-hour exact PR143/89ec856 server package preparation only; no installation, paid calls or Google actions"
+  },
+  "capacity_forecast": {
+    "status": "READY_WITHOUT_ROTATION",
+    "quota": 536870912,
+    "free_before": 178384619,
+    "required_free": 50823650,
+    "archive_bytes_assumption": 16242166,
+    "fresh_ram_dump_bytes": 8055547,
+    "growth_reserve_bytes": 2097152,
+    "header_crypto_allowance": 65536,
+    "measured_growth_factor": 2,
+    "estimate_not_universal_max_dump_guarantee": true,
+    "plaintext_dump_written": false,
+    "file_deletions": 0,
+    "remove_exact_files": []
+  },
+  "build_launches": 2,
+  "actual_image_build_pairs": 1,
+  "initial_setup_failure": "Windows CRLF set option; before source clone or image build; helper normalized to LF, no runtime mutation",
+  "prepare_attempts": 1,
+  "apply_attempts": 0,
+  "telegram_calls": 0,
+  "calendar_calls": 0,
+  "ci_run": 46400170503,
+  "ci_full_suite": {
+    "passed": 3440,
+    "skipped": 1,
+    "warnings": 1,
+    "seconds": 584.92
+  }
+}

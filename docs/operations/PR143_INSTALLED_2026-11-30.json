@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "status": "INSTALLED_VERIFIED_EFFORT_ACCEPTANCE_PASS",
+  "observed_at": "2026-11-30T12:28:39.819781+00:00",
+  "source_revision": "89ec8569849c5b836a4160da33917aea22ab94a6",
+  "bundle": "aa4d9b9bba1c88232555e3988a355c5c4bef426e5bca600ca415f723e2898403",
+  "preparation_digest": "d9afdeeebd93d41b249c46a96b98a8d7e8b0fd8fabbcd45221290840a39bbfd6",
+  "journals": "VERIFIED",
+  "services": [
+    {
+      "id": "f2b36c8d79717d32bde19817738339c7ffc923d896c63b4312ed24b01f9f2afa",
+      "image": "sha256:2b3343a6f483e7792f0253332bf559663284dbd0120ed861fb643612da05bc20",
+      "name": "api",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": "89ec8569849c5b836a4160da33917aea22ab94a6",
+      "running": true,
+      "started_at": "2026-11-30T12:10:35.379140858Z"
+    },
+    {
+      "id": "6613c64c0e7ef3f3c04efe1603c9a43db23a74e0301768ed648b1e7fe79cda3c",
+      "image": "sha256:2b3343a6f483e7792f0253332bf559663284dbd0120ed861fb643612da05bc20",
+      "name": "telegram",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": "89ec8569849c5b836a4160da33917aea22ab94a6",
+      "running": true,
+      "started_at": "2026-11-30T12:10:35.10940735Z"
+    },
+    {
+      "id": "59bf00bd4d68fca23ebc559fa31f337aa118ad792a9427e0982c09e9f0989425",
+      "image": "sha256:eba047e2d0a6a1d1f1b343213f9bf399ca69f246e0a7f69819acba751769bd38",
+      "name": "voice",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": "89ec8569849c5b836a4160da33917aea22ab94a6",
+      "running": true,
+      "started_at": "2026-11-30T12:10:34.876314424Z"
+    },
+    {
+      "id": "e5a5feb649c66e6ea13a03d8d059ea4c30a47da615af81ef671760fb73afc028",
+      "image": "sha256:392c708576858a9a583a1b937503a99df57ca5dae63890748f4d0f2fc848abc6",
+      "name": "db",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": false,
+      "restarts": 0,
+      "revision": null,
+      "running": true,
+      "started_at": "2026-10-27T11:11:21.809184753Z"
+    },
+    {
+      "id": "28ce5c0f7ad63a66e27246ece3c2399e19cb5778b1cbdd8715af2a5565c90c2e",
+      "image": "sha256:e965140ddfcc015d5ad17b0d56f3d0195834a0bdcba3c490b253e45ce81138b0",
+      "name": "redis",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": null,
+      "running": true,
+      "started_at": "2026-11-30T12:10:33.647644767Z"
+    }
+  ],
+  "authoritative_db_container_unchanged": true,
+  "original_archive_count": 30,
+  "original_archives_preserved": true,
+  "new_archives": 3,
+  "archive_deletions": 0,
+  "backup_quota": 536870912,
+  "quota_changed": false,
+  "backup_used": 382705063,
+  "backup_free": 154165849,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 132,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "heartbeats": {
+    "telegram_service_heartbeat": {
+      "time": "2026-11-30T12:28:30.612315+00:00",
+      "state": null,
+      "age_seconds": 13.61
+    },
+    "telegram_voice_worker_heartbeat": {
+      "time": "2026-11-30T12:28:32.734714+00:00",
+      "state": "IDLE",
+      "age_seconds": 11.49
+    }
+  },
+  "audit_verified": true,
+  "ledger_verified": true,
+  "paid_calls": 0,
+  "google_calls": 0,
+  "briefings_off": true,
+  "apply_attempts": 1,
+  "apply_exit": 0,
+  "reconcile_attempts": 0,
+  "real_owner_resume_confirmed": true,
+  "real_telegram_ui_verified": true,
+  "test_records_created": 4,
+  "test_records_archived": 4,
+  "effort_budget_snapshots_and_no_notifications_verified": true,
+  "real_records_projects_and_priorities_unchanged": true,
+  "counts_returned_to_baseline": true,
+  "reports": [
+    {
+      "intake_to_sent_seconds": 12.459,
+      "matches_checked_snapshot": true,
+      "number": "131179564",
+      "reply_sha256": "77f7dd8f6e7cc4d9fac9c0405b61cdb1eb5b8791853224abd0f8ddd7de33aee6",
+      "reply_state": "SENT"
+    },
+    {
+      "intake_to_sent_seconds": 11.863,
+      "matches_checked_snapshot": true,
+      "number": "131179565",
+      "reply_sha256": "c26e8255702061a0c90868b7f3760bd98967382b83f22bf168ac36a6c22ac2e6",
+      "reply_state": "SENT"
+    },
+    {
+      "intake_to_sent_seconds": 13.301,
+      "matches_checked_snapshot": true,
+      "number": "131179567",
+      "reply_sha256": "1bef0f8a2cf807f5987ef00c3261625511edeaf5f7e3d0037373cf6df2df73d5",
+      "reply_state": "SENT"
+    },
+    {
+      "intake_to_sent_seconds": 12.665,
+      "matches_checked_snapshot": true,
+      "number": "131179569",
+      "reply_sha256": "43d625df081c483b762d3d3faa2f50a2481918786e3f628609d675927a74645b",
+      "reply_state": "SENT"
+    },
+    {
+      "intake_to_sent_seconds": 11.019,
+      "matches_checked_snapshot": true,
+      "number": "131179571",
+      "reply_sha256": "e3b147a2d1b48d5bc79cc2142080ebfca13984356175cfc56b14093bc88ea1ec",
+      "reply_state": "SENT"
+    }
+  ],
+  "backup_proofs": [
+    {
+      "phase": "pre",
+      "file": "backup_9b80cb18123940cebf4df47328321206.enc",
+      "sha256": "320e2d283948db9b32cc30d78afb2507399e7a2ba829c756783000df59df4b4c",
+      "bytes": 8063994,
+      "independent_pc_decrypt_verified": true,
+      "full_isolated_restore": true,
+      "plaintext_written": false
+    },
+    {
+      "phase": "post",
+      "file": "backup_846315073aec4ca885788e17fde8fca7.enc",
+      "sha256": "56d0636d9c2a3fc4e0b27815cd144b40a20ff0fbe46a11b46a30374314c26aca",
+      "bytes": 8089443,
+      "independent_pc_decrypt_verified": true,
+      "full_isolated_restore": true,
+      "plaintext_written": false
+    }
+  ],
+  "whole_stage3_complete": false,
+  "new_acoustic_acceptance": false,
+  "disk_free": 17617027072,
+  "memory": {
+    "MemAvailable": "5622868 kB",
+    "MemTotal": "8025552 kB",
+    "SwapFree": "3935996 kB",
+    "SwapTotal": "4012540 kB"
+  },
+  "latency": {
+    "samples": 27,
+    "min": 5.494,
+    "median": 12.459,
+    "max": 36.855,
+    "scope": "intake to observed SENT; public test text/control commands, no acoustic/phone SLA or strict A/B"
+  },
+  "pc_installed_recovery": {
+    "status": "INDEPENDENT_PC_INSTALLED_RECOVERY_VERIFIED",
+    "sha256": "ace7fdf17a6f52b7a36fc03785a525f557ff5eb00734411f0242c4593c56eba2",
+    "bytes": 2845354,
+    "source_revision": "89ec8569849c5b836a4160da33917aea22ab94a6",
+    "journals": "VERIFIED",
+    "source_preparation_and_all_file_pins_verified": true,
+    "same_voice_and_calendar_profiles_and_keys": true,
+    "contains_db_dump": false,
+    "contains_model_or_image_payloads": false,
+    "plaintext_keys_or_dump_written": false
+  },
+  "ci_run": 46400170503,
+  "ci_full_suite": {
+    "passed": 3440,
+    "skipped": 1,
+    "warnings": 1,
+    "seconds": 584.92
+  },
+  "real_record_project_priority_deadline_effort_and_reminder_documents_unchanged": true,
+  "telegram_batch_latency_sla_proven": false
+}
