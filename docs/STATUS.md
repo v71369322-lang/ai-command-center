@@ -1,5 +1,15 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+2 December 2026-12-02T10:04:20.821368+00:00: PR144 preparation **BLOCKED BEFORE BUILD**.
+Live PR143 journals VERIFIED but Telegram exited1 on1Dec09:34:48UTC after3network/
+response-uncertain poll failures; last heartbeat1Dec09:33UTC, restart policy=no,
+noOOM/restart0. Other4services healthy, voiceIDLE/audit+ledgerPASS/OPEN132/4/0/0.
+All33archives byte/SHA preserved, cap512MiB unchanged/free154165849B.
+Public TLS from voice container PASS, no API credentials/calls used; exact upstream
+cause not proven. Build/prepare/apply/restart/Google/paid0, runtime unchanged.
+Scope09:59:51–10:59:51UTC preparation only; separate exact existing-service repair
+approval needed. [Concrete diagnosis and repair plan](handoff/JARVIS_MEMORY_PAGES_PREPARATION_BLOCKED_2026-12-02.md).
+
 2 December local continuation: complete paginated lexical memory search over
 existing owner records. Whole entries/source links/reasons retained; short page
 continuations bind to checked original search intake, no recursive references.
