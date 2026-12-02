@@ -79,7 +79,7 @@ def test_integration_continuation_restart_replay_and_originals_unchanged(persona
         response(bridge, message(n, 'Заметка: Тестовый каталог ' + str(n)))
     with store.transaction() as tx:
         original = records(bridge, tx)
-    first = response(bridge, message(8, 'Найди в памяти: каталог'))
+    first = response(bridge, message(8, '  Найди  в памяти: каталог?!  '))
     assert 'Память №8: страница 2' in first
     update = message(9, 'Память №8: страница 2')
     second = response(bridge, update)

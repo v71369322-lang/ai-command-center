@@ -112,7 +112,7 @@ def overview(bridge, items, assigned, intent, query_number=None):
 
 
 def render(bridge, session, intent, *, query_number=None):
-    from .personal_inbox import records
+    from .personal_inbox import records, parse as inbox_parse
     from .project_inbox import history
     if intent['action'] == 'memory_page':
         from sqlalchemy import select
@@ -131,7 +131,7 @@ def render(bridge, session, intent, *, query_number=None):
             Audit.event['intent_hash'].as_string() == row.fingerprint).limit(1))
         if anchor is None:
             return 'Исходный поиск недоступен. Начните заново: «Найди в памяти: каталог».'
-        original = parse(row.intent.get('text', ''))
+        original = inbox_parse(row.intent.get('text', ''))
         if not original or original['action'] != 'memory_search':
             return 'Нужен номер исходного поиска. Начните заново: «Найди в памяти: каталог».'
         query_number = intent['number']
