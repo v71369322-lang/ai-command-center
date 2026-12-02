@@ -319,9 +319,9 @@ def handle_locked(bridge, session, iid, value, *, received_at=None):
     if intent['action'] == 'briefing_change' and not intent['enabled']:
         from .personal_briefings import change
         return change(bridge, session, iid, intent)
-    if intent['action'] in {'memory_search', 'invalid_memory_search'}:
+    if intent['action'] in {'memory_search', 'memory_page', 'invalid_memory_search'}:
         from .personal_memory import render as memory_render
-        bridge.finish(session, iid, memory_render(bridge, session, intent))
+        bridge.finish(session, iid, memory_render(bridge, session, intent, query_number=iid.rsplit(':', 1)[-1]))
         return True
     if intent['action'] == 'personal_review':
         from .personal_review import render as review_render

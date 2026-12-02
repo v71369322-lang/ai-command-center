@@ -1,5 +1,15 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+2 December local continuation: complete paginated lexical memory search over
+existing owner records. Whole entries/source links/reasons retained; short page
+continuations bind to checked original search intake, no recursive references.
+Dynamic wire-aware packing, current project/archive state and replay semantics.
+Local40passed/13PG deselected, new18pure+5PG cases; PG NOT RUN locally (Docker
+unavailable), Ruff/API+coding contracts/diff PASS. Final CI pending, NOT INSTALLED.
+Last confirmed VPS release remains PR143/89ec856 on30Nov; no fresh VPS access,
+Telegram sends, Google/paid calls or briefing activation. Old install windows expired.
+[Scope and verification](handoff/JARVIS_MEMORY_PAGES_2026-12-02.md).
+
 30 November 2026-11-30T12:28:39.819781+00:00: **PR143/89ec856 INSTALLED**, both VERIFIED,
 one apply exit0/reconcile0, same primary DB, OPEN132/audit+ledgerPASS/4/0/0,
 five pinned services/noOOM/restart0/voiceIDLE. Four public tests/five report snapshots
