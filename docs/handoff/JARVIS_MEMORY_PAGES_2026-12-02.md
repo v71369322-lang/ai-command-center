@@ -14,7 +14,7 @@ PR143/89ec856 от30ноября. Новая сверка VPS не выполн�
 Также разрешён явный запрос «Найди в памяти: каталог; страница 2». Страницы1–1000.
 Короткая ссылка нужна, чтобы не повторять длинный запрос рядом с полными записями
 и не превысить transport limit. Номер исходного запроса проверяется по существующим
-profile/source fingerprint/intent/state/task bindings; reference→reference не
+profile/source fingerprint/intent/state/task bindings и immutable owner intake Audit anchor; reference→reference не
 разворачивается. Нет новых таблиц, токенов, permission plane или серверных сервисов.
 
 Все страницы читают текущие записи: project reassignment/archive учитываются,
@@ -28,13 +28,47 @@ update возвращает прежний durable reply. Не найденна�
 ни приоритет, ни состояние, ни архив, ни расписания при просмотре не меняются.
 Paid AI/Google/Telegram sends/VPS actions0; брифинги не включались.
 
-Локально40passed/13integration deselected по memory+pages, включая18новых pure
-кейсов. Подготовлены5новых real-PG/mock protocol cases: pages/replay/restart,
-stop/recovery, owner/source/ref boundaries, current project/archive. PG NOT RUN
+Локально40passed/14integration deselected по memory+pages, включая18новых pure
+кейсов. Все6новых real-PG/mock protocol cases прошли итоговый CI: pages/replay/restart,
+stop/recovery, owner/source/ref boundaries, current project/archive и подтверждённый голосовой поиск. PG NOT RUN
 локально: Docker engine недоступен. Ruff/API+coding contracts/diff PASS.
-Итоговый CI и PR merge-ref пока ожидаются. Наборы не складывать.
+Draft PR144/source `d4445ac263df5da5d53d35ed32e2c075ef859d6e`, base codex/task-effort/PR143,
+open/unmerged. Финальный CI46848562828 SUCCESS:3464passed/
+1skipped/1warning за759.42с,
+включая все24new cases (18pure+6PG). Merge `109fa9f069f43e1ea740231296e79ed1f738bb8a` и source HEAD имеют
+одно дерево `c3a167c7f0ed2799eda23bc3e8553592d75d32a6`; проверены после CI. Пересекающиеся40/1014infra/
+44speech и parent3440 не складывать. Python/npm advisories0, Bandit0MED-HIGH/
+125retained reviewedLOW. Starlette TestClient/httpx warning, Actions Node20/forced24
+и Node punycode warnings сохранены. Rootful encrypted restore/restart/persistence/
+permissions, web и Ubuntu prerequisites PASS, не live VPS/rootless/systemd/phone.
+Предыдущий run46844901881 на a542ed3 failed:3462passed/1failed/1skipped из-за
+неверной ожидаемой подсказки для ссылки на note в NEEDS_PLANNING. Исправлен
+assertion; защитные проверки не ослаблялись. Ранние superseded/cancelled runs
+не включены в итоговые числа. Нового акустического/ASR-теста не было.
+[Проверяемый CI](../operations/PR144_CI_2026-12-02.json).
 
 Для будущей установки нужны отдельная точная подготовка и новое разрешение,
 свежая reconciliation/capacity и штатные backups/install/postcheck. Исторический
 PR143 grant не продлевать. Этап3 остаётся частичным: семантическая память,
 календарная доступность, проактивность и пакетная задержка отдельно не завершены.
+
+## План будущей ограниченной проверки в Telegram
+
+После отдельно разрешённых подготовки и установки — максимум4публичные длинные
+заметки с уникальным маркером, чтобы wire budget дал минимум две страницы без
+создания большого числа записей. Сверить полный текст и /request всех4IDs ровно
+по одному разу, последовательность ранжирования и короткие ссылки из ответа.
+Проверить фильтр проекта, затем изменение проекта/архив одной тестовой записи:
+продолжение должно показывать актуальный реестр, не воскрешать старую запись.
+Проверить выход за границы страниц и предложение начать с первой. Не обращаться
+к чужой учётной записи ради проверки — owner/profile isolation доказать в CI.
+Архивировать только тестовые4IDs, сравнить реальные записи и metadata с приватным
+baseline. Сами запросы поиска не должны создавать personal records/notifications.
+Paid AI/Google/briefings0; метрики intake→SENT не выдавать за полное ожидание в UI.
+
+Подтверждённый голосовой запрос использует текст из существующего owner ACCEPTED
+audit event с проверкой request fingerprint/text hash/confirm/task_created=false;
+исходный сырой audio не интерпретируется повторно. Неподтверждённый голосовой
+источник не используется. Это mock/protocol proof в CI, не live phone ASR proof.
+Существующие ограничения объёма intake/records/history не увеличены: страницы
+не превращают память в неограниченное хранилище.

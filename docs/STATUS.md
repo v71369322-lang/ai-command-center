@@ -4,8 +4,14 @@
 existing owner records. Whole entries/source links/reasons retained; short page
 continuations bind to checked original search intake, no recursive references.
 Dynamic wire-aware packing, current project/archive state and replay semantics.
-Local40passed/13PG deselected, new18pure+5PG cases; PG NOT RUN locally (Docker
-unavailable), Ruff/API+coding contracts/diff PASS. Final CI pending, NOT INSTALLED.
+Local40passed/14PG deselected, new18pure+6PG cases; PG NOT RUN locally (Docker
+unavailable), Ruff/API+coding contracts/diff/secret guard PASS. Draft PR144/d4445ac,
+CI46848562828 SUCCESS:3464passed/1skipped/1warning за759.42с;
+all24new cases included, overlap40/1014/44 not added. Merge109fa9f/treec3a167c7
+matches HEAD, immutable intake+accepted voice anchors verified. Advisories0,
+Bandit0MED-HIGH/125reviewedLOW; Starlette/Actions Node20+forced24/punycode warnings
+retained. Rootful/Ubuntu PASS, not live VPS/phone. Earlier failed assertion fixed;
+superseded runs not counted. NOT INSTALLED.
 Last confirmed VPS release remains PR143/89ec856 on30Nov; no fresh VPS access,
 Telegram sends, Google/paid calls or briefing activation. Old install windows expired.
 [Scope and verification](handoff/JARVIS_MEMORY_PAGES_2026-12-02.md).
