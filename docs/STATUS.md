@@ -1,5 +1,19 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+2 December 10:35UTC: **PR143 Telegram RESTORED; PR144 PREPARED NOT INSTALLED**.
+New explicit combined grant10:14:34–11:14:34UTC covers encrypted backup,
+one existing-container start and exact PR144 preparation; original grant preserved.
+One stock backup/full isolated rootless audit restore+independent PC decrypt PASS;
+one same-ID/image PR143 start, owner Web /help visibly answered/SENT.
+One verified old UNCERTAIN Telegram delivery left unchanged/unresent; action ledger
+PASS/OPEN132/4/0/0. Five services running/noOOM, fresh Telegram/voiceIDLE beats.
+All33old backups preserved+1new, quota512MiB unchanged/free145238539B.
+PR144/d4445ac exact builds+stock prepare/inspect+PC encrypted package verification
+PASS; candidateb74c54f5/preparationd7d3cc9a. No apply/Google/paid/briefing activation.
+RestartPolicy=no unchanged; network root cause and durable recovery not solved.
+Separate exact install permission required. Supersedes blocked status below.
+[Repair, package, limits and next bounded step](handoff/JARVIS_MEMORY_PAGES_RELEASE_PREPARED_2026-12-02.md).
+
 2 December 2026-12-02T10:04:20.821368+00:00: PR144 preparation **BLOCKED BEFORE BUILD**.
 Live PR143 journals VERIFIED but Telegram exited1 on1Dec09:34:48UTC after3network/
 response-uncertain poll failures; last heartbeat1Dec09:33UTC, restart policy=no,
@@ -22,8 +36,8 @@ matches HEAD, immutable intake+accepted voice anchors verified. Advisories0,
 Bandit0MED-HIGH/125reviewedLOW; Starlette/Actions Node20+forced24/punycode warnings
 retained. Rootful/Ubuntu PASS, not live VPS/phone. Earlier failed assertion fixed;
 superseded runs not counted. NOT INSTALLED.
-Last confirmed VPS release remains PR143/89ec856 on30Nov; no fresh VPS access,
-Telegram sends, Google/paid calls or briefing activation. Old install windows expired.
+At that local-only checkpoint live release was PR143/89ec856 on30Nov; subsequent
+2Dec repair/preparation evidence above supersedes its no-fresh-VPS status.
 [Scope and verification](handoff/JARVIS_MEMORY_PAGES_2026-12-02.md).
 
 30 November 2026-11-30T12:28:39.819781+00:00: **PR143/89ec856 INSTALLED**, both VERIFIED,
