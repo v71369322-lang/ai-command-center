@@ -127,7 +127,7 @@ def render(bridge, session, intent, *, query_number=None):
             Audit.event['kind'].as_string() == 'telegram_update_received',
             Audit.event['actor'].as_string() == 'owner',
             Audit.event['profile'].as_string() == bridge.profile,
-            Audit.event['update_id'].as_integer() == int(intent['number']),
+            Audit.event['update_id'].as_string() == intent['number'],
             Audit.event['intent_hash'].as_string() == row.fingerprint).limit(1))
         if anchor is None:
             return 'Исходный поиск недоступен. Начните заново: «Найди в памяти: каталог».'
