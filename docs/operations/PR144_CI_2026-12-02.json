@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "pr": 144,
+  "status": "CI_VERIFIED_NOT_INSTALLED",
+  "source_revision": "d4445ac263df5da5d53d35ed32e2c075ef859d6e",
+  "merge_ref": "109fa9f069f43e1ea740231296e79ed1f738bb8a",
+  "identical_tree": "c3a167c7f0ed2799eda23bc3e8553592d75d32a6",
+  "ci_run": 46848562828,
+  "conclusion": "success",
+  "synthetic_job": 143347198163,
+  "speech_job": 143347197642,
+  "full_suite": {
+    "passed": 3464,
+    "skipped": 1,
+    "warnings": 1,
+    "seconds": 759.42
+  },
+  "new_pure_cases": 18,
+  "new_pg_mock_cases": 6,
+  "overlapping_infra_passed": 1014,
+  "overlapping_speech_passed": 44,
+  "local_pure": {
+    "passed": 40,
+    "deselected_integration": 14
+  },
+  "local_pg": "NOT_RUN_DOCKER_ENGINE_UNAVAILABLE_RECHECKED_2026_12_02",
+  "bandit_medium_high": 0,
+  "bandit_reviewed_low": 125,
+  "python_advisories": 0,
+  "npm_advisories": 0,
+  "pytest_warning": "Starlette TestClient/httpx deprecation",
+  "workflow_warnings": [
+    "Pinned actions Node20 deprecated; forced Node24",
+    "Node punycode DEP0040 deprecation"
+  ],
+  "superseded_failed_run": {
+    "id": 46844901881,
+    "source_revision": "a542ed35581f22565e153abb1937d7a52820c4ca",
+    "failed": 1,
+    "passed": 3462,
+    "skipped": 1,
+    "reason": "New test expected a different denial message for a non-query note in NEEDS_PLANNING; corrected assertion without weakening guards",
+    "not_added_to_final_totals": true
+  },
+  "earlier_superseded_or_cancelled_runs_not_counted": true,
+  "confirmed_voice_search_protocol": "PASS_SYNTHETIC_TRANSCRIPT_AND_MOCK_BOT_API_NOT_ACOUSTIC",
+  "rootful_encrypted_restore_restart_permissions": "PASS_NOT_LIVE_VPS_ROOTLESS_ACCEPTANCE",
+  "ubuntu_prerequisites": "PASS_NOT_BOOT_ROOTLESS_SYSTEMD_PHONE_TEST",
+  "installed": false,
+  "last_confirmed_live_release": "PR143/89ec856 on 2026-11-30; no new VPS reconciliation",
+  "new_vps_actions": 0,
+  "new_telegram_actions": 0,
+  "google_calls": 0,
+  "paid_ai_calls": 0,
+  "briefing_activation": false,
+  "new_acoustic_acceptance": false,
+  "whole_stage3_complete": false
+}

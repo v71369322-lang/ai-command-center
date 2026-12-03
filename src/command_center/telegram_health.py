@@ -52,7 +52,10 @@ def status(store, binding):
         elif (event['kind'] == 'telegram_service_heartbeat'
               and event.get('connection_digest') == approved['connection_digest']
               and event.get('bot_id') == approved['bot_id']):
-            result.update(status='polling', live_connected=approved['mode'] == 'live',
+            if event.get('poll_state', 'ready') == 'recovering':
+                result.update(status='degraded', description='Связь с Telegram восстанавливается.')
+            elif event.get('poll_state', 'ready') == 'ready':
+                result.update(status='polling', live_connected=approved['mode'] == 'live',
                           description=('Обработчик получает сообщения.' if approved['mode'] == 'live'
                                        else 'Работает тестовый HTTP-адаптер; настоящий бот не подключён.'))
     return result

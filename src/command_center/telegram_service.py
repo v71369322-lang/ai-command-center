@@ -45,12 +45,31 @@ def service_settings():
     return Settings(database_url=url, redis_url='', redis_password='', identities={}, source_revision=revision)  # nosec B106: unused Redis field; no Redis URL or connection
 
 
+def read_outage(error, methods):
+    """Only known transient failures of fixed, read-only Bot API methods."""
+    return (error.method in methods and error.retryable is True
+        and type(error.retry_after) is int and 0 <= error.retry_after <= 30
+        and (str(error) == 'telegram_transport_unavailable'
+             or re.fullmatch(r'telegram_http_5[0-9]{2}', str(error)) is not None
+             or str(error) == 'telegram_http_429' and error.retry_after >= 1))
+
+
+def read_retry_delay(failures, retry_after):
+    return max(min(2 ** min(failures, 5), 30), retry_after)
+
+
 class TelegramService:
-    def __init__(self, store, client, *, poll_seconds=2, max_failures=3, calendar=None, calendar_writer=None):
+    def __init__(self, store, client, *, poll_seconds=2, max_failures=3, calendar=None,
+                 calendar_writer=None, recover_reads=False):
+        from .assistant_policy import assistant_only
+        personal = assistant_only()
+        if type(recover_reads) is not bool or recover_reads and not personal:
+            raise ValueError('telegram_read_recovery_requires_assistant_mode')
         if not isinstance(client, ConfiguredTelegramHTTP) or not 0 <= poll_seconds <= 20 or not 1 <= max_failures <= 3:
             raise ValueError('telegram_service_limits_invalid')
         self.store, self.client = store, client
         self.poll_seconds, self.max_failures = poll_seconds, max_failures
+        self.recover_reads, self._poll_unavailable = recover_reads, False
         self.bridge = TelegramBridge(store, client, client.owner, calendar=calendar, calendar_writer=calendar_writer)
         self._leader, self._pid = None, None
         self._stop = None
@@ -82,8 +101,39 @@ class TelegramService:
         if self._heartbeat_at is None or now - self._heartbeat_at >= 15:
             self.guard()
             self.event('telegram_service_heartbeat', bot_id=self.client.bot_id,
-                       connection_digest=self.client.approved)
+                       connection_digest=self.client.approved,
+                       poll_state='recovering' if self._poll_unavailable else 'ready')
             self._heartbeat_at = now
+
+    def wait_read_retry(self, stop, failures, error):
+        if not self._poll_unavailable:
+            self._heartbeat_at = None
+        self._poll_unavailable = True
+        remaining = read_retry_delay(failures, error.retry_after)
+        while remaining > 0:
+            self.guard()
+            self.client.check_enabled()
+            self.heartbeat()
+            step = min(remaining, 1)
+            if stop.wait(step):
+                return True
+            remaining -= step
+        return False
+
+    def verify_connection(self, stop):
+        failures = 0
+        while not stop.is_set():
+            try:
+                self.client.verify_bot()
+                return True
+            except TelegramHTTPError as error:
+                if not self.recover_reads or not read_outage(error, {'getMe', 'getWebhookInfo'}):
+                    raise
+                failures += 1
+                self.event('telegram_poll_failed', code=str(error), consecutive=failures)
+                if self.wait_read_retry(stop, failures, error):
+                    break
+        return False
 
     @contextmanager
     def leader(self):
@@ -117,20 +167,27 @@ class TelegramService:
                 raise Denied('telegram_reviewed_migration_required')
             with self.store.transaction() as session:
                 self.store.check_audit(session)
-            self.client.verify_bot()
-            self.event('telegram_service_started', bot_id=self.client.bot_id, connection_digest=self.client.approved)
             cycles, failures = 0, 0
             try:
+                if not self.verify_connection(stop):
+                    return {'mode': self.client.mode, 'completed_cycles': 0, 'live_verified': False}
+                self.event('telegram_service_started', bot_id=self.client.bot_id, connection_digest=self.client.approved)
                 while not stop.is_set() and (max_cycles is None or cycles < max_cycles):
                     self.guard()
                     try:
                         self.bridge.poll_once(timeout=self.poll_seconds)
+                        if self._poll_unavailable:
+                            self._poll_unavailable, self._heartbeat_at = False, None
                         self.heartbeat()
                         failures = 0
                         cycles += 1
                     except TelegramHTTPError as error:
                         failures += 1
                         self.event('telegram_poll_failed', code=str(error), consecutive=failures)
+                        if self.recover_reads and read_outage(error, {'getUpdates'}):
+                            if self.wait_read_retry(stop, failures, error):
+                                break
+                            continue
                         if not error.retryable or failures >= self.max_failures:
                             raise Denied('telegram_poll_retry_limit_or_permanent_failure') from None
                         if stop.wait(max(min(2**failures, 30), error.retry_after)):
@@ -189,7 +246,9 @@ def main():
             from .google_script_calendar_write import script_write_runtime
             writer = resources.enter_context(script_write_runtime(args.calendar_write_config,
                 args.approved_calendar_write, store.settings.source_revision, client.owner))
-        service = TelegramService(store, client, calendar=calendar, calendar_writer=writer)
+        from .assistant_policy import assistant_only
+        service = TelegramService(store, client, calendar=calendar, calendar_writer=writer,
+                                  recover_reads=assistant_only())
         stop = threading.Event()
         for signum in (signal.SIGTERM, signal.SIGINT):
             signal.signal(signum, lambda *_: stop.set())

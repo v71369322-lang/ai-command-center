@@ -1,13 +1,67 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+3 December local continuation: assistant-only Telegram read recovery implemented,
+classified transport/5xx/valid429 only, bounded-frequency30s cap, interruptible
+guarded waits, degraded health; write/uncertain retry and infrastructure unchanged.
+Local47purePASS/17PG collected-only, Docker unavailable; Ruff/contracts PASS.
+New final HEAD/merge-ref CI pending, NOT INSTALLED. No fresh VPS/Telegram/Google/
+paid/briefing operations; installed parent PR144 evidence below remains dated.
+[Scope, verification and bounded future release](handoff/JARVIS_TELEGRAM_POLL_RECOVERY_2026-12-03.md).
+
+3 December 03:22UTC: **PR144/d4445ac INSTALLED**, both VERIFIED; one exact apply
+exit0/reconcile0, same primary DB, five pinned services running/noOOM/restart0,
+OPEN135/audit+ledgerPASS/4/0/0 and fresh Telegram/voiceIDLE beats.
+Owner Telegram UI acceptance PASS: exactly4public notes, four complete pages,
+source links/ranking/project filter and reassignment/archive/boundary/empty results.
+Nine point-in-time snapshots PASS; only4test IDs archived, real records/projects/
+priorities/deadlines/effort and old UNCERTAIN Telegram delivery unchanged.
+17selected replies SENT, intake→SENT6.070–24.336s/median13.875s, not phone/batch SLA.
+All34old backups byte/SHA preserved+3new, quota512MiB unchanged/free117241659B;
+pre/post full isolated rootless audit restores and independent PC decrypt PASS,
+installed recovery PC pins/profiles/keys verified. Google/paid0, briefings off.
+New exact grant02:52:40–03:52:40UTC, no silent renewal; no merge/delete/quota/access
+change. PR144 remains Draft/unmerged. Whole Stage3 partial; network recovery,
+calendar availability, semantic recall and controlled proactivity remain separate.
+[Installed evidence and next priority](handoff/JARVIS_MEMORY_PAGES_INSTALLED_2026-12-03.md).
+
+2 December 10:35UTC: **PR143 Telegram RESTORED; PR144 PREPARED NOT INSTALLED**.
+New explicit combined grant10:14:34–11:14:34UTC covers encrypted backup,
+one existing-container start and exact PR144 preparation; original grant preserved.
+One stock backup/full isolated rootless audit restore+independent PC decrypt PASS;
+one same-ID/image PR143 start, owner Web /help visibly answered/SENT.
+One verified old UNCERTAIN Telegram delivery left unchanged/unresent; action ledger
+PASS/OPEN132/4/0/0. Five services running/noOOM, fresh Telegram/voiceIDLE beats.
+All33old backups preserved+1new, quota512MiB unchanged/free145238539B.
+PR144/d4445ac exact builds+stock prepare/inspect+PC encrypted package verification
+PASS; candidateb74c54f5/preparationd7d3cc9a. No apply/Google/paid/briefing activation.
+RestartPolicy=no unchanged; network root cause and durable recovery not solved.
+Separate exact install permission required. Supersedes blocked status below.
+[Repair, package, limits and next bounded step](handoff/JARVIS_MEMORY_PAGES_RELEASE_PREPARED_2026-12-02.md).
+
+2 December 2026-12-02T10:04:20.821368+00:00: PR144 preparation **BLOCKED BEFORE BUILD**.
+Live PR143 journals VERIFIED but Telegram exited1 on1Dec09:34:48UTC after3network/
+response-uncertain poll failures; last heartbeat1Dec09:33UTC, restart policy=no,
+noOOM/restart0. Other4services healthy, voiceIDLE/audit+ledgerPASS/OPEN132/4/0/0.
+All33archives byte/SHA preserved, cap512MiB unchanged/free154165849B.
+Public TLS from voice container PASS, no API credentials/calls used; exact upstream
+cause not proven. Build/prepare/apply/restart/Google/paid0, runtime unchanged.
+Scope09:59:51–10:59:51UTC preparation only; separate exact existing-service repair
+approval needed. [Concrete diagnosis and repair plan](handoff/JARVIS_MEMORY_PAGES_PREPARATION_BLOCKED_2026-12-02.md).
+
 2 December local continuation: complete paginated lexical memory search over
 existing owner records. Whole entries/source links/reasons retained; short page
 continuations bind to checked original search intake, no recursive references.
 Dynamic wire-aware packing, current project/archive state and replay semantics.
-Local40passed/13PG deselected, new18pure+5PG cases; PG NOT RUN locally (Docker
-unavailable), Ruff/API+coding contracts/diff PASS. Final CI pending, NOT INSTALLED.
-Last confirmed VPS release remains PR143/89ec856 on30Nov; no fresh VPS access,
-Telegram sends, Google/paid calls or briefing activation. Old install windows expired.
+Local40passed/14PG deselected, new18pure+6PG cases; PG NOT RUN locally (Docker
+unavailable), Ruff/API+coding contracts/diff/secret guard PASS. Draft PR144/d4445ac,
+CI46848562828 SUCCESS:3464passed/1skipped/1warning за759.42с;
+all24new cases included, overlap40/1014/44 not added. Merge109fa9f/treec3a167c7
+matches HEAD, immutable intake+accepted voice anchors verified. Advisories0,
+Bandit0MED-HIGH/125reviewedLOW; Starlette/Actions Node20+forced24/punycode warnings
+retained. Rootful/Ubuntu PASS, not live VPS/phone. Earlier failed assertion fixed;
+superseded runs not counted. NOT INSTALLED.
+At that local-only checkpoint live release was PR143/89ec856 on30Nov; subsequent
+2Dec repair/preparation evidence above supersedes its no-fresh-VPS status.
 [Scope and verification](handoff/JARVIS_MEMORY_PAGES_2026-12-02.md).
 
 30 November 2026-11-30T12:28:39.819781+00:00: **PR143/89ec856 INSTALLED**, both VERIFIED,

@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "observed_at": "2026-12-02T10:35:20.515478+00:00",
+  "status": "PREPARED_NOT_INSTALLED",
+  "pr": 144,
+  "grant": {
+    "approved_at": "2026-12-02T10:14:34+00:00",
+    "approved_until": "2026-12-02T11:14:34+00:00",
+    "existing_pr143_one_start_authorized": true,
+    "exact_pr144_preparation_authorized": true,
+    "new_version_install_authorized": false,
+    "original_grant_preserved": true
+  },
+  "source_revision": "d4445ac263df5da5d53d35ed32e2c075ef859d6e",
+  "source_bundle_sha256": "e99075949d208aba4e238306ffb5dec6202c5cefe711fb6a7b73e815cb3685b9",
+  "candidate_bundle": "b74c54f5d5a7db39271dccc7fa1e7d5874cd065fbbaed95b0845a3ac30df723e",
+  "preparation_digest": "d7d3cc9adadc85f1cbbf02506b5f3bd424cd39f6ff244a37648eb063945cf44c",
+  "images": {
+    "app": "sha256:be4800551bef687e2c0127819efd123a64a9020dc0861ebe75784383c33a9380",
+    "speech": "sha256:49479c83e778aa3ef961d429a25d07a59b8f93ec6cbc9c0661267d72ccb6c926"
+  },
+  "ci": {
+    "head_sha": "d4445ac263df5da5d53d35ed32e2c075ef859d6e",
+    "merge_sha": "109fa9f069f43e1ea740231296e79ed1f738bb8a",
+    "tree_sha": "c3a167c7f0ed2799eda23bc3e8553592d75d32a6",
+    "conclusion": "success",
+    "run_id": 46848562828,
+    "passed": 3464,
+    "skipped": 1,
+    "warnings": 1,
+    "new_cases": 24,
+    "overlapping_suites_not_added": true,
+    "local_pg": "NOT_RUN",
+    "rootful_ci_not_live_acceptance": true
+  },
+  "repair": {
+    "live_source": "89ec8569849c5b836a4160da33917aea22ab94a6",
+    "live_bundle": "aa4d9b9bba1c88232555e3988a355c5c4bef426e5bca600ca415f723e2898403",
+    "same_container_start_count": 1,
+    "new_version_installed": false,
+    "other_four_services_restarted": false,
+    "old_uncertain_telegram_delivery_anchored_and_unchanged": true,
+    "uncertain_delivery_resent": false,
+    "durable_pending_before_start": 0,
+    "provider_queue_before_start": 0,
+    "other_poller_before_start": false,
+    "help_visibly_answered": true,
+    "help_delivery_state": "SENT",
+    "help_queue_to_sent_seconds": 2.681225,
+    "end_to_end_latency_claimed": false,
+    "network_root_cause_proven": false,
+    "restart_policy_changed": false,
+    "continuous_uptime_proven": false
+  },
+  "repair_backup": {
+    "bytes": 8927310,
+    "sha256": "8cb7060fc2451babf61f19677a9e694c10e5e1de6b456b260010704840068d13",
+    "full_isolated_rootless_audit_restore": true,
+    "independent_pc_decrypt_verified": true,
+    "primary_modified": false,
+    "offsite_rpo_rto_proven": false
+  },
+  "package": {
+    "bytes": 2870813,
+    "sha256": "244ebdf6a9dc953b2970f04d819bba68c2147fcbcdb55f103f3500291fe5b21a",
+    "independent_pc_decrypt_verified": true,
+    "source_and_all_file_pins": true,
+    "same_model_calendar_keys_capabilities": true,
+    "only_source_binding_changed": true,
+    "contains_db_dump": false,
+    "contains_model_image_payloads": false
+  },
+  "final_checks": {
+    "deployment_and_activation": "VERIFIED",
+    "audit_verified": true,
+    "ledger_verified": true,
+    "services_same_id_start_image": true,
+    "services_running_no_oom": true,
+    "control": {
+      "halted": false,
+      "recovery": false,
+      "epoch": 132,
+      "actual": 4,
+      "reserved": 0,
+      "uncertain": 0
+    },
+    "heartbeats": {
+      "telegram_service_heartbeat": {
+        "time": "2026-12-02T10:35:09.322214+00:00",
+        "state": null,
+        "age_seconds": 16.56
+      },
+      "telegram_voice_worker_heartbeat": {
+        "time": "2026-12-02T10:35:14.036653+00:00",
+        "state": "IDLE",
+        "age_seconds": 11.84
+      }
+    },
+    "attention_unchanged": true,
+    "briefing_activation": false,
+    "journal": {
+      "journal_records": 46,
+      "priority_counts": {
+        "6": 46
+      },
+      "oom_mentions": 0,
+      "messages_not_published": true,
+      "disposable_targets_removed": true,
+      "only_five_intended_running": true
+    }
+  },
+  "capacity": {
+    "status": "READY_WITHOUT_ROTATION",
+    "quota": 536870912,
+    "observed_used": 391632373,
+    "free_before": 145238539,
+    "fresh_ram_dump_bytes": 8932316,
+    "archive_bytes_assumption": 17995704,
+    "required_free": 56084264,
+    "fresh_archive_allowance_count": 3,
+    "growth_reserve_bytes": 2097152,
+    "estimate_not_universal_max_dump_guarantee": true,
+    "remove_exact_files": [],
+    "file_deletions": 0,
+    "quota_changed": false
+  },
+  "archive_count": 34,
+  "old_archives_preserved_byte_sha": 33,
+  "archive_rotation": false,
+  "bounded_helper_repairs": {
+    "bootstrap_syntax_failed_before_execution": true,
+    "metadata_inspected_old_tag_after_build": true,
+    "new_exact_source_image_labels_independently_verified": true,
+    "actual_image_build_pairs": 1,
+    "stock_prepare_count": 1,
+    "stock_guards_weakened": false
+  },
+  "google_calls": 0,
+  "paid_calls": 0,
+  "new_version_apply_count": 0,
+  "merge_count": 0,
+  "briefings_activated": false,
+  "all_stage3_complete": false,
+  "next_step_requires_new_exact_install_grant": true
+}

@@ -52,10 +52,11 @@ def connection(path):
 
 
 class TelegramHTTPError(Exception):
-    def __init__(self, code, retryable=False, retry_after=0):
+    def __init__(self, code, retryable=False, retry_after=0, *, method=None):
         super().__init__(code)
         self.retryable = retryable
         self.retry_after = retry_after
+        self.method = method
 
 
 class BotCredentialFilter(logging.Filter):
@@ -201,8 +202,11 @@ class ConfiguredTelegramHTTP:
                 return value['result']
         except Denied:
             raise
-        except TelegramHTTPError:
+        except TelegramHTTPError as error:
+            error.method = method
             raise
+        except httpx.TransportError:
+            raise TelegramHTTPError('telegram_transport_unavailable', True, method=method) from None
         except Exception:
             # A URL-bearing httpx exception must never escape to logs/tracebacks.
             raise TelegramHTTPError('telegram_network_or_response_uncertain', True) from None
