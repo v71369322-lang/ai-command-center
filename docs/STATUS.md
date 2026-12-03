@@ -1,5 +1,21 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+3 December 03:22UTC: **PR144/d4445ac INSTALLED**, both VERIFIED; one exact apply
+exit0/reconcile0, same primary DB, five pinned services running/noOOM/restart0,
+OPEN135/audit+ledgerPASS/4/0/0 and fresh Telegram/voiceIDLE beats.
+Owner Telegram UI acceptance PASS: exactly4public notes, four complete pages,
+source links/ranking/project filter and reassignment/archive/boundary/empty results.
+Nine point-in-time snapshots PASS; only4test IDs archived, real records/projects/
+priorities/deadlines/effort and old UNCERTAIN Telegram delivery unchanged.
+17selected replies SENT, intake→SENT6.070–24.336s/median13.875s, not phone/batch SLA.
+All34old backups byte/SHA preserved+3new, quota512MiB unchanged/free117241659B;
+pre/post full isolated rootless audit restores and independent PC decrypt PASS,
+installed recovery PC pins/profiles/keys verified. Google/paid0, briefings off.
+New exact grant02:52:40–03:52:40UTC, no silent renewal; no merge/delete/quota/access
+change. PR144 remains Draft/unmerged. Whole Stage3 partial; network recovery,
+calendar availability, semantic recall and controlled proactivity remain separate.
+[Installed evidence and next priority](handoff/JARVIS_MEMORY_PAGES_INSTALLED_2026-12-03.md).
+
 2 December 10:35UTC: **PR143 Telegram RESTORED; PR144 PREPARED NOT INSTALLED**.
 New explicit combined grant10:14:34–11:14:34UTC covers encrypted backup,
 one existing-container start and exact PR144 preparation; original grant preserved.
