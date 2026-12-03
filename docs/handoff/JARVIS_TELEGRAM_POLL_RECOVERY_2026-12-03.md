@@ -22,8 +22,30 @@ Writes/uncertain deliveries не переотправляются, новые б
 
 Локально47pure cases PASS,17real-PG cases только collected, **PG NOT RUN**:
 Docker engine недоступен. Ruff/API+coding contracts PASS. Итого64новых случая;
-итоговый PR CI ещё предстоит сверить с финальным HEAD/merge tree. Не складывать
-pure/PG с общим набором CI и не считать mock настоящим Telegram или VPS.
+итоговый CI проверен отдельно ниже. Не складывать pure/PG с общим набором CI
+и не считать mock настоящим Telegram или VPS.
+
+## Итоговый точный CI
+
+Draft PR145, source `8210f7ecd96d832aa018ccb79065f58ba93e1e35`,
+merge `63196082cde3eb5caba3da5023f328dfe52a0a52`; оба tree
+`5ea214ab9e78e2c6d783c5c228df7323f61d5ed9`. HEAD/base/merge повторно проверены.
+CI47036170026/run261 SUCCESS: **3528passed/1skipped/2warnings за570.72с**.
+Все64новых случая входят в полный нефильтрованный tests/ запуск, новые tests не
+имеют skip markers; локальные47/infra1014/speech44 пересекаются и не прибавляются.
+Real PG/mock протокол прошёл startup/poll transport/503/429 recovery после4ошибок,
+permanent401/403/409, stop/revoke/rotation/leadership barriers и uncertain-send-once.
+Новых failed/retried/superseded CI runs этого source нет.
+
+Python/npm advisories0, Bandit0MED-HIGH/125retained reviewedLOW. Ruff/contracts/
+diff/current-secret guard PASS. Test warnings сохранены: Starlette TestClient/httpx
+и Pydantic unsupported Field alias в существующем parallel owner-password тесте.
+Также сохранены Actions Node20→forced24/punycode, pip root-user/audit hash notices
+и Docker warning по имени HF_HUB_DISABLE_IMPLICIT_TOKEN (disable flag, не secret).
+Encrypted isolated audit restore, rootful transition/reply-loss/reconcile,
+restart/persistence/permissions/container/web/Ubuntu prerequisites PASS.
+Это не rootless/systemd/VPS/phone/ASR proof и не гарантия длительного uptime.
+[Проверяемый CI](../operations/PR145_CI_2026-12-03.json).
 
 Изменений сервера, live Telegram sends, Calendar/paid API, schedules0.
 Живым последним проверенным выпуском остаётся PR144/3December03:22UTC; это

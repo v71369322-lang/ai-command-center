@@ -4,7 +4,12 @@
 classified transport/5xx/valid429 only, bounded-frequency30s cap, interruptible
 guarded waits, degraded health; write/uncertain retry and infrastructure unchanged.
 Local47purePASS/17PG collected-only, Docker unavailable; Ruff/contracts PASS.
-New final HEAD/merge-ref CI pending, NOT INSTALLED. No fresh VPS/Telegram/Google/
+Draft PR145/source8210f7e, merge63196082, identical tree5ea214ab verified.
+CI47036170026 SUCCESS:3528passed/1skipped/2warnings за570.72с, all64new cases;
+overlap47/1014/44 not added. Advisories0/Bandit0MED-HIGH/125reviewedLOW.
+Starlette/Pydantic/Actions Node20→24/punycode/Docker flag/pip warnings retained.
+Rootful restore/restart/permissions/web/Ubuntu PASS, not rootless/VPS/phone proof.
+NOT INSTALLED. No fresh VPS/Telegram/Google/
 paid/briefing operations; installed parent PR144 evidence below remains dated.
 [Scope, verification and bounded future release](handoff/JARVIS_TELEGRAM_POLL_RECOVERY_2026-12-03.md).
 
