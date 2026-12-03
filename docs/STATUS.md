@@ -1,6 +1,25 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
-3 December local continuation: assistant-only Telegram read recovery implemented,
+3 December05:54UTC: **PR145/8210f7e INSTALLED**, both VERIFIED; one stock exact
+apply exit0/reconcile0, same primary DB, five pinned services running/noOOM/restart0,
+OPEN138/audit+ledgerPASS/4/0/0, fresh Telegram poll_state=ready/voiceIDLE beats.
+Read-only in-container module SHA+assistant-only main wiring verified; owner Web
+/resume+confirmation, /help, one public note captured then archived: PASS.
+Five replies SENT6.526–17.062s/median9.560s intake→SENT, not phone/batch SLA/A-B.
+Real records/projects/priorities/deadlines/effort and old UNCERTAIN delivery
+unchanged. All37old archives byte/SHA preserved+3new, quota512MiB unchanged,
+free89026297B. Pre/post full isolated rootless audit restores+independent PC
+decrypt and installed recovery pins/profiles/keys PASS. Intermediate read-only
+health rejected during disposable restore, repeated after verified removal only;
+guards unchanged, no extra apply/backup. Production network fault not injected;
+transient recovery fault proof is CI, not a live outage/uptime guarantee.
+Google/paid0, briefings off, no merge/access/restart-policy changes. New exact
+prepare+install grant05:18:36–06:18:36UTC, no silent renewal. CI3528/1skip/2warnings.
+Whole Stage3 remains partial; next scope is calendar availability/day planning,
+then controlled proactivity. No next-stage execution implied by this release.
+[Installed evidence and boundaries](handoff/JARVIS_TELEGRAM_POLL_RECOVERY_INSTALLED_2026-12-03.md).
+
+3 December historical local continuation before deployment: assistant-only Telegram read recovery implemented,
 classified transport/5xx/valid429 only, bounded-frequency30s cap, interruptible
 guarded waits, degraded health; write/uncertain retry and infrastructure unchanged.
 Local47purePASS/17PG collected-only, Docker unavailable; Ruff/contracts PASS.

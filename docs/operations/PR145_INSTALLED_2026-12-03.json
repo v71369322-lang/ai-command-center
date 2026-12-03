@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "status": "INSTALLED_VERIFIED_POLL_RECOVERY_ACCEPTANCE_PASS",
+  "observed_at": "2026-12-03T05:54:08.920813+00:00",
+  "source_revision": "8210f7ecd96d832aa018ccb79065f58ba93e1e35",
+  "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+  "preparation_digest": "f3a737ec14666b0aab7033c8c5e6c049b5c716ebf57e062e6abd38b66f1167c3",
+  "journals": "VERIFIED",
+  "authoritative_db_container_unchanged": true,
+  "original_archive_count": 37,
+  "original_archives_preserved": true,
+  "new_archives": 3,
+  "archive_deletions": 0,
+  "backup_quota": 536870912,
+  "quota_changed": false,
+  "backup_used": 447844615,
+  "backup_free": 89026297,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 138,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "heartbeats": {
+    "telegram_service_heartbeat": {
+      "time": "2026-12-03T05:54:04.112794+00:00",
+      "state": null,
+      "poll_state": "ready",
+      "age_seconds": 9.51
+    },
+    "telegram_voice_worker_heartbeat": {
+      "time": "2026-12-03T05:54:05.985798+00:00",
+      "state": "IDLE",
+      "poll_state": null,
+      "age_seconds": 7.64
+    }
+  },
+  "audit_verified": true,
+  "ledger_verified": true,
+  "paid_calls": 0,
+  "google_calls": 0,
+  "briefings_off": true,
+  "apply_attempts": 1,
+  "apply_exit": 0,
+  "reconcile_attempts": 0,
+  "real_telegram_ui_verified": true,
+  "test_records_created": 1,
+  "test_records_archived": 1,
+  "real_records_projects_priorities_deadlines_efforts_unchanged": true,
+  "old_uncertain_telegram_delivery_unchanged": true,
+  "counts_returned_to_baseline": true,
+  "poll_state": "ready",
+  "network_fault_injected_in_production": false,
+  "network_recovery_live_fault_proven": false,
+  "ci_transient_recovery_passed": true,
+  "assistant_cli_read_recovery_bound": true,
+  "service_module_sha256": "b9ee19721dc02ae1463ef78092f4b875ceb8a5f9b385afe324568124db441a9c",
+  "whole_stage3_complete": false,
+  "new_acoustic_acceptance": false,
+  "latency": {
+    "samples": 5,
+    "min": 6.526,
+    "median": 9.56,
+    "max": 17.062,
+    "scope": "intake to observed SENT; not phone/batch SLA or strict A/B"
+  },
+  "disk_free": 12238266368,
+  "memory": {
+    "MemAvailable": "5619640 kB",
+    "MemTotal": "8025552 kB",
+    "SwapFree": "3939836 kB",
+    "SwapTotal": "4012540 kB"
+  },
+  "pr": 145,
+  "grant": {
+    "approved_at": "2026-12-03T05:18:36+00:00",
+    "approved_until": "2026-12-03T06:18:36+00:00",
+    "preparation_and_one_exact_install_authorized": true,
+    "merge_google_paid_briefings_retention_quota_access_change": false
+  },
+  "ci": {
+    "head_sha": "8210f7ecd96d832aa018ccb79065f58ba93e1e35",
+    "merge_sha": "63196082cde3eb5caba3da5023f328dfe52a0a52",
+    "tree_sha": "5ea214ab9e78e2c6d783c5c228df7323f61d5ed9",
+    "conclusion": "success",
+    "run_id": 47036170026
+  },
+  "images": {
+    "app": "sha256:48fa507c3b7bfa9ca0f0f21b062ff6be0e132ae4ed6e633b588c85e22a6d7aba",
+    "speech": "sha256:6154c17f64f1f0157498f68c9fd55c10cdb780146945e4fa24cd32fcbdc56e4e"
+  },
+  "package": {
+    "bytes": 2925644,
+    "sha256": "b06f3f83c66dfdcc5b814915dec72bc73af79345f2a3f9fa186c4507ac59aa5f",
+    "independent_pc_decrypt_verified": true
+  },
+  "backup_proofs": [
+    {
+      "phase": "pre",
+      "bytes": 9400525,
+      "sha256": "c4233fb2868d2ca60e472a6fdf94eefbed40985c6b6e1474e27c8ff4d03323ea",
+      "independent_pc_decrypt_verified": true,
+      "full_isolated_restore": true,
+      "plaintext_written": false
+    },
+    {
+      "phase": "post",
+      "bytes": 9412474,
+      "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83",
+      "independent_pc_decrypt_verified": true,
+      "full_isolated_restore": true,
+      "plaintext_written": false
+    }
+  ],
+  "independent_installed_recovery": {
+    "status": "INDEPENDENT_PC_INSTALLED_RECOVERY_VERIFIED",
+    "sha256": "ac7ea3da8d985fc31f32bd07f160ec357bbdb0cf01611df41537ed838e21e026",
+    "bytes": 2929302,
+    "source_revision": "8210f7ecd96d832aa018ccb79065f58ba93e1e35",
+    "journals": "VERIFIED",
+    "source_preparation_and_all_file_pins_verified": true,
+    "same_voice_and_calendar_profiles_and_keys": true,
+    "contains_db_dump": false,
+    "contains_model_or_image_payloads": false,
+    "plaintext_keys_or_dump_written": false
+  },
+  "health": {
+    "mode": "live",
+    "status": "polling",
+    "live_connected": true
+  },
+  "capacity": {
+    "fresh_ram_dump_bytes": 9399714,
+    "archive_bytes_assumption": 18930500,
+    "required_free": 58888652,
+    "free_before": 117241659,
+    "status": "READY_WITHOUT_ROTATION",
+    "estimate_not_universal_max_dump_guarantee": true
+  },
+  "restart_policy_changed": false,
+  "new_services": 0,
+  "diagnostics": {
+    "intermediate_health_rejected_while_disposable_restore_present": true,
+    "readonly_health_repeated_only_after_restore_verified_and_removed": true,
+    "stock_guards_weakened": false
+  }
+}

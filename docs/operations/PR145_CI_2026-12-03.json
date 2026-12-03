@@ -2,6 +2,8 @@
   "schema": 1,
   "pr": 145,
   "status": "CI_VERIFIED_NOT_INSTALLED",
+  "evidence_phase": "historical_predeployment_ci",
+  "current_installation_report": "PR145_INSTALLED_2026-12-03.json",
   "source_revision": "8210f7ecd96d832aa018ccb79065f58ba93e1e35",
   "base_branch": "codex/memory-pagination",
   "base_revision": "d4445ac263df5da5d53d35ed32e2c075ef859d6e",
