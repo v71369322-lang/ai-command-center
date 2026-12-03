@@ -1,5 +1,13 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+3 December local continuation: assistant-only Telegram read recovery implemented,
+classified transport/5xx/valid429 only, bounded-frequency30s cap, interruptible
+guarded waits, degraded health; write/uncertain retry and infrastructure unchanged.
+Local47purePASS/17PG collected-only, Docker unavailable; Ruff/contracts PASS.
+New final HEAD/merge-ref CI pending, NOT INSTALLED. No fresh VPS/Telegram/Google/
+paid/briefing operations; installed parent PR144 evidence below remains dated.
+[Scope, verification and bounded future release](handoff/JARVIS_TELEGRAM_POLL_RECOVERY_2026-12-03.md).
+
 3 December 03:22UTC: **PR144/d4445ac INSTALLED**, both VERIFIED; one exact apply
 exit0/reconcile0, same primary DB, five pinned services running/noOOM/restart0,
 OPEN135/audit+ledgerPASS/4/0/0 and fresh Telegram/voiceIDLE beats.
