@@ -1,5 +1,17 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+4 December13:07МСК: **PR146/ac8fc2d PREPARED NOT INSTALLED**. Exact image pair +
+stock prepare/inspect PASS, candidate039d691d/preparation33e1c73f. Encrypted PC
+package independently decrypted/pins/model/Calendar profiles+keys verified.
+Live PR145 both VERIFIED, same5container IDs/images/starts/primaryDB, noOOM/
+restart0/OPEN138/audit+ledgerPASS/4/0/0, fresh Telegramready/voiceIDLE beats.
+All40archives byte/SHA preserved, quota512MiB unchanged/free89026297B.
+Fresh RAMdump10067957B;3copy forecast62898110B READY_WITHOUT_ROTATION, not
+maximum-dump guarantee. No apply/Telegram/Google/paid/briefing activation.
+New preparation-only grant10:04:13–11:04:13UTC; no old-window renewal, install
+needs new exact permission. Whole Stage3 partial.
+[Prepared package and bounded install/acceptance](handoff/JARVIS_DAY_PLANNING_RELEASE_PREPARED_2026-12-04.md).
+
 4 December local continuation: on-demand day/week proposals in explicit owner
 windows, existing Google agenda reader + task deadlines/estimates/priorities.
 Past/busy intervals excluded, 20% reserve, unknown estimates explicit; partial

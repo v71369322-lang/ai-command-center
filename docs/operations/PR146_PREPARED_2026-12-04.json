@@ -1,0 +1,107 @@
+{
+  "repository": "v71369322-lang/ai-command-center",
+  "pr": 146,
+  "state": "PREPARED_NOT_INSTALLED",
+  "source": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+  "candidate_bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+  "preparation_digest": "33e1c73fb450cc697e2897c764eca0870ebee1f5b658d9bcac151c87615e2ac4",
+  "candidate_directory": "/home/acc-control/jarvis-day-planning-ac8fc2d-release/candidate",
+  "candidate_images": {
+    "app": "sha256:d96ec4efb64b1d4a2e6de5a0111279b23530a4974c411c69f6f6b1558c7e933a",
+    "speech": "sha256:539dd50950209be303aad8f1c1a1b7188ff1dacf2263fd26311cabf48eec31ed"
+  },
+  "observed_at": "2026-12-04T10:07:43.542845+00:00",
+  "live_source": "8210f7ecd96d832aa018ccb79065f58ba93e1e35",
+  "live_bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+  "journals": "VERIFIED",
+  "audit_verified": true,
+  "ledger_verified": true,
+  "runtime_unchanged": true,
+  "five_services_running_no_oom_restart_zero": true,
+  "same_primary_db": true,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 138,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "heartbeats": {
+    "telegram_service_heartbeat": {
+      "time": "2026-12-04T10:07:32.806175+00:00",
+      "state": null,
+      "poll_state": "ready",
+      "age_seconds": 15.09
+    },
+    "telegram_voice_worker_heartbeat": {
+      "time": "2026-12-04T10:07:38.785068+00:00",
+      "state": "IDLE",
+      "poll_state": null,
+      "age_seconds": 9.11
+    }
+  },
+  "backups": {
+    "files": 40,
+    "all_byte_sha_preserved": true,
+    "quota": 536870912,
+    "used": 447844615,
+    "free": 89026297,
+    "deleted": 0,
+    "created": 0,
+    "forecast": {
+      "status": "READY_WITHOUT_ROTATION",
+      "free_before": 89026297,
+      "required_free": 62898110,
+      "archive_bytes_assumption": 20266986,
+      "fresh_ram_dump_bytes": 10067957,
+      "file_deletions": 0
+    },
+    "forecast_growth_factor": 2,
+    "forecast_header_allowance": 65536,
+    "future_budget_recheck_required": true,
+    "not_three_maximum_dump_guarantee": true
+  },
+  "encrypted_package": {
+    "bytes": 2946075,
+    "sha256": "d704efaf4d489da413d57f95312ac7b79418060ad82372032c322532fb5b2312",
+    "pc_directory": "C:/Users/Zver/.codex/private-backups/jarvis-2/day-planning-release-20261204-100413",
+    "independent_decrypt_pins_profiles_keys_verified": true,
+    "contains_db_dump": false,
+    "contains_model_image_payloads": false
+  },
+  "authorization": {
+    "from": "2026-12-04T10:04:13+00:00",
+    "until": "2026-12-04T11:04:13+00:00",
+    "preparation_only": true,
+    "deployment": false
+  },
+  "external_calls": {
+    "paid_ai": 0,
+    "google": 0,
+    "telegram_messages": 0
+  },
+  "apply_attempts": 0,
+  "briefings_enabled": false,
+  "retention_or_quota_changed": false,
+  "journal": {
+    "journal_records": 15,
+    "priority_counts": {
+      "6": 15
+    },
+    "oom_mentions": 0,
+    "messages_not_published": true,
+    "disposable_targets_removed": true,
+    "only_five_intended_running": true
+  },
+  "ci": {
+    "run": 47308167662,
+    "source": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+    "conclusion": "success",
+    "passed": 3566,
+    "skipped": 1,
+    "warnings": 2
+  },
+  "whole_stage_3": "partial",
+  "next_step": "fresh_exact_candidate_install_permission_and_budget_recheck"
+}
