@@ -9,6 +9,12 @@ from .store import Denied
 
 
 def parse(value):
+    from .personal_day_plan import parse as parse_plan
+    from .assistant_policy import assistant_only
+    if assistant_only():
+        plan = parse_plan(value)
+        if plan:
+            return plan
     words = ' '.join(value.lower().strip().rstrip('?!.,').split())
     if words in {'обзор дня', 'мой день', 'что главное сегодня'}:
         return {'kind': 'calendar_agenda', 'period': 'today', 'focus': True}
@@ -76,6 +82,11 @@ def reply(bridge, iid, intent):
         if row.state != 'RECEIVED':
             raise Denied('telegram_agenda_not_pending')
         control = session.get(Control, 1)
+        if intent.get('planning') and not intent.get('window'):
+            bridge.finish(session, iid, 'Укажите интервал, который вы готовы выделить: '
+                          '«План на завтра с 09:00 до 18:00» или «План на неделю с 10:00 до 17:00». '
+                          'Рабочие часы не угадываются. Ничего не изменено.')
+            return
         if bridge.calendar is None:
             text = 'Google Calendar ещё не подключён. События не изменены.'
             from .assistant_policy import assistant_only
@@ -83,7 +94,7 @@ def reply(bridge, iid, intent):
                 if intent.get('focus'):
                     from .personal_focus import render as focus_render
                     text = focus_render(bridge, session, text)
-                else:
+                elif not intent.get('planning'):
                     from .personal_inbox import render as personal_render
                     text += '\n\n' + personal_render(bridge, session, period=intent['period'], limit=4)
                     text += '\n\n' + personal_render(bridge, session, 'reminder', period=intent['period'], limit=4)
@@ -127,10 +138,13 @@ def reply(bridge, iid, intent):
         if assistant_only() and status != 'discarded':
             from .personal_inbox import render as personal_render
             # Keep provider errors explicit while still showing local owner records.
-            if intent.get('focus'):
+            if intent.get('planning') and status == 'read':
+                from .personal_day_plan import render as plan_render
+                text = plan_render(bridge, session, result, start, end, intent['window'])
+            elif intent.get('focus'):
                 from .personal_focus import render as focus_render
                 text = focus_render(bridge, session, text)
-            else:
+            elif not intent.get('planning'):
                 local = personal_render(bridge, session, period=intent['period'], limit=4)
                 local += '\n\n' + personal_render(bridge, session, 'reminder', period=intent['period'], limit=4)
                 if len(text) > 1800:
