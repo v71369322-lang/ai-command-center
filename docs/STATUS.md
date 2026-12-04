@@ -1,5 +1,14 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+4 December local continuation: on-demand day/week proposals in explicit owner
+windows, existing Google agenda reader + task deadlines/estimates/priorities.
+Past/busy intervals excluded, 20% reserve, unknown estimates explicit; partial
+or invalid Calendar data refuses availability. No task/Calendar writes or schedules.
+Local103passed/27PG deselected including29new pure;9newPG collected-only,
+Docker unavailable. Final source/PR/CI pending; NOT INSTALLED. No VPS/Telegram/
+Google/paid/briefing operations. Whole Stage3 partial; last live proof3December.
+[Scope, verification and next step](handoff/JARVIS_DAY_PLANNING_2026-12-04.md).
+
 3 December05:54UTC: **PR145/8210f7e INSTALLED**, both VERIFIED; one stock exact
 apply exit0/reconcile0, same primary DB, five pinned services running/noOOM/restart0,
 OPEN138/audit+ledgerPASS/4/0/0, fresh Telegram poll_state=ready/voiceIDLE beats.
