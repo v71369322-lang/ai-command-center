@@ -1,5 +1,17 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+5 December00:40МСК: **PR147 preparation BLOCKED BEFORE BUILD by backup capacity**.
+Fresh live PR146 both VERIFIED/same5IDs/images/starts/noOOM/restart0, OPEN141/
+audit+ledgerPASS/4/0/0, fresh Telegramready/voiceIDLE. All43archives preserved,
+quota512MiB unchanged/free58780327B. Fresh RAMdump10349248B; stock3copy forecast
+64585856B, shortfall5805529B. EXACT_ROTATION_PROPOSED: one eligible old28Nov
+archive6823670B; exact encrypted PC copy independently decrypted/header/dumpSHA
+verified, full isolated restore of that file NOT RUN. Server original retained.
+Build/prepare/apply/deletion/quota/Google/Telegram/paid/briefings0. New prep-only
+grant21:35:07–22:35:07UTC4Dec, not old grant renewal. Exact single-file offload/
+isolated restore needs separate permission before continuing prep; no automatic cleanup.
+[Concrete proposal, custody and recovery](handoff/JARVIS_VOICE_QUESTIONS_CAPACITY_BLOCKED_2026-12-05.md).
+
 5 December local repair after owner screenshot: «Какие задачи на завтрашний
 день?» was correctly transcribed but saved into Inbox instead of answering.
 Finite aliases + source/epoch/revision-bound read-only voice dispatch via the
