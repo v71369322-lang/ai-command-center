@@ -1,5 +1,46 @@
 # Предложение плана дня и недели — локальная разработка
 
+## Финальный checkpoint
+
+Draft [PR146](https://github.com/v71369322-lang/ai-command-center/pull/146),
+base PR145 `8210f7ecd96d832aa018ccb79065f58ba93e1e35`,
+source `ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7`,
+merge-ref `36842fa6619040aa11f827e1f7d07a1acc837408`, identical tree
+`cd25d2b5dc708b4fcfa0532433936662889c5e7e` повторно проверены после CI.
+[CI47308167662/run262](https://github.com/v71369322-lang/ai-command-center/actions/runs/47308167662)
+SUCCESS: **3566 passed /1 skipped /2 warnings за605.56с**.
+Все38новых cases (29pure+9real-PG/mock) включены в полный unfiltered tests/.
+Пересекающиеся local103/infra1014/speech44 не складываются с основным набором.
+Оба jobs SUCCESS; нет failed/retried запусков этого SHA.
+
+Ruff/API+coding contracts/current-runtime-secret guard/diff PASS. Dependency/static
+security gates PASS, npm advisories0, speech dependency audit0. Существующие
+Starlette-httpx и Pydantic Field-alias warnings сохранены; также Actions
+Node20→forced24/punycode, pip audit/root-user notices и Docker disable-token
+flag-name warning. Ничего не отключалось ради успешной проверки.
+Encrypted networkless audit restore, rootful transition/reply-loss/reconcile,
+restart/persistence/permissions/web/Ubuntu prerequisite probes PASS; это не
+rootless/systemd/VPS/phone/ASR acceptance. Сохранённые developer synthetic smokes
+не означают повторного включения AI-разработчика на сервере.
+
+Дополнительный локальный infrastructure run не собрался на Windows:8collection
+errors из-за отсутствующего Linux fcntl. Не считать PASS и не заменять заглушкой;
+тот же полный набор в Linux CI —1014passed. Новые PG локально collected-only,
+но в полном CI прошли. Предварительные pending записи ниже исторические.
+
+Все возвращённые события консервативно заняты: существующий reader не передаёт
+transparency, поэтому даже событие со статусом «свободен» может блокировать окно.
+Это не Google free/busy API и не полный оптимизатор. Повторный запрос нужен для
+актуализации; ранее сохранённый Update возвращает исходный snapshot.
+
+**НЕ УСТАНОВЛЕНО.** VPS/Telegram/Google/paid/briefings0. Последняя live проверка
+3декабря остаётся датированной. Следующий разрешаемый шаг — часовая read-only
+сверка VPS и подготовка exact PR146/ac8fc2d штатными build/prepare/inspect с
+проверкой backup headroom и защищённым PC пакетом; без apply/Google/paid.
+Квота512MiB/все архивы сохраняются; при нехватке места остановиться, не чистить.
+Затем exact candidate/preparation approval перед install/postcheck/owner UI тестом.
+Этап3 частичный; 4–6 не начинаются этим выпуском.
+
 Следующий ограниченный пункт этапа 3: «План на завтра с 09:00 до 18:00»,
 «План на сегодня с 10:00 до 17:00», «План на неделю с 09:00 до 18:00».
 Без интервала запрашивается уточнение, Google не вызывается. Интервал действует
@@ -46,7 +87,7 @@ VPS, Telegram, настоящий Google и платные AI не вызыва�
 Новая функция НЕ УСТАНОВЛЕНА. Последняя серверная проверка — PR145 3 декабря;
 она не является свежей проверкой 4 декабря. Этап 3 остаётся частичным.
 
-Следующий шаг: финальный exact-source CI и Draft PR, затем отдельно согласованные
+Первоначальный следующий шаг: финальный exact-source CI и Draft PR (выполнен выше), затем отдельно согласованные
 prepare/inspect/backup/exact install/postcheck. Действующие старые окна отсутствуют.
 Live acceptance требует отдельного Google-read scope, без записи событий:
 проверить одно заданное окно, настоящее занятое время, резерв, отсутствие дублей

@@ -5,7 +5,11 @@ windows, existing Google agenda reader + task deadlines/estimates/priorities.
 Past/busy intervals excluded, 20% reserve, unknown estimates explicit; partial
 or invalid Calendar data refuses availability. No task/Calendar writes or schedules.
 Local103passed/27PG deselected including29new pure;9newPG collected-only,
-Docker unavailable. Final source/PR/CI pending; NOT INSTALLED. No VPS/Telegram/
+Docker unavailable. Draft PR146/ac8fc2d, CI47308167662 SUCCESS3566passed/1skip/
+2warnings including all38new cases; merge36842fa/treecd25d2b matches source.
+Local infrastructure collection blocked by Linux fcntl; LinuxCI1014PASS, not
+summed with full suite. Restore/restart/security/Ubuntu probes PASS, not live VPS.
+NOT INSTALLED. No VPS/Telegram/
 Google/paid/briefing operations. Whole Stage3 partial; last live proof3December.
 [Scope, verification and next step](handoff/JARVIS_DAY_PLANNING_2026-12-04.md).
 
