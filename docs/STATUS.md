@@ -1,11 +1,53 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+5 December local repair after owner screenshot: «Какие задачи на завтрашний
+день?» was correctly transcribed but saved into Inbox instead of answering.
+Finite aliases + source/epoch/revision-bound read-only voice dispatch via the
+existing poller/Calendar reader/outbox now avoid save confirmation/project picker;
+mutations keep review, unknown questions clarify. Local90passed/9PG deselected,
+30new pure/16newPG collected-only (Docker unavailable), final CI pending.
+NOT INSTALLED, no new VPS/Telegram/Google/paid/briefing operations or automatic
+cleanup of owner request131179625. Whole Stage3 partial; last live PR146 dated4Dec.
+[Scope, tests and remaining release gate](handoff/JARVIS_VOICE_READ_QUESTIONS_2026-12-05.md).
+
+4 December13:49МСК: **PR146/ac8fc2d INSTALLED**, both VERIFIED. One apply exit1/
+RuntimeError, exact target already running; one stock reconcile after full checks
+PASS, no retry/manual journal edit/runtime replacement, initial cause unproven.
+Same primaryDB, five pinned services/noOOM/restart0, OPEN141/audit+ledgerPASS/4/0/0,
+fresh Telegramready/voiceIDLE. Real owner UI3public tasks+day/week plans PASS;
+2independent signed readbacks match, existing DONE replay0newdelivery/provider.
+Only3tests archived; real records/projects/priorities/deadlines/efforts/old UNCERTAIN
+unchanged.16repliesSENT7.552–37.067s/median17.8225; plans24.754/19.695s, not batch SLA.
+All40old archives preserved+3new, quota512MiB unchanged/free58780327B; pre/post full
+isolated restores+PC decrypt and installed recovery/source/module pins verified.
+Google reads4/writes0/paid0, briefings off. No actual busy event in live reads;
+conflict/partial/failure cases are CI proof. New install grant10:22:31–11:22:31UTC,
+not old-window renewal. Whole Stage3 partial; next local priority queue latency/UX,
+then controlled proactivity. No next-stage execution implied.
+[Installed acceptance, repair and boundaries](handoff/JARVIS_DAY_PLANNING_INSTALLED_2026-12-04.md).
+
+4 December13:07МСК: **PR146/ac8fc2d PREPARED NOT INSTALLED**. Exact image pair +
+stock prepare/inspect PASS, candidate039d691d/preparation33e1c73f. Encrypted PC
+package independently decrypted/pins/model/Calendar profiles+keys verified.
+Live PR145 both VERIFIED, same5container IDs/images/starts/primaryDB, noOOM/
+restart0/OPEN138/audit+ledgerPASS/4/0/0, fresh Telegramready/voiceIDLE beats.
+All40archives byte/SHA preserved, quota512MiB unchanged/free89026297B.
+Fresh RAMdump10067957B;3copy forecast62898110B READY_WITHOUT_ROTATION, not
+maximum-dump guarantee. No apply/Telegram/Google/paid/briefing activation.
+New preparation-only grant10:04:13–11:04:13UTC; no old-window renewal, install
+needs new exact permission. Whole Stage3 partial.
+[Prepared package and bounded install/acceptance](handoff/JARVIS_DAY_PLANNING_RELEASE_PREPARED_2026-12-04.md).
+
 4 December local continuation: on-demand day/week proposals in explicit owner
 windows, existing Google agenda reader + task deadlines/estimates/priorities.
 Past/busy intervals excluded, 20% reserve, unknown estimates explicit; partial
 or invalid Calendar data refuses availability. No task/Calendar writes or schedules.
 Local103passed/27PG deselected including29new pure;9newPG collected-only,
-Docker unavailable. Final source/PR/CI pending; NOT INSTALLED. No VPS/Telegram/
+Docker unavailable. Draft PR146/ac8fc2d, CI47308167662 SUCCESS3566passed/1skip/
+2warnings including all38new cases; merge36842fa/treecd25d2b matches source.
+Local infrastructure collection blocked by Linux fcntl; LinuxCI1014PASS, not
+summed with full suite. Restore/restart/security/Ubuntu probes PASS, not live VPS.
+NOT INSTALLED. No VPS/Telegram/
 Google/paid/briefing operations. Whole Stage3 partial; last live proof3December.
 [Scope, verification and next step](handoff/JARVIS_DAY_PLANNING_2026-12-04.md).
 

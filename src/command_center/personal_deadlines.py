@@ -15,6 +15,16 @@ VIEWS = {'задачи на сегодня': 'today', 'задачи на зав�
 
 def parse(value):
     value = ' '.join(value.casefold().split()).rstrip('.!?')
+    for label, period in (('сегодня', 'today'), ('завтра', 'tomorrow')):
+        forms = [label, 'сегодняшний день' if period == 'today' else 'завтрашний день']
+        for day in forms:
+            if value in {f'какие задачи на {day}', f'какие у меня задачи на {day}',
+                         f'какие у меня дела на {day}', f'покажи задачи на {day}',
+                         f'какие дела на {day}'}:
+                return {'action': 'deadline_view', 'period': period, 'page': 1}
+        if value in {f'какие у меня {label} задачи', f'какие у меня {label} дела',
+                     f'какие задачи у меня {label}'}:
+            return {'action': 'deadline_view', 'period': period, 'page': 1}
     view = re.fullmatch(r'(.+?)(?: страница ([0-9]{1,4}))?', value)
     if view and view[1] in VIEWS:
         page = int(view[2] or 1)

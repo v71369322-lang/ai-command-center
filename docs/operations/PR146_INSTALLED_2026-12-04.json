@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "status": "INSTALLED_VERIFIED_DAY_PLANNING_ACCEPTANCE_PASS",
+  "observed_at": "2026-12-04T10:49:23.342777+00:00",
+  "source_revision": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+  "bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+  "preparation_digest": "33e1c73fb450cc697e2897c764eca0870ebee1f5b658d9bcac151c87615e2ac4",
+  "journals": "VERIFIED",
+  "services": [
+    {
+      "id": "b82755c47def5ef084374898a71a295e03391cf5d98e7bce8e0bfe05b7d8145f",
+      "image": "sha256:d96ec4efb64b1d4a2e6de5a0111279b23530a4974c411c69f6f6b1558c7e933a",
+      "name": "api",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+      "running": true,
+      "started_at": "2026-12-04T10:29:13.340702115Z"
+    },
+    {
+      "id": "ff99e1cf7e2173c9fca03c8dd1d016de4a96572b851638cce2dcb7cf651b8377",
+      "image": "sha256:d96ec4efb64b1d4a2e6de5a0111279b23530a4974c411c69f6f6b1558c7e933a",
+      "name": "telegram",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+      "running": true,
+      "started_at": "2026-12-04T10:29:13.566532417Z"
+    },
+    {
+      "id": "56e08903603dbee38b8d26a0881a2df1ebd066cab7ada4fabb362a31dd9af818",
+      "image": "sha256:539dd50950209be303aad8f1c1a1b7188ff1dacf2263fd26311cabf48eec31ed",
+      "name": "voice",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+      "running": true,
+      "started_at": "2026-12-04T10:29:13.768407676Z"
+    },
+    {
+      "id": "e5a5feb649c66e6ea13a03d8d059ea4c30a47da615af81ef671760fb73afc028",
+      "image": "sha256:392c708576858a9a583a1b937503a99df57ca5dae63890748f4d0f2fc848abc6",
+      "name": "db",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": false,
+      "restarts": 0,
+      "revision": null,
+      "running": true,
+      "started_at": "2026-10-27T11:11:21.809184753Z"
+    },
+    {
+      "id": "cb62468c173292dd358991f7e8c4a38a3d506b2c98b9219739f16e1891fd5601",
+      "image": "sha256:e965140ddfcc015d5ad17b0d56f3d0195834a0bdcba3c490b253e45ce81138b0",
+      "name": "redis",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": null,
+      "running": true,
+      "started_at": "2026-12-04T10:29:12.10003331Z"
+    }
+  ],
+  "authoritative_db_container_unchanged": true,
+  "original_archive_count": 40,
+  "original_archives_preserved": true,
+  "new_archives": 3,
+  "archive_deletions": 0,
+  "backup_quota": 536870912,
+  "quota_changed": false,
+  "backup_used": 478090585,
+  "backup_free": 58780327,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 141,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "heartbeats": {
+    "telegram_service_heartbeat": {
+      "time": "2026-12-04T10:49:06.448030+00:00",
+      "state": null,
+      "poll_state": "ready",
+      "age_seconds": 22.12
+    },
+    "telegram_voice_worker_heartbeat": {
+      "time": "2026-12-04T10:49:13.749660+00:00",
+      "state": "IDLE",
+      "poll_state": null,
+      "age_seconds": 14.82
+    }
+  },
+  "audit_verified": true,
+  "ledger_verified": true,
+  "paid_calls": 0,
+  "google_calls": 4,
+  "calendar_writes": 0,
+  "briefings_off": true,
+  "apply_attempts": 1,
+  "apply_exit": 1,
+  "reconcile_attempts": 1,
+  "stock_reconcile_passed": true,
+  "initial_apply_error_type": "RuntimeError",
+  "initial_error_cause_proven": false,
+  "real_telegram_ui_verified": true,
+  "test_records_created": 3,
+  "test_records_archived": 3,
+  "real_records_projects_priorities_deadlines_efforts_unchanged": true,
+  "old_uncertain_telegram_delivery_unchanged": true,
+  "counts_returned_to_baseline": true,
+  "poll_state": "ready",
+  "network_fault_injected_in_production": false,
+  "whole_stage3_complete": false,
+  "new_acoustic_acceptance": false,
+  "latency": {
+    "samples": 16,
+    "min": 7.552,
+    "median": 17.8225,
+    "max": 37.067,
+    "scope": "intake to observed SENT; not phone/batch SLA or strict A/B"
+  },
+  "backup_proofs": [
+    {
+      "phase": "pre",
+      "file": "backup_c24a98a43fc448f4a72855e6a53e22b8.enc",
+      "sha256": "bc68d442021bd87a062be368f52840e06a5a4cee0fdf6d74788c7e13912aeb60",
+      "bytes": 10074988,
+      "independent_pc_decrypt_verified": true,
+      "full_isolated_restore": true,
+      "plaintext_written": false
+    },
+    {
+      "phase": "post",
+      "file": "backup_cc75220769e7448cb481938556fe87da.enc",
+      "sha256": "b876c0f525ae841cc33237d5b576c284648c8078cf452f755a14c84c2728a880",
+      "bytes": 10094124,
+      "independent_pc_decrypt_verified": true,
+      "full_isolated_restore": true,
+      "plaintext_written": false
+    }
+  ],
+  "plan_readback": {
+    "calendar_writes": 0,
+    "checks": [
+      {
+        "events_changed": false,
+        "period": "tomorrow",
+        "provider_events": 0,
+        "reply_matches_independent_signed_calendar_readback": true,
+        "reply_sha256": "7ca27008c62645e43c4c2a364e0433fb2932db1cceea82f676cc878e0acd4185",
+        "truncated": false,
+        "window_minutes": [
+          60
+        ]
+      },
+      {
+        "events_changed": false,
+        "period": "week",
+        "provider_events": 0,
+        "reply_matches_independent_signed_calendar_readback": true,
+        "reply_sha256": "dac2868a5a3a4648e26d64900e2d98742c4e1b3f8abb4a85aa6f691a6107c593",
+        "truncated": false,
+        "window_minutes": [
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60
+        ]
+      }
+    ],
+    "independent_google_reads": 2,
+    "status": "LIVE_DAY_WEEK_SIGNED_READBACK_MATCH"
+  },
+  "plan_replay": {
+    "database_transaction_read_only": true,
+    "existing_replays": 2,
+    "new_deliveries": 0,
+    "new_updates": 0,
+    "provider_calls": 0,
+    "status": "EXISTING_DONE_AGENDA_REPLAY_READ_ONLY_PASS"
+  },
+  "runtime_unchanged_by_reconcile": true,
+  "day_planning_module_pins": {
+    "personal_day_plan": "13c42e66e53490ee4988c1e191bdac92ced65d6de57ba5d6cee5e5cc126dae98",
+    "telegram_agenda": "dbc75d6b740fb34a0c676a943608f5999951a0894e997062e35df0cc73f93eae"
+  },
+  "repository": "v71369322-lang/ai-command-center",
+  "pr": 146,
+  "merge_performed": false,
+  "health": {
+    "mode": "live",
+    "status": "polling",
+    "live_connected": true
+  },
+  "installed_recovery": {
+    "bytes": 2954982,
+    "sha256": "8834b7df360821d2da628385424634c22236a80f6b0b11c7a65177f2210595de",
+    "independent_pc_verification": {
+      "status": "INDEPENDENT_PC_INSTALLED_RECOVERY_VERIFIED",
+      "sha256": "8834b7df360821d2da628385424634c22236a80f6b0b11c7a65177f2210595de",
+      "bytes": 2954982,
+      "source_revision": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+      "journals": "VERIFIED",
+      "source_preparation_and_all_file_pins_verified": true,
+      "same_voice_and_calendar_profiles_and_keys": true,
+      "contains_db_dump": false,
+      "contains_model_or_image_payloads": false,
+      "plaintext_keys_or_dump_written": false
+    },
+    "pc_directory": "C:/Users/Zver/.codex/private-backups/jarvis-2/day-planning-release-20261204-100413",
+    "contains_db_dump": false,
+    "contains_model_image_payloads": false
+  },
+  "install_window": {
+    "from": "2026-12-04T10:22:31+00:00",
+    "until": "2026-12-04T11:22:31+00:00",
+    "not_silently_renewed": true
+  },
+  "ci": {
+    "run": 47308167662,
+    "source": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+    "conclusion": "success",
+    "passed": 3566,
+    "skipped": 1,
+    "warnings": 2
+  },
+  "planning_latencies": [
+    {
+      "period": "tomorrow",
+      "intake_to_sent_seconds": 24.754
+    },
+    {
+      "period": "week",
+      "intake_to_sent_seconds": 19.695
+    }
+  ],
+  "actual_busy_event_live_acceptance": false,
+  "provider_events_in_readbacks": [
+    0,
+    0
+  ],
+  "batch_queue_latency_remaining": true,
+  "no_overall_sla_proven": true,
+  "diagnostic_operator_encoding_repaired": true,
+  "original_acceptance_baseline_replaced": false
+}
