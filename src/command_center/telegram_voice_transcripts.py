@@ -109,10 +109,21 @@ def propose(bridge, voice_inbox_id, response, request, *, expected_epoch=None):
             if any(existing.event.get(key) != value for key, value in event.items()):
                 raise Denied('telegram_voice_transcript_conflict')
             return {'proposal_id': proposal_id, 'delivery_id': existing.event['delivery_id']}
-        text = preview(transcript['text'])
-        delivery = bridge.enqueue(session, f'voice-transcript:{proposal_id}', text, keyboard(proposal_id))
+        from .assistant_policy import assistant_only
+        from .voice_read_queries import parse as read_query, queue
+        automatic = assistant_only() and read_query(transcript['text']) is not None
+        if automatic:
+            control = session.get(Control, 1)
+            if control.halted or control.recovery:
+                raise Denied('control_blocked')
+            delivery = digest({'profile': bridge.profile, 'event': 'voice-read-answer:' + proposal_id})
+        else:
+            text = preview(transcript['text'])
+            delivery = bridge.enqueue(session, f'voice-transcript:{proposal_id}', text, keyboard(proposal_id))
         bridge.store.audit(session, PROPOSED, 'transcriber', **event, delivery_id=delivery,
                            confirmed=False, task_created=False, project_selected=False)
+        if automatic:
+            queue(bridge, session, event)
         return {'proposal_id': proposal_id, 'delivery_id': delivery}
 
 
@@ -286,6 +297,13 @@ def decide(bridge, iid, intent):
                            proposal_id=intent['proposal_id'], confirmed=intent['confirm'])
         if not intent['confirm']:
             bridge.finish(session, iid, 'Расшифровка отклонена. Запрос, AI и исполнитель не создавались.')
+            return
+        # Older readback cards remain safe: an explicit question is answered,
+        # never converted into a new personal record or project-picker request.
+        from .assistant_policy import assistant_only
+        from .voice_read_queries import queue
+        if assistant_only() and queue(bridge, session, proposal, owner_iid=iid):
+            bridge.finish(session, iid, 'Это вопрос — отвечу по вашим данным. Новая задача не создаётся.')
             return
         row.state = 'NEEDS_PLANNING'
         bridge.store.audit(session, ACCEPTED, 'owner', profile=bridge.profile, proposal_id=intent['proposal_id'],

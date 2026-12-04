@@ -1269,6 +1269,9 @@ class TelegramBridge:
                 if result is None:
                     break
                 results.append(result)
+        if assistant_only():
+            from .voice_read_queries import collect as collect_voice_reads
+            collect_voice_reads(self)
         self.collect_results()
         for _ in range(20 - len(results)):
             result = self.deliver_one()

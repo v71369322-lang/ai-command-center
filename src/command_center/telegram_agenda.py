@@ -72,18 +72,35 @@ def render(result):
     return '\n'.join(lines)
 
 
-def reply(bridge, iid, intent):
+def reply(bridge, iid, intent, *, query=None):
+    def pending(session):
+        if query is not None:
+            return query.pending(session)
+        row = session.get(TelegramInbox, iid)
+        if row.state == 'DONE':
+            return False
+        if row.state != 'RECEIVED':
+            raise Denied('telegram_agenda_not_pending')
+        return True
+
+    def finish(session, text):
+        if query is not None:
+            query.finish(session, text)
+        else:
+            bridge.finish(session, iid, text)
+
     with bridge.store.transaction() as session:
         bridge.guard()
         bridge.store.check_audit(session)
-        row = session.get(TelegramInbox, iid)
-        if row.state == 'DONE':
+        if not pending(session):
             return
-        if row.state != 'RECEIVED':
-            raise Denied('telegram_agenda_not_pending')
         control = session.get(Control, 1)
+        if intent.get('local_view') or intent.get('clarify'):
+            from .voice_read_queries import local_render
+            finish(session, local_render(bridge, session, intent))
+            return
         if intent.get('planning') and not intent.get('window'):
-            bridge.finish(session, iid, 'Укажите интервал, который вы готовы выделить: '
+            finish(session, 'Укажите интервал, который вы готовы выделить: '
                           '«План на завтра с 09:00 до 18:00» или «План на неделю с 10:00 до 17:00». '
                           'Рабочие часы не угадываются. Ничего не изменено.')
             return
@@ -98,7 +115,7 @@ def reply(bridge, iid, intent):
                     from .personal_inbox import render as personal_render
                     text += '\n\n' + personal_render(bridge, session, period=intent['period'], limit=4)
                     text += '\n\n' + personal_render(bridge, session, 'reminder', period=intent['period'], limit=4)
-            bridge.finish(session, iid, text)
+            finish(session, text)
             return
         if control.halted or control.recovery:
             text = 'Внешнее чтение календаря на паузе. События не изменены.'
@@ -106,7 +123,7 @@ def reply(bridge, iid, intent):
             if assistant_only() and intent.get('focus'):
                 from .personal_focus import render as focus_render
                 text = focus_render(bridge, session, text)
-            bridge.finish(session, iid, text)
+            finish(session, text)
             return
         epoch = control.epoch
         profile = bridge.calendar.profile
@@ -125,11 +142,8 @@ def reply(bridge, iid, intent):
     with bridge.store.transaction() as session:
         bridge.guard()
         bridge.store.check_audit(session)
-        row = session.get(TelegramInbox, iid)
-        if row.state == 'DONE':
+        if not pending(session):
             return
-        if row.state != 'RECEIVED':
-            raise Denied('telegram_agenda_not_pending')
         control = session.get(Control, 1)
         if control.halted or control.recovery or control.epoch != epoch:
             text = 'Режим работы изменился. Расписание не показано; события не изменены.'
@@ -150,7 +164,7 @@ def reply(bridge, iid, intent):
                 if len(text) > 1800:
                     text = text[:1740] + '\nЧасть расписания; полный список в Google Calendar.'
                 text += '\n\n' + local[:2100]
-        bridge.finish(session, iid, text)
+        finish(session, text)
         bridge.store.audit(session, 'telegram_google_agenda_read', 'owner', profile=bridge.profile,
                            inbox_id=iid, period=intent['period'], status=status,
                            events_changed=False, model_called=False)

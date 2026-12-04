@@ -46,6 +46,11 @@ def capture(bridge, session, iid, intent):
                            duration_seconds=intent['duration_seconds'], file_size=intent['file_size'],
                            mime_type=intent['mime_type'], file_downloaded=False,
                            transcription_requested=False, project_selected=False, task_created=False)
+    from .assistant_policy import assistant_only
+    if assistant_only():
+        bridge.finish(session, iid, 'Голосовое получено, распознаю. На поддерживаемый вопрос отвечу; '
+                      'новую запись или изменение сначала покажу для проверки.')
+        return
     bridge.finish(session, iid, 'Голосовое поручение сохранено. Сейчас оно ожидает безопасной расшифровки; '
                   'файл не скачивался, AI и исполнитель не запускались. Состояние: /voice.')
 
@@ -67,6 +72,11 @@ def pending_count(session, profile):
 
 def reply(session, profile):
     count = pending_count(session, profile)
+    from .assistant_policy import assistant_only
+    if assistant_only():
+        return (f'Голосовых сообщений, ожидающих расшифровки: {count}.\n'
+                'Вопросы о задачах и расписании получают ответ без сохранения новой задачи. '
+                'Для новой записи или изменения сначала будет показан текст на проверку.')
     return (f'Голосовые поручения, ожидающие расшифровки: {count}.\n'
             'Они ещё не являются текстовыми запросами, не назначены проектам и не запускали AI или исполнителя.\n'
             'После подключения доверенной расшифровки текст сначала будет показан вам и только затем сохранён как запрос.')
