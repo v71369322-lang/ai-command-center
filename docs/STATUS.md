@@ -5,7 +5,10 @@
 Finite aliases + source/epoch/revision-bound read-only voice dispatch via the
 existing poller/Calendar reader/outbox now avoid save confirmation/project picker;
 mutations keep review, unknown questions clarify. Local90passed/9PG deselected,
-30new pure/16newPG collected-only (Docker unavailable), final CI pending.
+30new pure/16newPG collected-only locally (Docker unavailable). Draft PR147/
+source60f6d44, CI47426231357 SUCCESS3612passed/1skipped/1warning; all46new cases,
+including16PG, passed. Mergef348627/treef875cf9 identical to source rechecked.
+Ruff/contracts/security/restore/restart/Ubuntu probes PASS, not live VPS/ASR.
 NOT INSTALLED, no new VPS/Telegram/Google/paid/briefing operations or automatic
 cleanup of owner request131179625. Whole Stage3 partial; last live PR146 dated4Dec.
 [Scope, tests and remaining release gate](handoff/JARVIS_VOICE_READ_QUESTIONS_2026-12-05.md).
