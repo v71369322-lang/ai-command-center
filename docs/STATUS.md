@@ -1,5 +1,21 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+4 December13:49МСК: **PR146/ac8fc2d INSTALLED**, both VERIFIED. One apply exit1/
+RuntimeError, exact target already running; one stock reconcile after full checks
+PASS, no retry/manual journal edit/runtime replacement, initial cause unproven.
+Same primaryDB, five pinned services/noOOM/restart0, OPEN141/audit+ledgerPASS/4/0/0,
+fresh Telegramready/voiceIDLE. Real owner UI3public tasks+day/week plans PASS;
+2independent signed readbacks match, existing DONE replay0newdelivery/provider.
+Only3tests archived; real records/projects/priorities/deadlines/efforts/old UNCERTAIN
+unchanged.16repliesSENT7.552–37.067s/median17.8225; plans24.754/19.695s, not batch SLA.
+All40old archives preserved+3new, quota512MiB unchanged/free58780327B; pre/post full
+isolated restores+PC decrypt and installed recovery/source/module pins verified.
+Google reads4/writes0/paid0, briefings off. No actual busy event in live reads;
+conflict/partial/failure cases are CI proof. New install grant10:22:31–11:22:31UTC,
+not old-window renewal. Whole Stage3 partial; next local priority queue latency/UX,
+then controlled proactivity. No next-stage execution implied.
+[Installed acceptance, repair and boundaries](handoff/JARVIS_DAY_PLANNING_INSTALLED_2026-12-04.md).
+
 4 December13:07МСК: **PR146/ac8fc2d PREPARED NOT INSTALLED**. Exact image pair +
 stock prepare/inspect PASS, candidate039d691d/preparation33e1c73f. Encrypted PC
 package independently decrypted/pins/model/Calendar profiles+keys verified.
