@@ -143,6 +143,11 @@ def reply(bridge, iid, intent, *, query=None):
         bridge.guard()
         bridge.store.check_audit(session)
         if not pending(session):
+            if query is not None:
+                # The request happened even if the voice guard discards its result.
+                bridge.store.audit(session, 'telegram_google_agenda_read', 'owner', profile=bridge.profile,
+                                   inbox_id=iid, period=intent['period'], status='discarded',
+                                   events_changed=False, model_called=False)
             return
         control = session.get(Control, 1)
         if control.halted or control.recovery or control.epoch != epoch:

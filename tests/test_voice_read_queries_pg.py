@@ -198,5 +198,10 @@ def test_voice_agenda_uses_existing_reader_outside_transaction(agenda, store, mo
         assert 'Планёрка' not in body and 'Режим работы изменился' in body
     else:
         assert 'Не удалось' in body
+    with store.transaction() as session:
+        reads = list(session.scalars(select(Audit).where(
+            Audit.event['kind'].as_string() == 'telegram_google_agenda_read')))
+        assert len(reads) == 1
+        assert reads[0].event['status'] == {'ok':'read','stop':'discarded','timeout':'unavailable'}[mode]
     collect(bridge)
     assert len(calls) == 1
