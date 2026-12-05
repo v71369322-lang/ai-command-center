@@ -1,12 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
-5 декабря — локальный следующий ремонт: заголовок tomorrow показывает target
-date; готовый voice read short-polls и отправляется перед background reminders,
-старые ответы — перед voice Calendar HTTP. Controls first/общий20sendbudget/
-source+epoch+audit guards/UNCERTAIN unchanged. Local91PASS/9PG deselected,
-8newPG collected-only (Docker unavailable), new22cases total. Ruff/contracts/
-diffPASS, final CI пока PENDING/NOT RUN, не прежний CI147. НЕ УСТАНОВЛЕНО,
-новых VPS/Telegram/Google/paid/briefing операций0, whole Stage3 partial.
+5 декабря — **PR148/ad91ec0: CI SUCCESS, НЕ УСТАНОВЛЕНО**. Заголовок задач на
+завтра показывает завтрашнюю дату; готовый голосовой ответ отправляется перед
+фоновым сбором напоминаний, обычные готовые ответы — перед voice Calendar HTTP.
+Controls first, общий лимит20 и source/epoch/audit/UNCERTAIN guards сохранены.
+CI47534015439 для merge96ff8d7, tree8f63a96 совпадает с source: 3634passed/
+1skipped/2warnings, все22new cases включены, в том числе8PG. Infra1014/speech44/
+local91 — отдельные пересекающиеся наборы, не прибавляются. Первый CI265 failed
+из-за2test setup ошибок; исправлены без изменения прав или отключения проверок.
+Docker локально недоступен; итоговые PG/restore/restart/security/Ubuntu проверки
+прошли в CI и не заменяют живую приёмку. Новых VPS/Telegram/Google/paid/briefing
+операций0. ASR не менялся; живая скорость новой версии не измерена. Этап3 частичный.
 [Изменения, границы и проверки](handoff/JARVIS_VOICE_REPLY_LATENCY_2026-12-05.md).
 
 5 декабря17:36МСК: **PR147/60f6d44 — fresh owner VOICE acceptance PASS**.

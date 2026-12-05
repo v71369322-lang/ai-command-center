@@ -1,12 +1,13 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
-5 декабря — локальный следующий ремонт: заголовок tomorrow показывает target
-date; готовый voice read short-polls и отправляется перед background reminders,
-старые ответы — перед voice Calendar HTTP. Controls first/общий20sendbudget/
-source+epoch+audit guards/UNCERTAIN unchanged. Local91PASS/9PG deselected,
-8newPG collected-only (Docker unavailable), new22cases total. Ruff/contracts/
-diffPASS, final CI пока PENDING/NOT RUN, не прежний CI147. НЕ УСТАНОВЛЕНО,
-новых VPS/Telegram/Google/paid/briefing операций0, whole Stage3 partial.
+5 декабря — **PR148/ad91ec0: CI SUCCESS, НЕ УСТАНОВЛЕНО**. Исправлена дата в
+заголовке списка на завтра и ожидание готового голосового ответа перед фоновыми
+проверками. CI47534015439: 3634passed/1skipped/2warnings, все22новых случая
+включены, в том числе8PG; отдельные infra1014/speech44/local91 не складываются.
+Текущий source и merge-ref сверены, деревья совпадают. Первый failed CI сохранён
+в отчёте;2ошибки подготовки тестов исправлены без расширения прав. Новых внешних
+действий, установки и платных вызовов нет. ASR не менялся, реальная скорость новой
+версии пока не измерена. Общий этап3 остаётся частичным.
 [Изменения, границы и проверки](../handoff/JARVIS_VOICE_REPLY_LATENCY_2026-12-05.md).
 
 5 декабря17:36МСК: **PR147/60f6d44 — fresh owner VOICE acceptance PASS**.

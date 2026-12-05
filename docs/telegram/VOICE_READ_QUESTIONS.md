@@ -62,4 +62,5 @@ UNCERTAIN, single leadership, reminder collection и outside-transaction Google
 HTTP сохранены. Новых sender/thread/model/service/grant нет.
 
 Это сокращение ожидания в очереди, не ускорение ASR или обещание времени ответа.
-Новая версия пока локальная; установленный60f6d44 автоматически не заменяется.
+Доработка подготовлена в PR148/ad91ec0: полный CI прошёл, установленный60f6d44
+не заменён. [Точная версия, результаты и границы](../handoff/JARVIS_VOICE_REPLY_LATENCY_2026-12-05.md).
