@@ -1,5 +1,12 @@
 # Проверка запаса и предложение ротации резервных копий
 
+5Dec22:30MSK: PR148 fresh voice acceptance PASS. Дополнительный encrypted
+installed-recovery package independently PC-verified, прежний pending cipher
+сохранён. DB backup/restore/deletion/quota changes при acceptance0; все43архива,
+used500849828B/free36021084B и quota512MiB unchanged. Перед следующим выпуском
+по-прежнему необходим fresh capacity check.
+[Voice acceptance и custody](../handoff/JARVIS_VOICE_LATENCY_ACCEPTED_2026-12-05.md).
+
 5Dec PR148/ad91ec0 установлен: все40прежних архивов сохранены+3новых,
 deletions0 в install scope, quota512MiB unchanged. Used500849828B/free36021084B.
 Pre/post full rootless networkless audit restores и независимые PC decrypt PASS;

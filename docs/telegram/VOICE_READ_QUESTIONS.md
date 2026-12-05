@@ -80,3 +80,11 @@ HTTP сохранены. Новых sender/thread/model/service/grant нет.
 открыт через owner Web, оба журнала VERIFIED. Свежая прямая voice пока ожидается:
 реальное голосовое ускорение и DONE replay новой версии ещё не подтверждены.
 [Установленная версия и ограничения](../handoff/JARVIS_VOICE_LATENCY_INSTALLED_2026-12-05.md).
+
+5декабря22:30МСК: свежая прямая voice PR148 проверена: распознавание верное,
+завтра2026-12-06, один queued/completed/answered/SENT, без сохранения/выбора проекта.
+Полный ответ44.180s, ack13.978s, queue→sent22.416s. Это один sample; скорость
+остаётся неудовлетворительной для короткого вопроса, улучшение не доказано.
+Readonly replay в независимом процессе0new deliveries/audits/provider calls,
+исходный DONE intake и личные данные unchanged. Платных AI/Google/briefings0.
+[Свежая приёмка и ограничения](../handoff/JARVIS_VOICE_LATENCY_ACCEPTED_2026-12-05.md).
