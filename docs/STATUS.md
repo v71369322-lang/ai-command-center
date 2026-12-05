@@ -1,5 +1,21 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+5 декабря22:20МСК — **PR148/ad91ec0 УСТАНОВЛЕН; text acceptance PASS, fresh voice PENDING**.
+Новое exact install window18:58:28–19:58:28UTC. Один apply exit1 при работающем
+exact target; один stock reconcile, оба VERIFIED, runtime/binding unchanged,
+без повторного apply/rollback/source patch. Исходная причина не доказана.
+Те же target5ID/images/start/primaryDB/noOOM/restart0, audit+ledgerPASS/OPEN147/
+4/0/0, Telegramready/voiceIDLE; normal resume через настоящий owner Web.
+Pre/post full rootless isolated restore и PC decrypt PASS; original40archives
+сохранены+3new, quota512MiB unchanged/free36021084B, delete0 в этом install scope.
+Installed encrypted checkpoint независимо проверен на ПК, voice_completeFalse.
+Текст131179638: завтра2026-12-06, SENT13.975s/no save/picker/new record, все
+personal/preferences/old UNCERTAIN fingerprints unchanged. Это один text sample,
+не voice speed/SLA. Свежая owner voice ещё ожидается, queue/completion/replay NOT RUN.
+Paid/Google/briefings0, whole Stage3 partial. Никакого нового deployment для voice
+проверки не нужно; по истечении окна — новое точное read-only разрешение.
+[Установленное состояние, восстановление и оставшаяся проверка](handoff/JARVIS_VOICE_LATENCY_INSTALLED_2026-12-05.md).
+
 5 декабря20:30МСК — **PR148/ad91ec0 полностью подготовлен, НЕ УСТАНОВЛЕН**.
 Новое точное разрешение17:24:45–18:24:45UTC покрывает4согласованных серверных
 дубликата и завершение подготовки, не установку. Удалены только4файла28194122B;
