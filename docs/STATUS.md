@@ -1,5 +1,19 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+5 декабря20:30МСК — **PR148/ad91ec0 полностью подготовлен, НЕ УСТАНОВЛЕН**.
+Новое точное разрешение17:24:45–18:24:45UTC покрывает4согласованных серверных
+дубликата и завершение подготовки, не установку. Удалены только4файла28194122B;
+отдельный fsynced retention journal VERIFIED. Оригинальные ciphertext на private
+PC сохранены/повторно проверены; все40прочих архивов/latest/квота512MiB неизменны.
+Free68505567B, stock fresh forecast67249730B READY_WITHOUT_ROTATION. Exact
+candidate6fa40726/preparationa65ad6e7 прежние, повторной сборки/prepare нет.
+Финальный encrypted prepared-package и независимая PC decrypt/pins/profile/key
+проверка PASS; прежний blocked checkpoint сохранён. Live PR147/оба VERIFIED/
+те же5ID/images/start/primaryDB/noOOM/restart0, audit+ledgerPASS/OPEN144/4/0/0,
+fresh Telegramready/voiceIDLE, briefings off. Apply/Google/Telegram tests/paid0.
+Далее нужно отдельное точное разрешение установки; этап3 остаётся частичным.
+[Готовый выпуск, журнал и следующий этап](handoff/JARVIS_VOICE_LATENCY_PREPARED_2026-12-05.md).
+
 5 декабря19:18МСК — **PR148/ad91ec0: кандидат и encrypted review пакет подготовлены,
 НЕ УСТАНОВЛЕНО; BLOCKED по backup quota**. Exact app/speech собраны, stock
 prepare/inspect PASS, candidate6fa40726/preparationa65ad6e7. Независимая PC decrypt/
