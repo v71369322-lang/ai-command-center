@@ -1,5 +1,15 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+5 декабря09:04МСК: после включения PC fresh read-only сверка PASS, live PR146/
+оба VERIFIED/те же5контейнеров/noOOM/restart0, Telegramready/voiceIDLE,
+audit+ledgerPASS; все43архива сохранены. База выросла: один ранее предложенный
+дубликат теперь недостаточен на118205B. Stock предлагает ровно2старых файла
+13678151B; обе PC копии независимо decrypted/header/dumpSHA verified, полный
+restore НЕ ЗАПУСКАЛСЯ. Старое часовое окно не продлевалось; новое точное
+двухфайловое действие требует подтверждения. Build/prepare/apply/delete0,
+PR147 НЕ УСТАНОВЛЕН, CI47426231357 SUCCESS повторно подтверждён.
+[Обновлённый объём, проверка и восстановление](handoff/JARVIS_VOICE_QUESTIONS_RESUMED_2026-12-05.md).
+
 5 December00:40МСК: **PR147 preparation BLOCKED BEFORE BUILD by backup capacity**.
 Fresh live PR146 both VERIFIED/same5IDs/images/starts/noOOM/restart0, OPEN141/
 audit+ledgerPASS/4/0/0, fresh Telegramready/voiceIDLE. All43archives preserved,
