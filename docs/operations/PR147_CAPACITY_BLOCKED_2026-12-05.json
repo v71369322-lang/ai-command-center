@@ -1,0 +1,107 @@
+{
+  "repository": "v71369322-lang/ai-command-center",
+  "pr": 147,
+  "status": "PREPARATION_BLOCKED_BACKUP_CAPACITY",
+  "source": "60f6d442d1bfc6a103e07040695f9b7a95ab31c9",
+  "observed_at": "2026-12-04T21:40:36.402012+00:00",
+  "live_source": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+  "live_bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+  "journals": "VERIFIED",
+  "services_running_no_oom_restart_zero": true,
+  "same_service_ids_images_starts": true,
+  "audit_verified": true,
+  "ledger_verified": true,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 141,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "heartbeats": {
+    "telegram_service_heartbeat": {
+      "time": "2026-12-04T21:40:36.806566+00:00",
+      "state": null,
+      "poll_state": "ready",
+      "age_seconds": 5.12
+    },
+    "telegram_voice_worker_heartbeat": {
+      "time": "2026-12-04T21:40:22.572266+00:00",
+      "state": "IDLE",
+      "poll_state": null,
+      "age_seconds": 19.36
+    }
+  },
+  "archive_count": 43,
+  "all_archives_byte_sha_unchanged": true,
+  "quota": 536870912,
+  "used": 478090585,
+  "free": 58780327,
+  "required_free": 64585856,
+  "shortfall": 5805529,
+  "fresh_ram_dump_bytes": 10349248,
+  "archive_assumption": 20829568,
+  "forecast_copies": 3,
+  "forecast_growth_reserve": 2097152,
+  "not_maximum_dump_guarantee": true,
+  "stock_proposal": {
+    "status": "EXACT_ROTATION_PROPOSED",
+    "remove_exact_files": [
+      {
+        "name": "backup_645863509630449b8d3ccac0b9810d96.enc",
+        "size": 6823670,
+        "sha256": "a7cec4af29b24f08f62bebaca606a54da78be1d361e3dc612e96b5e4af018d84",
+        "bundle": "788296d4d3cadff54c384ebade21c2e6d6948ebd69b0779bb111b39412038ad9",
+        "created_at": "2026-11-28T14:52:20.455407+00:00",
+        "dump_sha256": "7522d652692e59f97732d6d92ce98e5824304bb916ad9f50a2c7c0f1ff247219"
+      }
+    ],
+    "remove_bytes": 6823670,
+    "projected_free": 65603997,
+    "protected_latest_current_previous_and_newest_per_bundle": true
+  },
+  "pc_copy_proof": {
+    "status": "PC_CIPHERTEXT_HEADER_DUMP_HASH_VERIFIED",
+    "file": "backup_645863509630449b8d3ccac0b9810d96.enc",
+    "bytes": 6823670,
+    "sha256": "a7cec4af29b24f08f62bebaca606a54da78be1d361e3dc612e96b5e4af018d84",
+    "backup_bundle": "788296d4d3cadff54c384ebade21c2e6d6948ebd69b0779bb111b39412038ad9",
+    "backup_created_at": "2026-11-28T14:52:20.455407+00:00",
+    "independent_pc_decrypt_verified": true,
+    "dump_hash_verified": true,
+    "custom_pg_dump_magic_verified": true,
+    "plaintext_key_or_dump_written": false,
+    "full_isolated_restore_tested": false,
+    "pc_directory": "C:\\Users\\Zver\\.codex\\private-backups\\jarvis-2\\voice-questions-release-20261204-213507",
+    "server_deletions": 0,
+    "quota_changed": false
+  },
+  "full_isolated_restore_tested_for_selected_archive": false,
+  "builds": 0,
+  "stock_prepare_attempts": 0,
+  "apply_attempts": 0,
+  "archive_deletions": 0,
+  "new_db_archives": 0,
+  "quota_changed": false,
+  "google_calls": 0,
+  "telegram_messages": 0,
+  "paid_ai_calls": 0,
+  "briefings_unchanged_off": true,
+  "authorization": {
+    "from": "2026-12-04T21:35:07+00:00",
+    "until": "2026-12-04T22:35:07+00:00",
+    "preparation_only": true,
+    "retention_authorized": false
+  },
+  "ci": {
+    "run": 47426231357,
+    "conclusion": "success",
+    "source": "60f6d442d1bfc6a103e07040695f9b7a95ab31c9",
+    "passed": 3612,
+    "skipped": 1,
+    "warnings": 1
+  },
+  "whole_stage3": "partial",
+  "next_step": "exact_owner_approval_before_isolated_restore_then_single_archive_offload_and_preparation_no_apply"
+}

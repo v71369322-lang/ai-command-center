@@ -150,21 +150,26 @@ class Query:
             events_changed=False, model_called=False)
 
 
+def pending_query(profile):
+    """Scheduling hint only; Query.pending still proves authority before a read."""
+    done = select(Audit.event['proposal_id'].as_string()).where(
+        Audit.event['kind'].as_string() == COMPLETED, Audit.event['profile'].as_string() == profile)
+    return select(Audit).where(Audit.event['kind'].as_string() == QUEUED,
+        Audit.event['profile'].as_string() == profile,
+        Audit.event['proposal_id'].as_string().not_in(done)).order_by(Audit.sequence).limit(1)
+
+
 def collect(bridge):
     from .assistant_policy import assistant_only
     if not assistant_only():
         return
     with bridge.store.transaction() as session:
         bridge.guard()
-        done = select(Audit.event['proposal_id'].as_string()).where(
-            Audit.event['kind'].as_string() == COMPLETED,
-            Audit.event['profile'].as_string() == bridge.profile)
-        row = session.scalar(select(Audit).where(Audit.event['kind'].as_string() == QUEUED,
-            Audit.event['profile'].as_string() == bridge.profile,
-            Audit.event['proposal_id'].as_string().not_in(done)).order_by(Audit.sequence).limit(1))
+        row = session.scalar(pending_query(bridge.profile))
         if row is None:
             return
         bridge.store.check_audit(session)
         query = Query(bridge, dict(row.event))
     from .telegram_agenda import reply
     reply(bridge, query.queued['voice_inbox_id'], query.queued['intent'], query=query)
+    return True

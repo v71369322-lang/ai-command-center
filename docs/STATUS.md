@@ -1,11 +1,90 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+5 декабря — локальный следующий ремонт: заголовок tomorrow показывает target
+date; готовый voice read short-polls и отправляется перед background reminders,
+старые ответы — перед voice Calendar HTTP. Controls first/общий20sendbudget/
+source+epoch+audit guards/UNCERTAIN unchanged. Local91PASS/9PG deselected,
+8newPG collected-only (Docker unavailable), new22cases total. Ruff/contracts/
+diffPASS, final CI пока PENDING/NOT RUN, не прежний CI147. НЕ УСТАНОВЛЕНО,
+новых VPS/Telegram/Google/paid/briefing операций0, whole Stage3 partial.
+[Изменения, границы и проверки](handoff/JARVIS_VOICE_REPLY_LATENCY_2026-12-05.md).
+
+5 декабря17:36МСК: **PR147/60f6d44 — fresh owner VOICE acceptance PASS**.
+Direct voice №131179633 correctly transcribed, one queued/completed answered/SENT,
+no save/project picker/no personal record. Ack15.753s/full reply43.414s, one short
+sample, not SLA/general ASR quality. All personal/preferences/old UNCERTAIN
+fingerprints unchanged; readonly DONE replay in independent process0new updates/
+deliveries/audits/provider calls, no live service restart. First concurrent probe
+failed fingerprint guard, cause unproven; no baseline/data repair, final strict
+probe PASS. Both journals VERIFIED/same5ID/images/start/primaryDB/noOOM/restart0/
+OPEN144/audit+ledgerPASS/4/0/0, all44archives unchanged/free40311445B.
+Full encrypted installed-recovery PC copy independently verified, voice_completeTrue;
+earlier pending checkpoint preserved. No new apply/reconcile/DB backup/deletion/
+Google/paid/briefings. Heading-date defect remains; next local scope date+latency
+repair, new server version needs exact permission. Whole Stage3 partial.
+[Закрытая голосовая проверка и оставшиеся доработки](handoff/JARVIS_VOICE_QUESTIONS_ACCEPTED_2026-12-05.md).
+
+5 декабря17:21МСК: **PR147/60f6d44 УСТАНОВЛЕН, voice acceptance PENDING**.
+Новое install window13:52:09–14:52:09UTC, один apply exit1/RuntimeError при
+работающем exact target; первый reconcile failed strict heartbeat, standalone
+unchanged strict check PASS, второй stock reconcile с genuine fresh PAUSED beat
+PASS/оба VERIFIED/runtime unchanged/no apply retry. Initial cause unproven.
+Та же primaryDB,5pinned services/noOOM/restart0, audit+ledgerPASS/OPEN144/4/0/0,
+fresh Telegramready/voiceIDLE. Pre/post full isolated restores+PC decrypt PASS;
+все41old archives сохранены+3new, quota512MiB/free40311445B unchanged.
+Encrypted installed runtime checkpoint independently verified, voice_completeFalse.
+Real owner Web text question SENT16.071s/no save/project picker/no personal record;
+все personal data/preferences/old UNCERTAIN fingerprints unchanged.2forwards
+отклонены owner-message guard, свежая голосовая владельца ещё ожидается: voice
+queue/completion/replay NOT RUN. Не выдавать text/CI за voice live PASS.
+Known defect: tomorrow heading показывает today; фильтр today+1 проверен fixture.
+Header repair не установлен. Paid/Google/briefings0, whole Stage3 partial.
+[Установленное состояние, ограничения и точное продолжение](handoff/JARVIS_VOICE_QUESTIONS_INSTALLED_2026-12-05.md).
+
+5 декабря09:16МСК: **PR147/60f6d44 ПОДГОТОВЛЕН, НЕ УСТАНОВЛЕН**. Новое
+точное часовое разрешение06:08:14–07:08:14UTC: два full stock rootless/networkless
+audit restore PASS, только2согласованных серверных дубликата удалены, оригинальные
+байты на private PC. Освобождено13678151B; прочие41архив/latest без изменений.
+Quota512MiB unchanged/free72458478B, fresh3copy forecast65752682B READY.
+Exact images+stock prepare/inspect PASS, candidate55364644/preparation12cc6586;
+encrypted PC пакет независимо decrypted/pins/model/Calendar profiles+keys verified.
+Live PR146 оба VERIFIED/те же5ID/images/start/noOOM/restart0/primaryDB, audit+ledger
+PASS/OPEN141/4/0/0, fresh Telegramready/voiceIDLE. CI47426231357 SUCCESS
+повторно сверён с exact head/merge. Apply/Google/Telegram tests/paid/briefings0.
+Whole Stage3 partial; дальше только отдельно разрешённая установка/acceptance.
+[Готовый пакет, retention proof и следующий ограниченный этап](handoff/JARVIS_VOICE_QUESTIONS_RELEASE_PREPARED_2026-12-05.md).
+
+5 декабря09:04МСК: после включения PC fresh read-only сверка PASS, live PR146/
+оба VERIFIED/те же5контейнеров/noOOM/restart0, Telegramready/voiceIDLE,
+audit+ledgerPASS; все43архива сохранены. База выросла: один ранее предложенный
+дубликат теперь недостаточен на118205B. Stock предлагает ровно2старых файла
+13678151B; обе PC копии независимо decrypted/header/dumpSHA verified, полный
+restore НЕ ЗАПУСКАЛСЯ. Старое часовое окно не продлевалось; новое точное
+двухфайловое действие требует подтверждения. Build/prepare/apply/delete0,
+PR147 НЕ УСТАНОВЛЕН, CI47426231357 SUCCESS повторно подтверждён.
+[Обновлённый объём, проверка и восстановление](handoff/JARVIS_VOICE_QUESTIONS_RESUMED_2026-12-05.md).
+
+5 December00:40МСК: **PR147 preparation BLOCKED BEFORE BUILD by backup capacity**.
+Fresh live PR146 both VERIFIED/same5IDs/images/starts/noOOM/restart0, OPEN141/
+audit+ledgerPASS/4/0/0, fresh Telegramready/voiceIDLE. All43archives preserved,
+quota512MiB unchanged/free58780327B. Fresh RAMdump10349248B; stock3copy forecast
+64585856B, shortfall5805529B. EXACT_ROTATION_PROPOSED: one eligible old28Nov
+archive6823670B; exact encrypted PC copy independently decrypted/header/dumpSHA
+verified, full isolated restore of that file NOT RUN. Server original retained.
+Build/prepare/apply/deletion/quota/Google/Telegram/paid/briefings0. New prep-only
+grant21:35:07–22:35:07UTC4Dec, not old grant renewal. Exact single-file offload/
+isolated restore needs separate permission before continuing prep; no automatic cleanup.
+[Concrete proposal, custody and recovery](handoff/JARVIS_VOICE_QUESTIONS_CAPACITY_BLOCKED_2026-12-05.md).
+
 5 December local repair after owner screenshot: «Какие задачи на завтрашний
 день?» was correctly transcribed but saved into Inbox instead of answering.
 Finite aliases + source/epoch/revision-bound read-only voice dispatch via the
 existing poller/Calendar reader/outbox now avoid save confirmation/project picker;
 mutations keep review, unknown questions clarify. Local90passed/9PG deselected,
-30new pure/16newPG collected-only (Docker unavailable), final CI pending.
+30new pure/16newPG collected-only locally (Docker unavailable). Draft PR147/
+source60f6d44, CI47426231357 SUCCESS3612passed/1skipped/1warning; all46new cases,
+including16PG, passed. Mergef348627/treef875cf9 identical to source rechecked.
+Ruff/contracts/security/restore/restart/Ubuntu probes PASS, not live VPS/ASR.
 NOT INSTALLED, no new VPS/Telegram/Google/paid/briefing operations or automatic
 cleanup of owner request131179625. Whole Stage3 partial; last live PR146 dated4Dec.
 [Scope, tests and remaining release gate](handoff/JARVIS_VOICE_READ_QUESTIONS_2026-12-05.md).
