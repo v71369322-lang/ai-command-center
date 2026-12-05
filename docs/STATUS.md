@@ -1,5 +1,18 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+5 декабря19:18МСК — **PR148/ad91ec0: кандидат и encrypted review пакет подготовлены,
+НЕ УСТАНОВЛЕНО; BLOCKED по backup quota**. Exact app/speech собраны, stock
+prepare/inspect PASS, candidate6fa40726/preparationa65ad6e7. Независимая PC decrypt/
+prepared-file/source/profile/key verification PASS. Свободно40311445B, свежий
+3-copy forecast67093436B; stock предлагает4старых дубликата28194122B. Все4
+скопированы на private PC, каждый полный rootless/networkless audit restore PASS,
+временные targets удалены. Все44серверных архива/latest/квота512MiB сохранены.
+Live PR147/оба VERIFIED/те же5ID/images/start/primaryDB/noOOM/restart0,
+audit+ledgerPASS/OPEN144/4/0/0, fresh Telegramready/voiceIDLE, briefings off.
+Apply/delete/Google/Telegram tests/paid0. Для4exact unlinks и завершения подготовки
+нужно новое отдельное разрешение; установка им не разрешается. Whole Stage3 partial.
+[Точный кандидат, четыре файла, восстановление и границы](handoff/JARVIS_VOICE_LATENCY_STAGED_2026-12-05.md).
+
 5 декабря — **PR148/ad91ec0: CI SUCCESS, НЕ УСТАНОВЛЕНО**. Заголовок задач на
 завтра показывает завтрашнюю дату; готовый голосовой ответ отправляется перед
 фоновым сбором напоминаний, обычные готовые ответы — перед voice Calendar HTTP.
