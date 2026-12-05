@@ -1,0 +1,292 @@
+{
+  "schema": 1,
+  "status": "PREPARED_NOT_INSTALLED",
+  "observed_at": "2026-12-05T06:15:19.292471+00:00",
+  "authorization_window": {
+    "approved_at": "2026-12-05T06:08:14+00:00",
+    "approved_until": "2026-12-05T07:08:14+00:00",
+    "source_revision": "60f6d442d1bfc6a103e07040695f9b7a95ab31c9",
+    "owner_instruction": "Owner explicitly authorizes a new hour: verify full restores, remove only the two exact server duplicates, prepare PR147; no installation or paid AI.",
+    "deployment_authorized": false,
+    "paid_calls_authorized": false,
+    "quota_activation_authorized": false
+  },
+  "source_revision": "60f6d442d1bfc6a103e07040695f9b7a95ab31c9",
+  "previous_revision": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+  "previous_bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+  "candidate_bundle": "5536464469c6ee2443c1518fb7e894a0e8d945a18f59af36d2baf2e3da363cd7",
+  "preparation_digest": "12cc65863f02caf7cb0338d7e1f09a739d55c97997c77cc5809eb26794207c7e",
+  "candidate_directory": "/home/acc-control/jarvis-voice-questions-60f6d44-release/candidate",
+  "ci": {
+    "pr": 147,
+    "state": "open",
+    "draft": true,
+    "head_sha": "60f6d442d1bfc6a103e07040695f9b7a95ab31c9",
+    "base_sha": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+    "merge_sha": "f3486277a8b085a2e65ca4c18ffeab218f438c6c",
+    "tree_sha": "f875cf9204d17068b30d148dc87dc13d9f949ec5",
+    "run_id": 47426231357,
+    "conclusion": "success",
+    "checked_at": "2026-12-05 06:16:05 UTC"
+  },
+  "images": {
+    "app": "sha256:c29845bcdf4d04fcfe3ea1b962d80e57f9995e5c0177c817a83903402cd9040b",
+    "speech": "sha256:7760b7127e9ab23b36308abdf73f7c700d4c3180fa05ce08334577e7ddc0b496"
+  },
+  "prepared_package": {
+    "bytes": 2965460,
+    "candidate_bundle": "5536464469c6ee2443c1518fb7e894a0e8d945a18f59af36d2baf2e3da363cd7",
+    "contains_db_dump": false,
+    "contains_model_or_image_payloads": false,
+    "file": "/home/acc-control/jarvis-voice-questions-60f6d44-release/prepared-package.enc",
+    "installed": false,
+    "preserve_all_remaining_archives": true,
+    "prior_exact_retention_count": 2,
+    "proposed_backup_quota": 536870912,
+    "quota_activated": false,
+    "sha256": "88e756082723f14d39d7650a3a1464594ff56bcd78485effb665f35d2fc8e4ba",
+    "source_revision": "60f6d442d1bfc6a103e07040695f9b7a95ab31c9"
+  },
+  "pc_package_verification": {
+    "status": "PC_PACKAGE_INDEPENDENTLY_DECRYPTED_VERIFIED",
+    "source_revision": "60f6d442d1bfc6a103e07040695f9b7a95ab31c9",
+    "candidate_bundle": "5536464469c6ee2443c1518fb7e894a0e8d945a18f59af36d2baf2e3da363cd7",
+    "preparation_digest": "12cc65863f02caf7cb0338d7e1f09a739d55c97997c77cc5809eb26794207c7e",
+    "source_and_all_prepared_file_pins": true,
+    "same_model_and_calendar_keys_and_capabilities": true,
+    "active_quota": 536870912,
+    "proposed_backup_quota": 536870912,
+    "quota_activated": false,
+    "no_additional_deletions_needed": true,
+    "prior_exact_retention_count": 2,
+    "plaintext_key_or_dump_written": false,
+    "installed": false
+  },
+  "retention": {
+    "phase": "VERIFIED",
+    "began_at": "2026-12-05T06:11:41.156740+00:00",
+    "finished_at": "2026-12-05T06:11:41.363775+00:00",
+    "files": [
+      {
+        "name": "backup_645863509630449b8d3ccac0b9810d96.enc",
+        "size": 6823670,
+        "sha256": "a7cec4af29b24f08f62bebaca606a54da78be1d361e3dc612e96b5e4af018d84",
+        "bundle": "788296d4d3cadff54c384ebade21c2e6d6948ebd69b0779bb111b39412038ad9",
+        "created_at": "2026-11-28T14:52:20.455407+00:00",
+        "dump_sha256": "7522d652692e59f97732d6d92ce98e5824304bb916ad9f50a2c7c0f1ff247219"
+      },
+      {
+        "name": "backup_752a3a545654486cb856397bb6f5abdf.enc",
+        "size": 6854481,
+        "sha256": "2590d69112a255828034fd1c4d9cfe3c509b4c5c975d1eb86a56f159c9d9aaa7",
+        "bundle": "1781229ab1cdf4d4ed49b0e9e4b5426dfadb0d4ad4fce0f9a3ac8130785e813d",
+        "created_at": "2026-11-28T16:08:51.941529+00:00",
+        "dump_sha256": "ca9433cb5ab9ff282c3278ddbd3bebb9dbccf88a3be0c694ca0f28a5f0b5f4a3"
+      }
+    ],
+    "freed_bytes": 13678151,
+    "other_41_archives_unchanged": true,
+    "latest_and_runtime_journals_unchanged": true,
+    "quota_changed": false,
+    "original_ciphertexts_preserved_on_private_pc": true,
+    "pc_proofs_before_retention": {
+      "observed_at": "2026-12-05T06:11:29.713763+00:00",
+      "copies": [
+        {
+          "file": "backup_645863509630449b8d3ccac0b9810d96.enc",
+          "size": 6823670,
+          "sha256": "a7cec4af29b24f08f62bebaca606a54da78be1d361e3dc612e96b5e4af018d84",
+          "independent_decrypt_header_dump_verified": true,
+          "full_isolated_restore_tested": false
+        },
+        {
+          "file": "backup_752a3a545654486cb856397bb6f5abdf.enc",
+          "size": 6854481,
+          "sha256": "2590d69112a255828034fd1c4d9cfe3c509b4c5c975d1eb86a56f159c9d9aaa7",
+          "independent_decrypt_header_dump_verified": true,
+          "full_isolated_restore_tested": false
+        }
+      ],
+      "plaintext_key_or_dump_written": false,
+      "server_deletions": 0
+    },
+    "isolated_restore": {
+      "disposable_targets_removed": true,
+      "final_tcp_readiness": true,
+      "memory_mib": 1024,
+      "network": "none",
+      "observed_at": "2026-12-05T06:11:19.066678+00:00",
+      "primary_modified": false,
+      "results": [
+        {
+          "file": "backup_645863509630449b8d3ccac0b9810d96.enc",
+          "result": {
+            "audit_anchor_verified": true,
+            "offsite_verified": false,
+            "primary_modified": false,
+            "restore": "VERIFIED_DISPOSABLE",
+            "rpo_rto_proven": false
+          },
+          "sha256": "a7cec4af29b24f08f62bebaca606a54da78be1d361e3dc612e96b5e4af018d84"
+        },
+        {
+          "file": "backup_752a3a545654486cb856397bb6f5abdf.enc",
+          "result": {
+            "audit_anchor_verified": true,
+            "offsite_verified": false,
+            "primary_modified": false,
+            "restore": "VERIFIED_DISPOSABLE",
+            "rpo_rto_proven": false
+          },
+          "sha256": "2590d69112a255828034fd1c4d9cfe3c509b4c5c975d1eb86a56f159c9d9aaa7"
+        }
+      ],
+      "tmpfs_mib": 512
+    }
+  },
+  "capacity": {
+    "archive_bytes_assumption": 21218510,
+    "capacity_sufficient_after_proposal": true,
+    "current_bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+    "currently_active_quota": 536870912,
+    "deployment_authorized": false,
+    "eligible_count": 18,
+    "estimate_not_universal_max_dump_guarantee": true,
+    "file_deletions": 0,
+    "free_before": 72458478,
+    "fresh_archive_allowance_count": 3,
+    "fresh_ram_dump_bytes": 10543719,
+    "growth_reserve_bytes": 2097152,
+    "header_crypto_allowance": 65536,
+    "latest_preserved": "backup_cc75220769e7448cb481938556fe87da.enc",
+    "measured_growth_factor": 2,
+    "observed_used": 464412434,
+    "pc_copies_or_restores_verified": false,
+    "plaintext_dump_written": false,
+    "preserve_all_archives": true,
+    "previous_bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+    "projected_free": 72458478,
+    "proposed_quota_only": false,
+    "protected_names": [
+      "backup_06f87ac87f80482a95f3dc2ae4917d86.enc",
+      "backup_1a38d46584a245bf927c40399f353c29.enc",
+      "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+      "backup_2b3e34f8fab4439fa56eeaf4ceab75fd.enc",
+      "backup_4522e11e3ac245e18dbea7f1bdcfc844.enc",
+      "backup_4f24caca50f54528acfb67d52357f248.enc",
+      "backup_63e731a7126a4b6eb541c598e62d6e13.enc",
+      "backup_7122448426154819a8523f1dffe2c50a.enc",
+      "backup_764b72f1bbe3423e9888394a614557c8.enc",
+      "backup_77a6b1eeadb6423b9bf8ff7dfecc3571.enc",
+      "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+      "backup_8058d5f49dbe413ebb429c522f86bf11.enc",
+      "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+      "backup_8fd24723caf041fd93f05477fb49f4ca.enc",
+      "backup_9b5919cf448b481d945924728787f1a8.enc",
+      "backup_9b80cb18123940cebf4df47328321206.enc",
+      "backup_ab57bdf724a349cf8b397ac25ccaa84f.enc",
+      "backup_c0fa8d95f800453dac0792806b66e874.enc",
+      "backup_c24a98a43fc448f4a72855e6a53e22b8.enc",
+      "backup_cbf5789699a848558844295183b01c7d.enc",
+      "backup_cc75220769e7448cb481938556fe87da.enc",
+      "backup_d5536ff39a294845927a5461b6d0476d.enc",
+      "backup_ee90dc5b13414005ab398ff2da06e644.enc"
+    ],
+    "quota": 536870912,
+    "quota_activation_authorized": false,
+    "quota_changed": false,
+    "read_only": true,
+    "remove_bytes": 0,
+    "remove_exact_files": [],
+    "required_free": 65752682,
+    "retention_authorized": false,
+    "schema": 1,
+    "status": "READY_WITHOUT_ROTATION"
+  },
+  "final_live_check": {
+    "observed_at": "2026-12-05T06:15:19.292471+00:00",
+    "live_source": "ac8fc2de9f12b0d71935da9c2a8cab0cb0cf80a7",
+    "live_bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+    "candidate_source": "60f6d442d1bfc6a103e07040695f9b7a95ab31c9",
+    "candidate_bundle": "5536464469c6ee2443c1518fb7e894a0e8d945a18f59af36d2baf2e3da363cd7",
+    "preparation_digest": "12cc65863f02caf7cb0338d7e1f09a739d55c97997c77cc5809eb26794207c7e",
+    "deployment_and_activation": "VERIFIED",
+    "audit_verified": true,
+    "ledger_verified": true,
+    "services_same_id_start_image": true,
+    "services_running_no_oom": true,
+    "control": {
+      "halted": false,
+      "recovery": false,
+      "epoch": 141,
+      "actual": 4,
+      "reserved": 0,
+      "uncertain": 0
+    },
+    "heartbeats": {
+      "telegram_service_heartbeat": {
+        "time": "2026-12-05T06:15:22.682565+00:00",
+        "state": null,
+        "poll_state": "ready",
+        "age_seconds": 1.57
+      },
+      "telegram_voice_worker_heartbeat": {
+        "time": "2026-12-05T06:15:16.368152+00:00",
+        "state": "IDLE",
+        "poll_state": null,
+        "age_seconds": 7.88
+      }
+    },
+    "backup_used": 464412434,
+    "backup_free": 72458478,
+    "active_backup_quota": 536870912,
+    "proposed_backup_quota": 536870912,
+    "backup_free_proposed_limit": 72458478,
+    "quota_activated": false,
+    "preserve_all_41_remaining_archives": true,
+    "no_additional_deletions_needed": true,
+    "briefing_activation": false,
+    "attention_unchanged": true,
+    "paid_calls": 0,
+    "additional_retention_deletions": 0,
+    "prior_exact_retention_count": 2,
+    "journal": {
+      "journal_records": 27,
+      "priority_counts": {
+        "6": 27
+      },
+      "oom_mentions": 0,
+      "messages_not_published": true,
+      "disposable_targets_removed": true,
+      "only_five_intended_running": true
+    },
+    "pc_package_verified": "PC_PACKAGE_INDEPENDENTLY_DECRYPTED_VERIFIED",
+    "pc_package_sha256": "88e756082723f14d39d7650a3a1464594ff56bcd78485effb665f35d2fc8e4ba"
+  },
+  "resources": {
+    "memory": {
+      "MemAvailable": "5551632 kB",
+      "MemTotal": "8025552 kB",
+      "SwapFree": "3942140 kB",
+      "SwapTotal": "4012540 kB"
+    },
+    "disk_free": 9756606464
+  },
+  "bounded_operator_wrapper_repair": {
+    "cause": "operator shell wrapper CRLF; stopped before source clone or image build",
+    "source_changed": false,
+    "runtime_changed": false,
+    "line_endings_normalized": true,
+    "previous_sha256": "ce2748077dfef49ccd14e074675d1803c69c4a799444b58bf1a5f0f5e4aa8357",
+    "fixed_sha256": "3a781580e0e921e5a977a1a41c68c2651b72d3dd61a1ae29c518de24841c6f76"
+  },
+  "new_database_archives": 0,
+  "build_completed": true,
+  "preparation_inspection": "ASSISTANT_CANDIDATE_INSPECTED",
+  "apply_attempts": 0,
+  "telegram_tests_or_messages": 0,
+  "google_requests_or_writes": 0,
+  "paid_ai_calls": 0,
+  "briefings_activated": false,
+  "stage3_complete": false
+}

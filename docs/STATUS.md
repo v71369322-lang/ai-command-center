@@ -1,5 +1,18 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+5 декабря09:16МСК: **PR147/60f6d44 ПОДГОТОВЛЕН, НЕ УСТАНОВЛЕН**. Новое
+точное часовое разрешение06:08:14–07:08:14UTC: два full stock rootless/networkless
+audit restore PASS, только2согласованных серверных дубликата удалены, оригинальные
+байты на private PC. Освобождено13678151B; прочие41архив/latest без изменений.
+Quota512MiB unchanged/free72458478B, fresh3copy forecast65752682B READY.
+Exact images+stock prepare/inspect PASS, candidate55364644/preparation12cc6586;
+encrypted PC пакет независимо decrypted/pins/model/Calendar profiles+keys verified.
+Live PR146 оба VERIFIED/те же5ID/images/start/noOOM/restart0/primaryDB, audit+ledger
+PASS/OPEN141/4/0/0, fresh Telegramready/voiceIDLE. CI47426231357 SUCCESS
+повторно сверён с exact head/merge. Apply/Google/Telegram tests/paid/briefings0.
+Whole Stage3 partial; дальше только отдельно разрешённая установка/acceptance.
+[Готовый пакет, retention proof и следующий ограниченный этап](handoff/JARVIS_VOICE_QUESTIONS_RELEASE_PREPARED_2026-12-05.md).
+
 5 декабря09:04МСК: после включения PC fresh read-only сверка PASS, live PR146/
 оба VERIFIED/те же5контейнеров/noOOM/restart0, Telegramready/voiceIDLE,
 audit+ledgerPASS; все43архива сохранены. База выросла: один ранее предложенный
