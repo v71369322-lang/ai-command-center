@@ -1,5 +1,22 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+5 декабря17:21МСК: **PR147/60f6d44 УСТАНОВЛЕН, voice acceptance PENDING**.
+Новое install window13:52:09–14:52:09UTC, один apply exit1/RuntimeError при
+работающем exact target; первый reconcile failed strict heartbeat, standalone
+unchanged strict check PASS, второй stock reconcile с genuine fresh PAUSED beat
+PASS/оба VERIFIED/runtime unchanged/no apply retry. Initial cause unproven.
+Та же primaryDB,5pinned services/noOOM/restart0, audit+ledgerPASS/OPEN144/4/0/0,
+fresh Telegramready/voiceIDLE. Pre/post full isolated restores+PC decrypt PASS;
+все41old archives сохранены+3new, quota512MiB/free40311445B unchanged.
+Encrypted installed runtime checkpoint independently verified, voice_completeFalse.
+Real owner Web text question SENT16.071s/no save/project picker/no personal record;
+все personal data/preferences/old UNCERTAIN fingerprints unchanged.2forwards
+отклонены owner-message guard, свежая голосовая владельца ещё ожидается: voice
+queue/completion/replay NOT RUN. Не выдавать text/CI за voice live PASS.
+Known defect: tomorrow heading показывает today; фильтр today+1 проверен fixture.
+Header repair не установлен. Paid/Google/briefings0, whole Stage3 partial.
+[Установленное состояние, ограничения и точное продолжение](handoff/JARVIS_VOICE_QUESTIONS_INSTALLED_2026-12-05.md).
+
 5 декабря09:16МСК: **PR147/60f6d44 ПОДГОТОВЛЕН, НЕ УСТАНОВЛЕН**. Новое
 точное часовое разрешение06:08:14–07:08:14UTC: два full stock rootless/networkless
 audit restore PASS, только2согласованных серверных дубликата удалены, оригинальные
