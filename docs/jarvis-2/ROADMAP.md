@@ -1,5 +1,20 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+5 декабря17:36МСК: **PR147/60f6d44 — fresh owner VOICE acceptance PASS**.
+Direct voice №131179633 correctly transcribed, one queued/completed answered/SENT,
+no save/project picker/no personal record. Ack15.753s/full reply43.414s, one short
+sample, not SLA/general ASR quality. All personal/preferences/old UNCERTAIN
+fingerprints unchanged; readonly DONE replay in independent process0new updates/
+deliveries/audits/provider calls, no live service restart. First concurrent probe
+failed fingerprint guard, cause unproven; no baseline/data repair, final strict
+probe PASS. Both journals VERIFIED/same5ID/images/start/primaryDB/noOOM/restart0/
+OPEN144/audit+ledgerPASS/4/0/0, all44archives unchanged/free40311445B.
+Full encrypted installed-recovery PC copy independently verified, voice_completeTrue;
+earlier pending checkpoint preserved. No new apply/reconcile/DB backup/deletion/
+Google/paid/briefings. Heading-date defect remains; next local scope date+latency
+repair, new server version needs exact permission. Whole Stage3 partial.
+[Закрытая голосовая проверка и оставшиеся доработки](../handoff/JARVIS_VOICE_QUESTIONS_ACCEPTED_2026-12-05.md).
+
 5 декабря17:21МСК: **PR147/60f6d44 УСТАНОВЛЕН, voice acceptance PENDING**.
 Новое install window13:52:09–14:52:09UTC, один apply exit1/RuntimeError при
 работающем exact target; первый reconcile failed strict heartbeat, standalone
