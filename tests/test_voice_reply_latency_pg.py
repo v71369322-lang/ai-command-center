@@ -4,7 +4,7 @@ from sqlalchemy import select
 
 from command_center.models import Audit, Control, TelegramDelivery, TelegramInbox
 from command_center.personal_inbox import records
-from command_center.store import Denied, digest
+from command_center.store import Denied
 from command_center.voice_read_queries import collect, pending_query, COMPLETED, QUEUED
 from test_personal_inbox import personal as personal, schedule
 from test_telegram_agenda import agenda as agenda
@@ -114,11 +114,13 @@ def test_pending_hint_is_profile_scoped_and_excludes_completed_query(personal, s
 
 
 @pytest.mark.parametrize('fault', ['source', 'audit'])
-def test_hint_does_not_authorize_changed_source_or_bypass_audit(personal, store, fault):
+def test_hint_does_not_authorize_changed_source_or_bypass_audit(personal, store, admin, fault):
     bridge, fake = personal
     source, result = question(bridge, 'Мои задачи')
     drain_ack(bridge)
-    with store.transaction() as session:
+    # Only the existing synthetic admin fixture may corrupt append-only audit.
+    # The application role keeps its production restriction against UPDATE.
+    with (admin if fault == 'audit' else store).transaction() as session:
         if fault == 'source':
             row = session.get(TelegramInbox, source)
             row.fingerprint = 'b' * 64
@@ -135,8 +137,8 @@ def test_existing_reply_is_sent_before_voice_calendar_http(agenda, store, monkey
     monkeypatch.setenv('F1_ASSISTANT_ONLY', '1')
     state['value'] = 'ok'
     _, result = question(bridge, 'Что у меня завтра?')
-    iid = bridge.receive(message(20, '/help'))['inbox_id']
-    did = digest({'profile': bridge.profile, 'event': iid + ':reply'})
+    did = bridge.receive(message(20, '/help'))  # personal help returns its delivery ID
+    assert isinstance(did, str)
     reader = bridge.calendar.agenda
 
     def read(*args):
