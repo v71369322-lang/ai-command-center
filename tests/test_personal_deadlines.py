@@ -104,6 +104,30 @@ def test_open_states_date_boundaries_and_not_parsing_titles():
     assert [r["id"] for r in select_tasks(items, dates, today, "undated")] == ["test:1"]
 
 
+@pytest.mark.parametrize('today,target', [
+    (date(2026, 12, 5), '2026-12-06'),
+    (date(2026, 12, 31), '2027-01-01'),
+    (date(2028, 2, 28), '2028-02-29'),
+    (date(2028, 2, 29), '2028-03-01'),
+])
+def test_tomorrow_heading_matches_selected_deadline_across_date_boundaries(today, target):
+    items = {'test:1': item(1, title='Public today'), 'test:2': item(2, title='Public tomorrow')}
+    dates = {'test:1': {'date': today.isoformat()}, 'test:2': {'date': target}}
+    before = deepcopy((items, dates))
+    text = overview(SimpleNamespace(owner=1234567), items, dates, {}, today,
+                    'Europe/Moscow', parse('Какие задачи на завтрашний день?'))
+    assert text.splitlines()[0] == f'Задачи на завтра · {target} · Europe/Moscow'
+    assert 'Public tomorrow' in text and 'Public today' not in text
+    assert (items, dates) == before
+
+
+@pytest.mark.parametrize('value', ['Задачи на сегодня', 'Просроченные задачи', 'Задачи без срока'])
+def test_other_deadline_headings_keep_the_local_reference_date(value):
+    text = overview(SimpleNamespace(owner=1234567), {}, {}, {}, date(2026, 12, 5),
+                    'Europe/Moscow', parse(value))
+    assert text.splitlines()[0] == f'{value} · 2026-12-05 · Europe/Moscow'
+
+
 def test_existing_undated_and_calendar_period_lists_respect_explicit_deadline():
     rows = [dict(item(1), due_at=None, task_deadline="2026-12-05"), dict(item(2), due_at=None)]
     assert [r["id"] for r in select_view(rows, {}, "task", undated=True)] == ["test:2"]

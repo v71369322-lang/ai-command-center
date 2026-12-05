@@ -150,7 +150,8 @@ def overview(bridge, items, dates, assignments, today, timezone, intent):
     selected = select_tasks(items, dates, today, intent['period'])
     label = next(k for k, v in VIEWS.items() if v == intent['period'])
     page, pages = intent['page'], max(1, (len(selected) + 4) // 5)
-    text = f'{label.capitalize()} · {today.isoformat()} · {timezone}\nВсего: {len(selected)}. Страница {page} из {pages}.\n'
+    display_day = today + timedelta(days=1) if intent['period'] == 'tomorrow' else today
+    text = f'{label.capitalize()} · {display_day.isoformat()} · {timezone}\nВсего: {len(selected)}. Страница {page} из {pages}.\n'
     if page > pages:
         text += 'Такой страницы нет; начните со страницы 1.\n'
     for item in selected[(page - 1) * 5:page * 5]:

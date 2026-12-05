@@ -1208,6 +1208,8 @@ class TelegramBridge:
         return True
 
     def poll_once(self, timeout=0):
+        from .assistant_policy import assistant_only
+        personal = assistant_only()
         self.guard()
         self.recover()
         self.resume_pending()
@@ -1220,9 +1222,14 @@ class TelegramBridge:
                 (int(r.id.split(':')[-1]) + 1 for r in recent), default=0)
             reply_pending = session.scalar(select(select(TelegramDelivery.id).where(
                 TelegramDelivery.profile == self.profile, TelegramDelivery.state == 'NEW').exists()))
+            voice_pending = False
+            if personal:
+                from .voice_read_queries import pending_query
+                voice_pending = session.scalar(select(pending_query(self.profile).exists()))
         # Check inbound controls before sending, but do not long-poll while a
         # durable reply is waiting. Sending first could stall a queued /stop.
-        updates = self.client.call('getUpdates', {'offset': offset, 'limit': 20, 'timeout': 0 if reply_pending else timeout,
+        updates = self.client.call('getUpdates', {'offset': offset, 'limit': 20,
+                                                 'timeout': 0 if reply_pending or voice_pending else timeout,
                                                  'allowed_updates': ['message', 'callback_query']})
         if not isinstance(updates, list) or len(updates) > 20:
             raise Denied('telegram_batch_invalid')
@@ -1261,17 +1268,24 @@ class TelegramBridge:
         # All fetched controls have now run. In personal-assistant mode, durable
         # replies need not wait for background reminder/result collection. The
         # existing sender still checks audit, source, recipient and revocation;
-        # both drains share the same twenty-delivery budget.
-        from .assistant_policy import assistant_only
-        if assistant_only() and (reply_pending or updates):
+        # All drains share the same twenty-delivery budget. Existing replies
+        # also precede a voice query that may need a slow Calendar read.
+        if personal and (reply_pending or updates):
             for _ in range(20 - len(results)):
                 result = self.deliver_one()
                 if result is None:
                     break
                 results.append(result)
-        if assistant_only():
+        if personal:
             from .voice_read_queries import collect as collect_voice_reads
-            collect_voice_reads(self)
+            if collect_voice_reads(self):
+                # The verified voice reply need not wait for reminder scans,
+                # including a query queued after this cycle's pending peek.
+                for _ in range(20 - len(results)):
+                    result = self.deliver_one()
+                    if result is None:
+                        break
+                    results.append(result)
         self.collect_results()
         for _ in range(20 - len(results)):
             result = self.deliver_one()
