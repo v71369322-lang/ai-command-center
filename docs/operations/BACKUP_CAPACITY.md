@@ -1,5 +1,17 @@
 # Проверка запаса и предложение ротации резервных копий
 
+6Dec18:28MSK: PR149 installed, оба VERIFIED. По новому точному owner grant
+15:04:20–16:04:20UTC сняты только5согласованных серверных дубликатов38618061B;
+отдельный fsynced retention journal VERIFIED, originalciphertexts protectedPC,
+fresh AEAD/SHA и пять полных isolated restore proofs PASS. Остальные38архивов
+сохранены byte/SHA. После удаления free74639145B, свежий stock3-copy forecast
+70092026B READY. Созданы pre/automatic apply/post, итог41архив, used496042287B/
+free40828625B/quota512MiB unchanged. Pre/post full rootless networkless restores
+и независимая PC decrypt PASS; encrypted installed checkpoint PC verified.
+Automatic retention off; новые удаления/расширение квоты этим не разрешаются.
+Перед следующим выпуском нужна новая capacity проверка.
+[Установка, exact5files, custody и recovery](../handoff/JARVIS_PR149_INSTALLED_2026-12-06.md).
+
 6Dec PR149 preparation: quota512MiB unchanged, all43archives/latest preserved.
 Used500849828B/free36021084B; fresh RAM dump11206928B, stock3-copy forecast
 requires69731936B. Proposal5exactoldduplicates38618061B, projected free74639145B.

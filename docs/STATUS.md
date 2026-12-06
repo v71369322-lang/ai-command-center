@@ -1,5 +1,23 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+6 декабря18:28МСК — **PR149/3fb1d69 УСТАНОВЛЕН; text PASS, fresh voice PENDING**.
+Новое точное окно15:04:20–16:04:20UTC: удалены только5согласованных дубликатов
+38618061B, copies на protectedPC/decrypt/five full isolated restores PASS,
+отдельный retention journal VERIFIED. Прочие38архивов сохранены+3новых, итог41,
+quota512MiB unchanged/free40828625B. Pre/post full restores и PC decrypt PASS;
+installed checkpoint independentlyPCverified, voice_completeFalse. Один apply
+exit1 при работающем exact target, один stock reconcile/оба VERIFIED/runtime
+unchanged; причина initialfailure UNPROVEN, apply не повторялся. PrimaryDB прежняя,
+все5running/noOOM/restart0, audit+ledgerPASS/OPEN150/4/0/0, Telegramready/voiceIDLE.
+Настоящий текстовый вопрос получил правильный ответ на завтра2026-12-07 за17.954s,
+без save/picker/new record; personal/preferences/oldUNCERTAIN unchanged. В его
+pollcycle6full audit checks17.361s, admission6.267s, send0.309s; интервалы вложенные,
+цикл включает фон после SENT, не равен времени ответа. Ускорение/ASR не доказаны.
+Fresh voice queue/completion/replay NOT RUN/PENDING. CI268SUCCESS/3652passed/
+1skipped/1warning повторно сверен с exact head/merge-ref. Paid/Google/briefings0,
+Stage3partial; следующая проверка не требует повторного deployment.
+[Установка, измерения, восстановление и точное продолжение](handoff/JARVIS_PR149_INSTALLED_2026-12-06.md).
+
 6 декабря15:25МСК — **PR149/3fb1d69 staged/inspect и protected PC package PASS;
 НЕ УСТАНОВЛЕНО, capacity BLOCKED**. Новое preparation window12:15–13:15UTC,
 без продления старых grant. Exact app/speech hashes и новые module pins проверены,
