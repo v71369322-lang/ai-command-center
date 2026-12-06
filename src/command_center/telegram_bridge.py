@@ -10,6 +10,7 @@ import httpx
 from sqlalchemy import select, func, and_, or_
 
 from .api import Command
+from .latency import profile, stage, timed
 from .models import TelegramInbox, TelegramDelivery, TelegramCard, Control, Audit, Task
 from .store import Denied, canonical, digest
 from .telegram_requests import capture_receipt, request_reply
@@ -412,6 +413,7 @@ class TelegramBridge:
         row.state = 'DONE'
         return self.enqueue(session, iid + ':reply', text, markup)
 
+    @timed('telegram.update')
     def receive(self, update):
         self.guard()
         update_id, intent = self.normalize(update)
@@ -1010,6 +1012,7 @@ class TelegramBridge:
         label = 'Тестовый разработчик (mock)' if task.payload['kind'] == 'coding_synthetic' else 'Синтетический тест'
         return f'{label} {task.id}\n{summary}\nПодробнее: /status {task.id}'
 
+    @timed('telegram.background')
     def collect_results(self):
         from .assistant_policy import assistant_only
         if assistant_only():
@@ -1090,8 +1093,9 @@ class TelegramBridge:
                 check_content(self.store, body['text'])
             self.store.audit(session, 'telegram_delivery_intent', 'system', delivery_id=oid)
         try:
-            result = (self.client.send_document(*attachment) if attachment is not None
-                      else self.client.call('sendMessage', body))
+            with stage('telegram.send'):
+                result = (self.client.send_document(*attachment) if attachment is not None
+                          else self.client.call('sendMessage', body))
             if (not isinstance(result, dict) or type(result.get('message_id')) is not int
                     or result['message_id'] <= 0 or result.get('chat', {}).get('id') != self.owner):
                 raise ValueError('telegram_message_receipt_invalid')
@@ -1207,6 +1211,7 @@ class TelegramBridge:
                 return False
         return True
 
+    @profile('telegram.poll')
     def poll_once(self, timeout=0):
         from .assistant_policy import assistant_only
         personal = assistant_only()
@@ -1228,9 +1233,10 @@ class TelegramBridge:
                 voice_pending = session.scalar(select(pending_query(self.profile).exists()))
         # Check inbound controls before sending, but do not long-poll while a
         # durable reply is waiting. Sending first could stall a queued /stop.
-        updates = self.client.call('getUpdates', {'offset': offset, 'limit': 20,
-                                                 'timeout': 0 if reply_pending or voice_pending else timeout,
-                                                 'allowed_updates': ['message', 'callback_query']})
+        with stage('telegram.get_updates'):
+            updates = self.client.call('getUpdates', {'offset': offset, 'limit': 20,
+                                                     'timeout': 0 if reply_pending or voice_pending else timeout,
+                                                     'allowed_updates': ['message', 'callback_query']})
         if not isinstance(updates, list) or len(updates) > 20:
             raise Denied('telegram_batch_invalid')
         stream_replies = self.personal_reply_batch(updates, offset)
@@ -1278,7 +1284,9 @@ class TelegramBridge:
                 results.append(result)
         if personal:
             from .voice_read_queries import collect as collect_voice_reads
-            if collect_voice_reads(self):
+            with stage('voice.collect'):
+                voice_work = collect_voice_reads(self)
+            if voice_work:
                 # The verified voice reply need not wait for reminder scans,
                 # including a query queued after this cycle's pending peek.
                 for _ in range(20 - len(results)):

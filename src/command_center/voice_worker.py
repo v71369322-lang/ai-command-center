@@ -7,6 +7,7 @@ from sqlalchemy import select, text
 from sqlalchemy.exc import OperationalError
 
 from .models import Audit, Control, TelegramInbox
+from .latency import profile, stage
 from .store import Denied, digest
 from .telegram_voice_requests import INTAKE, transcription_contract, verify_transcript
 from .telegram_voice_transcripts import PROPOSED, propose
@@ -125,6 +126,7 @@ class VoiceWorker:
             raise Denied('voice_worker_intake_binding_changed')
         return row.id, row.fingerprint, dict(row.intent)
 
+    @profile('voice.process')
     def process_one(self):
         store = self.bridge.store
         with store.engine.connect() as leader:
@@ -160,13 +162,15 @@ class VoiceWorker:
                         voice_inbox_id=iid, voice_fingerprint=fingerprint,
                         model_fingerprint=self.model_fingerprint, epoch=epoch, paid_api=False)
         try:
-            audio, audio_hash = self.downloader.download(intent)
+            with stage('voice.download'):
+                audio, audio_hash = self.downloader.download(intent)
             if not isinstance(audio, bytes) or sha256(audio).hexdigest() != audio_hash:
                 raise Denied('voice_download_hash_invalid')
             with store.transaction() as session:
                 self._guard(session, epoch)
             request = transcription_contract(intent, audio_hash)
-            response = self.decoder.transcribe(audio)
+            with stage('voice.asr'):
+                response = self.decoder.transcribe(audio)
             verify_transcript(response, request)
             with store.transaction() as session:
                 self._guard(session, epoch)
@@ -174,7 +178,8 @@ class VoiceWorker:
                 if (source is None or source.fingerprint != fingerprint or source.state != 'DONE'
                         or source.intent != intent):
                     raise Denied('voice_worker_source_changed')
-            result = propose(self.bridge, iid, response, request, expected_epoch=epoch)
+            with stage('voice.propose'):
+                result = propose(self.bridge, iid, response, request, expected_epoch=epoch)
             return {'state': 'PROPOSED', **result}
         except Exception as error:
             if admission_busy(error, store):

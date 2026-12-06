@@ -1,5 +1,28 @@
 # Проверка запаса и предложение ротации резервных копий
 
+5Dec22:30MSK: PR148 fresh voice acceptance PASS. Дополнительный encrypted
+installed-recovery package independently PC-verified, прежний pending cipher
+сохранён. DB backup/restore/deletion/quota changes при acceptance0; все43архива,
+used500849828B/free36021084B и quota512MiB unchanged. Перед следующим выпуском
+по-прежнему необходим fresh capacity check.
+[Voice acceptance и custody](../handoff/JARVIS_VOICE_LATENCY_ACCEPTED_2026-12-05.md).
+
+5Dec PR148/ad91ec0 установлен: все40прежних архивов сохранены+3новых,
+deletions0 в install scope, quota512MiB unchanged. Used500849828B/free36021084B.
+Pre/post full rootless networkless audit restores и независимые PC decrypt PASS;
+installed checkpoint PC verified. До следующего выпуска нужна новая fresh capacity
+проверка; нынешний остаток не разрешает cleanup или quota changes автоматически.
+[Установка, копии и восстановление](../handoff/JARVIS_VOICE_LATENCY_INSTALLED_2026-12-05.md).
+
+5Dec PR148 подготовлен, НЕ УСТАНОВЛЕН. Новое точное owner window17:24:45–18:24:45UTC:
+только4старых серверных дубликата28194122B сняты после fresh custody/decrypt/SHA/
+stock proposal и сверки четырёх full isolated restore proofs. Все40прочих архивов/
+latest сохранены, quota512MiB unchanged, used468365345B/free68505567B. Final stock
+measured3copy forecast67249730B READY_WITHOUT_ROTATION; размер и запас требуют
+новой проверки перед install. Копии4архивов сохранены на private PC, отдельный
+retention journal VERIFIED; deployment/activation journals не менялись.
+[Точный список, готовый пакет и восстановление](../handoff/JARVIS_VOICE_LATENCY_PREPARED_2026-12-05.md).
+
 30Nov PR143/89ec856 installed: all30previous archives preserved+3new, delete0,
 active512MiB unchanged; used382705063B/free154165849B.
 Fresh RAM dump8063076B, stock measured forecast2x(dump+

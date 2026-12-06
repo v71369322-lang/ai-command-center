@@ -1,0 +1,70 @@
+# Измерение задержек Telegram и offline voice
+
+После живой проверки PR148 полный ответ на короткую voice занял44.180секунды,
+из них22.416секунды после durable read queue. Эти данные не разделяют ASR,
+ожидание admission, проверку audit, построение ответа и сетевую отправку.
+Причина задержки пока не установлена. Новый код добавляет измерение существующих
+участков; он сам по себе не ускоряет ответ и не меняет модель.
+
+## Формат и границы
+
+В существующий logger `command_center.latency` выводится одна JSON-строка уровня
+WARNING после каждого poll/voice cycle продолжительностью не менее1секунды.
+Быстрые циклы и отдельные вызовы audit вне такого цикла не создают строки.
+Новых сервисов, таблиц, audit events, HTTP endpoints, ключей или grants нет.
+
+Поля: `kind=assistant_slow_cycle`, `schema_version=1`, фиксированное `operation`,
+целое `elapsed_ms`, `failed` и `stages`. `failed` означает исключение, вышедшее
+из цикла; штатно обработанный decoder failure с результатом FAILED остаётся
+успешным возвратом функции, а не исключением. Причины ошибок не записываются.
+
+| Участок | Что измеряется |
+| --- | --- |
+| telegram.poll | Весь существующий poll_once |
+| voice.process | Весь существующий process_one, включая leadership |
+| db.admission | Получение подключения и глобальной Control admission lock |
+| db.audit | Вся исходная проверка каждого исторического звена журнала |
+| telegram.get_updates | Bot API getUpdates, включая намеренное long poll |
+| telegram.update | Обработка входящего update, включая его проверки БД |
+| telegram.send | Существующий sendMessage/send_document, включая транспортные guards |
+| voice.collect | Обработка durable voice read, включая DB/render/Calendar read при наличии |
+| telegram.background | Исходный сбор результатов и напоминаний |
+| voice.download | Загрузка и проверка аудио штатным downloader |
+| voice.asr | Вызов существующего offline decoder |
+| voice.propose | Сохранение проверенной расшифровки и маршрутизация |
+
+`stages` агрегирует количество вызовов и длительность каждого фиксированного
+названия внутри одного цикла. Это **вложенные inclusive интервалы**: db.audit
+входит в telegram.update/voice.collect/voice.propose, поэтому складывать все
+строки и вычитать сумму из elapsed_ms нельзя. Отдельно видны повторяемость audit
+и его суммарная стоимость. Время между циклами и durable queue wait здесь не
+измеряется; их надо сопоставлять с существующими intake/queue/delivery timestamps.
+Намеренный long poll не является доказательством задержки готового ответа.
+
+Названия выбираются из12констант, число строк stages ограничено этим набором;
+счётчики насыщаются на1000000, stage duration на24часах. Аргументы, результаты,
+exception text/traceback, сообщения, транскрипты, filenames, user/chat/request IDs,
+credentials и Calendar payloads не читаются и не включаются в diagnostic report.
+Нет постоянного кэша, накопления между циклами или нового файла хранения.
+Существующая политика доступа и хранения service logs остаётся обязательной.
+
+Diagnostic logger failure не меняет исходный return/exception и не повторяет
+send/commit. Все полные audit проверки, source/epoch/lease/fencing/owner guards,
+общий delivery budget20, UNCERTAIN и порядок controls перед sends сохранены.
+Никакие полномочия не выводятся из измерений или логов.
+
+## Проверки и применение
+
+`tests/test_latency.py` проверяет redaction/schema, short-cycle suppression,
+исключения/неисправный logger, nested aggregation/context cleanup и прежнее
+обнаружение исторической порчи audit на разных позициях. Это локальные синтетические
+проверки, не замер production. `tests/test_latency_pg.py` проверяет реальный
+PostgreSQL с mock audio/decoder: исходный PROPOSED/FAILED, все ожидаемые измерения,
+однократную загрузку и IDLE при следующем обходе.
+
+До отдельной разрешённой установки эти строки на VPS не появятся. После установки
+нужны свежая прямая owner voice и ограниченное read-only чтение только этих JSON,
+сверка stage durations с существующими durable timestamps и проверка отсутствия
+дублей/изменения данных. Сначала измерить, затем выбирать ограниченное исправление.
+VPS, paid AI, Google writes, briefing activation и новая установка этим документом
+не разрешаются; прежнее окно5декабря истекло.

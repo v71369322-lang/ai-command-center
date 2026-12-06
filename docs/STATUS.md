@@ -1,12 +1,81 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
-5 декабря — локальный следующий ремонт: заголовок tomorrow показывает target
-date; готовый voice read short-polls и отправляется перед background reminders,
-старые ответы — перед voice Calendar HTTP. Controls first/общий20sendbudget/
-source+epoch+audit guards/UNCERTAIN unchanged. Local91PASS/9PG deselected,
-8newPG collected-only (Docker unavailable), new22cases total. Ruff/contracts/
-diffPASS, final CI пока PENDING/NOT RUN, не прежний CI147. НЕ УСТАНОВЛЕНО,
-новых VPS/Telegram/Google/paid/briefing операций0, whole Stage3 partial.
+6 декабря — локально подготовлено измерение задержек Telegram/voice; НЕ УСТАНОВЛЕНО.
+Фиксированные slow-cycle timings без текста/секретов, audit/authority/send guards
+сохранены. Причина44сек ещё не доказана; это диагностика, не обещание ускорения.
+Локально96passed;2новых PG cases collected/NOT RUN (Docker unavailable), CI нового
+source впереди. VPS/paid/Google/briefings0, прежнее серверное окно истекло.
+[Изменения, проверки и дальнейшая приёмка](handoff/JARVIS_LATENCY_PROFILING_2026-12-06.md).
+
+5 декабря22:30МСК — **PR148/ad91ec0 установлен, свежий voice acceptance PASS**.
+Direct owner voice131179639 распознана верно: задачи на завтра2026-12-06,
+один queued/completed/answered/SENT, нет save/project picker/новой записи.
+Ack13.978s/full44.180s/queue→sent22.416s — один server-side sample, не SLA и не
+доказательство ускорения; для короткого вопроса задержка остаётся большой.
+Readonly DONE replay в новом процессе:0HTTP/provider/new update/delivery/audit,
+intake DONE unchanged, live restart0. Personal/preferences/old UNCERTAIN
+fingerprints unchanged, counts_delta0; paid/Google/briefings0. Оба VERIFIED,
+те же5IDs/images/start/primaryDB, noOOM/restart0, audit+ledgerPASS/OPEN147/4/0/0,
+fresh Telegramready/voiceIDLE. Новый installed-recovery cipher независимо
+PC-verified; прежний pending checkpoint сохранён. Все43архива/quota512MiB unchanged.
+Нового apply/reconcile/backup/delete/source edits нет. Whole Stage3 partial;
+следующий отдельный этап — измерить причины44сек, не повторять deployment.
+[Свежий голос, задержка, восстановление и границы](handoff/JARVIS_VOICE_LATENCY_ACCEPTED_2026-12-05.md).
+
+5 декабря22:20МСК — **PR148/ad91ec0 УСТАНОВЛЕН; text acceptance PASS, fresh voice PENDING**.
+Новое exact install window18:58:28–19:58:28UTC. Один apply exit1 при работающем
+exact target; один stock reconcile, оба VERIFIED, runtime/binding unchanged,
+без повторного apply/rollback/source patch. Исходная причина не доказана.
+Те же target5ID/images/start/primaryDB/noOOM/restart0, audit+ledgerPASS/OPEN147/
+4/0/0, Telegramready/voiceIDLE; normal resume через настоящий owner Web.
+Pre/post full rootless isolated restore и PC decrypt PASS; original40archives
+сохранены+3new, quota512MiB unchanged/free36021084B, delete0 в этом install scope.
+Installed encrypted checkpoint независимо проверен на ПК, voice_completeFalse.
+Текст131179638: завтра2026-12-06, SENT13.975s/no save/picker/new record, все
+personal/preferences/old UNCERTAIN fingerprints unchanged. Это один text sample,
+не voice speed/SLA. Свежая owner voice ещё ожидается, queue/completion/replay NOT RUN.
+Paid/Google/briefings0, whole Stage3 partial. Никакого нового deployment для voice
+проверки не нужно; по истечении окна — новое точное read-only разрешение.
+[Установленное состояние, восстановление и оставшаяся проверка](handoff/JARVIS_VOICE_LATENCY_INSTALLED_2026-12-05.md).
+
+5 декабря20:30МСК — **PR148/ad91ec0 полностью подготовлен, НЕ УСТАНОВЛЕН**.
+Новое точное разрешение17:24:45–18:24:45UTC покрывает4согласованных серверных
+дубликата и завершение подготовки, не установку. Удалены только4файла28194122B;
+отдельный fsynced retention journal VERIFIED. Оригинальные ciphertext на private
+PC сохранены/повторно проверены; все40прочих архивов/latest/квота512MiB неизменны.
+Free68505567B, stock fresh forecast67249730B READY_WITHOUT_ROTATION. Exact
+candidate6fa40726/preparationa65ad6e7 прежние, повторной сборки/prepare нет.
+Финальный encrypted prepared-package и независимая PC decrypt/pins/profile/key
+проверка PASS; прежний blocked checkpoint сохранён. Live PR147/оба VERIFIED/
+те же5ID/images/start/primaryDB/noOOM/restart0, audit+ledgerPASS/OPEN144/4/0/0,
+fresh Telegramready/voiceIDLE, briefings off. Apply/Google/Telegram tests/paid0.
+Далее нужно отдельное точное разрешение установки; этап3 остаётся частичным.
+[Готовый выпуск, журнал и следующий этап](handoff/JARVIS_VOICE_LATENCY_PREPARED_2026-12-05.md).
+
+5 декабря19:18МСК — **PR148/ad91ec0: кандидат и encrypted review пакет подготовлены,
+НЕ УСТАНОВЛЕНО; BLOCKED по backup quota**. Exact app/speech собраны, stock
+prepare/inspect PASS, candidate6fa40726/preparationa65ad6e7. Независимая PC decrypt/
+prepared-file/source/profile/key verification PASS. Свободно40311445B, свежий
+3-copy forecast67093436B; stock предлагает4старых дубликата28194122B. Все4
+скопированы на private PC, каждый полный rootless/networkless audit restore PASS,
+временные targets удалены. Все44серверных архива/latest/квота512MiB сохранены.
+Live PR147/оба VERIFIED/те же5ID/images/start/primaryDB/noOOM/restart0,
+audit+ledgerPASS/OPEN144/4/0/0, fresh Telegramready/voiceIDLE, briefings off.
+Apply/delete/Google/Telegram tests/paid0. Для4exact unlinks и завершения подготовки
+нужно новое отдельное разрешение; установка им не разрешается. Whole Stage3 partial.
+[Точный кандидат, четыре файла, восстановление и границы](handoff/JARVIS_VOICE_LATENCY_STAGED_2026-12-05.md).
+
+5 декабря — **PR148/ad91ec0: CI SUCCESS, НЕ УСТАНОВЛЕНО**. Заголовок задач на
+завтра показывает завтрашнюю дату; готовый голосовой ответ отправляется перед
+фоновым сбором напоминаний, обычные готовые ответы — перед voice Calendar HTTP.
+Controls first, общий лимит20 и source/epoch/audit/UNCERTAIN guards сохранены.
+CI47534015439 для merge96ff8d7, tree8f63a96 совпадает с source: 3634passed/
+1skipped/2warnings, все22new cases включены, в том числе8PG. Infra1014/speech44/
+local91 — отдельные пересекающиеся наборы, не прибавляются. Первый CI265 failed
+из-за2test setup ошибок; исправлены без изменения прав или отключения проверок.
+Docker локально недоступен; итоговые PG/restore/restart/security/Ubuntu проверки
+прошли в CI и не заменяют живую приёмку. Новых VPS/Telegram/Google/paid/briefing
+операций0. ASR не менялся; живая скорость новой версии не измерена. Этап3 частичный.
 [Изменения, границы и проверки](handoff/JARVIS_VOICE_REPLY_LATENCY_2026-12-05.md).
 
 5 декабря17:36МСК: **PR147/60f6d44 — fresh owner VOICE acceptance PASS**.
