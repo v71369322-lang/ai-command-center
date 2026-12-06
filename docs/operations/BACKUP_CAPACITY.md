@@ -1,5 +1,12 @@
 # Проверка запаса и предложение ротации резервных копий
 
+6Dec PR149 preparation: quota512MiB unchanged, all43archives/latest preserved.
+Used500849828B/free36021084B; fresh RAM dump11206928B, stock3-copy forecast
+requires69731936B. Proposal5exactoldduplicates38618061B, projected free74639145B.
+All5originalciphertexts protectedPC/decrypt/full rootless isolated audit restore
+PASS; delete0, install0. No automatic cleanup or quota expansion.
+[Exact5files, custody, recovery и conditional install plan](../handoff/JARVIS_PR149_PREPARATION_2026-12-06.md).
+
 5Dec22:30MSK: PR148 fresh voice acceptance PASS. Дополнительный encrypted
 installed-recovery package independently PC-verified, прежний pending cipher
 сохранён. DB backup/restore/deletion/quota changes при acceptance0; все43архива,

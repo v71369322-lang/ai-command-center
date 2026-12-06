@@ -1,5 +1,19 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+6 декабря15:25МСК — **PR149/3fb1d69 staged/inspect и protected PC package PASS;
+НЕ УСТАНОВЛЕНО, capacity BLOCKED**. Новое preparation window12:15–13:15UTC,
+без продления старых grant. Exact app/speech hashes и новые module pins проверены,
+candidateb7c9aa80/preparation25476b79, CI268SUCCESS/3652passed/1skipped/1warning.
+Live PR148/оба VERIFIED/те же5IDs/images/start/primaryDB/noOOM/restart0,
+audit+ledgerPASS/OPEN147/4/0/0, fresh Telegramready/voiceIDLE, briefings off.
+Все43архива/latest/quota512MiB unchanged, free36021084B. Fresh3-copy forecast
+требует69731936B; stock предлагает5старых дубликатов38618061B. Все5на protectedPC,
+независимая decrypt и full rootless networkless audit restores PASS, временные
+targets удалены. Source/preparation/profile/key pins independentlyPCverified.
+Delete/apply/Telegram tests/Google/paid/briefing activation0. Для5exact unlinks
+и установки exactcandidate с живым замером нужен новый отдельный grant.
+[Точный пакет, пять файлов и план живой проверки](handoff/JARVIS_PR149_PREPARATION_2026-12-06.md).
+
 6 декабря — **PR149/3fb1d69: итоговый CI SUCCESS, НЕ УСТАНОВЛЕНО**.
 Измерение slow-cycle stages без личного текста/идентификаторов/секретов;
 audit/authority/controls-first/UNCERTAIN/budget20 неизменны. Причина44сек ещё
