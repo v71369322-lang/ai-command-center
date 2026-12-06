@@ -1,5 +1,22 @@
 # Критическое ревью F1: текущая облачная итерация
 
+## Slow-cycle diagnostics, 6 December 2026
+
+Self-review by the implementing agent, not an independent review. Diagnostics
+observe existing synchronous functions; they receive no new credentials or
+authority. Only12constant stage names, bounded counters/durations and an escaped
+exception flag enter one slow-cycle report. No input/result/exception values,
+identifiers, source snippets or traceback are serialized. State is local to one
+ContextVar cycle and cleared before emission; no audit cache or durable write.
+Inclusive timings and intentional long polls require interpretation, not automatic
+repair. All original audit and authority checks still execute.
+
+Retained LOW B110 in `latency.py` isolates only logging-sink failures. It does not
+swallow handler/send/commit/audit failures; original return/exception is preserved
+and no operation is retried. Unit tests cover both outcomes and historical audit
+corruption; PostgreSQL/mock audio cases cover one-time voice processing. No gate
+is disabled and no new vulnerability is ignored.
+
 ## Offline voice release, 23 November 2026
 
 Self-review by the implementing agent, not an independent review. Speech receives

@@ -30,6 +30,16 @@ diff и current local credential guard PASS. Первые2pure tests падал�
 
 Итоговый CI нового exact source и merge-ref требуется перед выпуском; результат
 будет записан отдельно после завершения. Пока новый код НЕ УСТАНОВЛЕН.
+
+Первый новый CI267/run47642293498 остановил speech job на dependency audit:
+filelock4.2.4,30advisories; image stage skipped, это не test PASS. Исправлен
+только filelock4.2.4→4.3.3 в uv.lock и сгенерированном requirements.speech.lock;
+прочие package records byte-equivalent по parsed lock. Все hash pins сохранены,
+новых прямых зависимостей/исключений из проверки нет. Зафиксированная версия
+проверена по [PyPI](https://pypi.org/project/filelock/4.3.3/) и
+[changelog maintainer](https://py-filelock.readthedocs.io/en/latest/changelog.html).
+Локальный audit полного speech export:0known vulnerabilities. Speech scope44passed
+отдельно пересекается с основным набором; не складывать с CI. Новый exact CI обязателен.
 На VPS/Telegram/Google не обращались. Платных вызовов, backup/cleanup/quota changes,
 включения брифингов, merge и deployment0. Install scope5декабря18:58–19:58UTC
 истёк и не продлевался. Последнее известное production state — PR148/ad91ec0,
