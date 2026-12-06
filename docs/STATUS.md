@@ -1,5 +1,12 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+6 декабря — локально подготовлено измерение задержек Telegram/voice; НЕ УСТАНОВЛЕНО.
+Фиксированные slow-cycle timings без текста/секретов, audit/authority/send guards
+сохранены. Причина44сек ещё не доказана; это диагностика, не обещание ускорения.
+Локально96passed;2новых PG cases collected/NOT RUN (Docker unavailable), CI нового
+source впереди. VPS/paid/Google/briefings0, прежнее серверное окно истекло.
+[Изменения, проверки и дальнейшая приёмка](handoff/JARVIS_LATENCY_PROFILING_2026-12-06.md).
+
 5 декабря22:30МСК — **PR148/ad91ec0 установлен, свежий voice acceptance PASS**.
 Direct owner voice131179639 распознана верно: задачи на завтра2026-12-06,
 один queued/completed/answered/SENT, нет save/project picker/новой записи.

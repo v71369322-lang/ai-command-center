@@ -8,6 +8,7 @@ from sqlalchemy import create_engine, select, text, func
 from sqlalchemy.orm import Session
 
 from .config import Settings
+from .latency import stage, timed
 from .models import Approval, Audit, Base, Control, Outbox, Task
 
 ZERO = "0" * 64
@@ -52,7 +53,8 @@ class Store:
     def transaction(self):
         with Session(self.engine, expire_on_commit=False) as session, session.begin():
             # Single-owner F1: one global admission lock also serializes audit chain.
-            session.execute(select(Control).where(Control.id == 1).with_for_update()).scalar_one()
+            with stage('db.admission'):
+                session.execute(select(Control).where(Control.id == 1).with_for_update()).scalar_one()
             yield session
 
     @staticmethod
@@ -496,6 +498,7 @@ class Store:
             last = s.execute(select(Audit).order_by(Audit.sequence.desc()).limit(1)).scalar_one()
             return {"sequence": last.sequence, "digest": last.digest, "revision": self.settings.source_revision}
 
+    @timed('db.audit')
     def check_audit(self, s, anchor=None):
         previous, seen = ZERO, False
         # Validate every link, including historical edits, without constructing
