@@ -1,5 +1,20 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+6 декабря — **PR149/3fb1d69: итоговый CI SUCCESS, НЕ УСТАНОВЛЕНО**.
+Измерение slow-cycle stages без личного текста/идентификаторов/секретов;
+audit/authority/controls-first/UNCERTAIN/budget20 неизменны. Причина44сек ещё
+не доказана, скорость нового кода в production не измерена. CI47642563404/run268:
+3652passed/1skipped/1warning, все18new cases включены (16pure/2PG). Infra1014/
+speech44/local96 пересекаются и не прибавляются. Restore/restart/security/
+container/Ubuntu probes PASS, это не VPS acceptance. Source3fb1d699/merge45c774a0,
+treesfd0b7d13 совпадают. Первый CI267 остановил speech audit на filelock4.2.4;
+точечный hashed update4.3.3, остальные packages unchanged, ignores0, новый audit0.
+VPS/paid/Google/briefings/deployment0. DraftPR149 зависит от unmergedPR148;
+live last-knownPR148/ad91ec0, Stage3partial. Следующий этап требует нового
+серверного scope: fresh reconciliation/capacity/exact preparation, затем
+отдельное exact install approval и живой замер; старое окно не продлевалось.
+[Проверенный локальный этап и границы](handoff/JARVIS_LATENCY_PROFILING_2026-12-06.md).
+
 6 декабря — локально подготовлено измерение задержек Telegram/voice; НЕ УСТАНОВЛЕНО.
 Фиксированные slow-cycle timings без текста/секретов, audit/authority/send guards
 сохранены. Причина44сек ещё не доказана; это диагностика, не обещание ускорения.

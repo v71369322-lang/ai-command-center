@@ -1,0 +1,72 @@
+{
+  "ci_run": 47642563404,
+  "ci_number": 268,
+  "source_revision": "3fb1d699065dae01c84f20a5db4a2dd8aae8b27f",
+  "merge_ref": "45c774a0caf8a5a747b5c194d5bb55daaf13ef63",
+  "source_tree": "fd0b7d137d0b2c66c8e79bcf6fe984cd462c6aba",
+  "merge_tree": "fd0b7d137d0b2c66c8e79bcf6fe984cd462c6aba",
+  "ci_status": "SUCCESS",
+  "warning": "Starlette httpx TestClient deprecation",
+  "security_gates": {
+    "python_dependencies": 64,
+    "python_advisories": 0,
+    "npm_advisories": 0,
+    "bandit_medium_high": 0,
+    "bandit_reviewed_low": 126
+  },
+  "suite": {
+    "passed": 3652,
+    "skipped": 1,
+    "warnings": 1,
+    "seconds": 566.56
+  },
+  "new_tests": {
+    "pure": 16,
+    "postgresql": 2,
+    "included_in_full_suite": true
+  },
+  "overlapping_sets": {
+    "infra": 1014,
+    "speech": 44,
+    "local": 96,
+    "added_to_suite_total": false
+  },
+  "installed": false,
+  "vps_access_this_stage": false,
+  "paid_ai_calls": 0,
+  "google_calls": 0,
+  "briefing_activation": false,
+  "source_file_sha256": {
+    "src/command_center/latency.py": "20e52d1329beeb04f855055cfffc9c6f2bcdbe31c3c9c6f83633f1851efbda75",
+    "src/command_center/store.py": "dc2716c9e49db9d6a84d08d8cea7172c58e26641c6027b014567661518ffa1b1",
+    "src/command_center/telegram_bridge.py": "38f8c56aa6c8e2cab107eb484f8359e7f7226518e8be87d8f729b1f370ab937e",
+    "src/command_center/voice_worker.py": "213226bbfef6d53aba3beb3a3c2fe371c1f05f0086a63939d33e007db077d5db",
+    "uv.lock": "951be22e3286eed13a3c45b7721e7a6a4ee12b8c9257de5de20022e8619e2b48",
+    "requirements.speech.lock": "8e985cca2e8e229660d0e51b8820396380f8bb9920d3949ad3a203fb1dd82488"
+  },
+  "predecessor_source": "ad91ec0dd792fa2541029fa1b0d97cf036addd9e",
+  "security_repair": {
+    "package": "filelock",
+    "before": "4.2.4",
+    "after": "4.3.3",
+    "other_packages_changed": false,
+    "advisory_ignores_added": false,
+    "first_ci_run": 47642293498,
+    "first_ci_speech": "FAILED_DEPENDENCY_AUDIT",
+    "new_ci_speech": "PASS",
+    "known_speech_vulnerabilities_after": 0
+  },
+  "local_timing_check": {
+    "scope": "local_synthetic_cpu_only_no_database_or_network",
+    "audit_rows": 3000,
+    "samples_each": 15,
+    "median_ms": {
+      "baseline": 32.996,
+      "instrumented": 33.603
+    },
+    "production_latency_or_improvement_proven": false,
+    "all_links_rechecked_each_sample": true
+  },
+  "production_latency_or_improvement_proven": false,
+  "whole_stage3_complete": false
+}

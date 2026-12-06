@@ -1,5 +1,14 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+6 декабря — **PR149: диагностика задержек, CI SUCCESS, НЕ УСТАНОВЛЕНО**.
+3652passed/1skipped/1warning,18new cases included. Измеряются существующие этапы
+без личных данных/секретов; source/authority/audit guards сохранены. Speech
+filelock security pin обновлён, известные vulnerabilities0. Причина44s пока
+не установлена; живого ускорения не заявляем. Следующий ограниченный этап —
+новая серверная подготовка и exact approval для установки/измерения.
+Общий этап3 частичный; VPS/paid/Google/briefings0.
+[Итоговая проверка и продолжение](../handoff/JARVIS_LATENCY_PROFILING_2026-12-06.md).
+
 5 декабря22:30МСК — **PR148 установлен; fresh voice question/replay PASS**.
 Правильные распознавание и дата2026-12-06, нет новой записи/save/picker.
 Ack13.978s/full44.180s/queue→sent22.416s: один sample, ускорение не доказано,

@@ -1,5 +1,9 @@
 # Следующий локальный этап: измерить причины44секунд
 
+Итог: DraftPR149/source3fb1d69, CI268 SUCCESS,3652passed/1skipped/1warning.
+НЕ УСТАНОВЛЕНО; подробности exact source и merge-ref — в итоговом разделе ниже.
+Первые абзацы сохраняют ход первоначальной локальной проверки до завершения CI.
+
 6 декабря 2026. По заданию «продолжай разработку» добавлена ограниченная диагностика
 к существующим Telegram poller и offline voice worker. База — проверенный PR148
 sourcead91ec0 и его docs evidence checkpointdae0566; рабочая ветка
@@ -28,8 +32,8 @@ Docker daemon недоступен. Ruff src/tests/scripts/infra, API/coding con
 diff и current local credential guard PASS. Первые2pure tests падали из-за неверно
 вложенного pytest.raises в самом тесте; исправлены без изменения production guards.
 
-Итоговый CI нового exact source и merge-ref требуется перед выпуском; результат
-будет записан отдельно после завершения. Пока новый код НЕ УСТАНОВЛЕН.
+На первоначальном локальном checkpoint итоговый CI нового exact source и merge-ref
+ещё ожидался; его завершённый результат записан ниже. Новый код НЕ УСТАНОВЛЕН.
 
 Первый новый CI267/run47642293498 остановил speech job на dependency audit:
 filelock4.2.4,30advisories; image stage skipped, это не test PASS. Исправлен
@@ -49,3 +53,32 @@ filelock4.2.4,30advisories; image stage skipped, это не test PASS. Испр
 reconciliation/capacity/exact prepare/approval и новой voice acceptance. Только
 после реального измерения выбирать точное изменение скорости. Старые voice files
 не переигрывать; не повторять старый apply и не удалять архивы автоматически.
+
+## Итоговая проверка exact source
+
+[Draft PR149](https://github.com/v71369322-lang/ai-command-center/pull/149),
+source `3fb1d699065dae01c84f20a5db4a2dd8aae8b27f`, basePR148/ad91ec0,
+merge-ref `45c774a0caf8a5a747b5c194d5bb55daaf13ef63`.
+Оба tree `fd0b7d137d0b2c66c8e79bcf6fe984cd462c6aba` совпадают.
+[CI268/run47642563404](https://github.com/v71369322-lang/ai-command-center/actions/runs/47642563404)
+SUCCESS:3652passed/1skipped/1warning,566.56s. Все18new cases включены (16pure/2PG).
+Infra1014/speech44/local96 — пересекающиеся наборы, не суммируются.
+Единственное предупреждение — прежний Starlette httpx TestClient deprecation;
+переход test client на другую библиотеку в этот scope не включён.
+Full dependency/static gates, encrypted isolated restore/audit, migration/reply-loss
+reconciliation, container restart/persistence/cancellation, watchdog/runtime absence,
+permissions/hardening, Telegram fake Bot API+PG/Redis, mock coding/replay и Ubuntu
+prerequisite probes PASS. Это CI rootful/synthetic проверки, не доказательство
+rootless/systemd/phone/VPS acceptance. Mock AI/PR не является платным API/публикацией.
+
+Новый package runtime локально установлен по hash pin; повторный speech scope44PASS.
+Локальный CPU-only sample:15проверок каждого варианта,3000synthetic audit links,
+median raw32.996ms/instrumented33.603ms; все звенья заново проверялись. Это не DB/ASR/
+VPS benchmark и не доказательство ускорения. Производственная причина44s неизвестна.
+Новые диагностические строки используют прежнюю bounded rotation service logs;
+нового хранилища и неограниченного логирования нет.
+
+Итоговые документы сохранены в отдельной evidence-ветке после CI; проверенный
+application source/PR head не менялись ради записи SUCCESS. Git origin/HEAD/merge-ref
+повторно сверены. Source edits завершены, локальная рабочая копия чистая.
+[Filtered pins, тесты и границы](../operations/PR149_CI_2026-12-06.json).
