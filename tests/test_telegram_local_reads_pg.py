@@ -214,8 +214,13 @@ def test_intake_arriving_after_negative_hint_is_not_lost_or_long_polled(personal
     monkeypatch.setattr(bridge, '_apply_pending', apply)
     bridge.poll_once(timeout=20)
     with store.transaction() as session:
-        assert session.scalar(select(TelegramInbox)).state == 'DONE'
-        assert len(records(bridge, session)) == 1
+        # Personal records intentionally retain NEEDS_PLANNING, unlike a
+        # completed read. Prove the existing mutation path ran exactly once.
+        assert session.scalar(select(TelegramInbox)).state == 'NEEDS_PLANNING'
+        saved = list(records(bridge, session).values())
+        assert len(saved) == 1 and saved[0]['title'] == 'после пустой проверки'
+        assert saved[0]['category'] == 'idea'
+        assert session.scalar(select(TelegramDelivery)).state == 'SENT'
 
 
 def test_positive_hint_preserves_uncertain_recovery_without_resend(personal, store):
