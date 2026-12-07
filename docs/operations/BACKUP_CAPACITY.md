@@ -1,5 +1,17 @@
 # Проверка запаса и предложение ротации резервных копий
 
+7Dec11:47MSK: PR150 installed/обаVERIFIED. Новое exact owner window
+08:29:08–09:29:08UTC; сняты только4согласованных серверных дубликата31907648B.
+Fresh PC AEAD/exactSHA/four full restore proofs/interlocks PASS, отдельный
+retention journal VERIFIED. Прочие37архивов byte/SHA сохранены, quota512MiB
+unchanged. После удаления free72736273B, fresh3-copy forecast72446060B READY.
+Pre/automatic apply/post дают40архивов, used499121495B/free37749417B. Pre/post
+full rootless networkless audit restores и независимые PC decrypt PASS; installed
+checkpoint independentlyPCverified, acceptancepending честно сохранён. PC originals
+удалённых копий не удалять. На диске08:46:56UTC free8691843072B. Новая cleanup/
+quota expansion не разрешена; перед следующим выпуском fresh capacity check.
+[Exact4files, custody, recovery и журналы](../handoff/JARVIS_PR150_INSTALLED_2026-12-07.md).
+
 7Dec PR150 preparation: quota512MiB/all41archives/latest unchanged, delete0.
 Used496042287B/free40828625B; fresh RAM dump11593110B, stock3-copy forecast
 requires72049028B. Proposal4exactoldduplicates31907648B, projected free72736273B,

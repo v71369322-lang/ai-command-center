@@ -1,5 +1,23 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7декабря11:47МСК — **PR150/18f8380 УСТАНОВЛЕН; живой замер PENDING**.
+Новое exact окно08:29:08–09:29:08UTC: только4согласованных серверных дубликата
+31907648B сняты через retention interlocks/VERIFIED; PC originals/fresh AEAD/
+четыре full isolated restores PASS. Прочие37архивов сохранены+3новых, итог40,
+used499121495B/free37749417B/quota512MiB unchanged. Pre/post full rootless
+networkless restores и независимые PC decrypt PASS; encrypted installed checkpoint
+independently PC verified, text/voice_completeFalse. Один apply exit1, exacttarget
+уже работал; один stock reconcile, оба VERIFIED, runtime/binding unchanged,
+причина initialfailure UNPROVEN. PrimaryDB прежняя, все5running/noOOM/restart0,
+audit+ledgerPASS/normalhalt152/recoveryFalse/4/0/0, Telegramready/voicePAUSED.
+После userEsc ComputerUse0; owner/resume/fresh confirmation и text+directvoice
+запрошены, новых образцов нет. Голосовая готовность/скорость/replay НЕ ПОДТВЕРЖДЕНЫ.
+Personal/preferences/oldUNCERTAIN unchanged/counts_delta0. CI269/exacthead/merge-ref
+повторноSUCCESS; paid/Google/briefings0, Stage3partial. Без нового deployment
+осталось снять normal stop через настоящую owner confirmation и измерить новый
+вопрос. Окно не продлевать; baseline08:33:39UTC не сбрасывать.
+[Установка, копии, реальный blocker и точное продолжение](handoff/JARVIS_PR150_INSTALLED_2026-12-07.md).
+
 7декабря08:38МСК — **PR150 exact candidate/PC review package PASS; НЕ УСТАНОВЛЕН**.
 Новое preparation окно05:26:06–06:26:06UTC. Imagesdb8d1572/84413b1f собраны из
 source18f8380,10module pins independentlychecked; stockprepare/inspect PASS,

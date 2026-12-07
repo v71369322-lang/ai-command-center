@@ -1,5 +1,15 @@
 # Измерение задержек Telegram и offline voice
 
+7Dec11:47MSK: exact PR150/18f8380 установлен/обаVERIFIED. Profiler и полные
+audit guards сохранены, module pins PASS. Живых sample после установки пока нет:
+normalhalt152/voicePAUSED требует настоящей owner/resume confirmation, затем
+новый text+directvoice. После userEsc ComputerUse0. Ускорение PR150, full SENT/
+queue→SENT/ASR и DONE replay PENDING; прошлые46.335s voice и17.954s text относятся
+кPR149. Не объявлять paused/idle cycles замером ответа. Read-only helper фильтрует
+не более200строк на сервис, rawlogs/личныйтекст/credentials не возвращает; intervals
+nested/inclusive, их не складывать. Paid/Google/briefings0.
+[Установка и точное продолжение живой проверки](../handoff/JARVIS_PR150_INSTALLED_2026-12-07.md).
+
 PR150/source18f8380: итоговый CI269SUCCESS/3663passed/1skipped/2warnings,
 включая9new real PG cases. Объединение транзакций ниже проверено с настоящими
 Control locks, исторической порчей и revocation; НЕ УСТАНОВЛЕНО. Сам profiler,

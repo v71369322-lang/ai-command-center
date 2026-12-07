@@ -1,5 +1,16 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+7декабря — **PR150 установлен, приёмка скорости ещё ожидается**.
+Exact18f8380/обаVERIFIED, pre/post restore/PCcustody PASS, только4согласованные
+копии сняты/остальные37сохранены+3новых. После stock install normalhalt152:
+Telegramready/voicePAUSED. Ownerresume/fresh confirmation и новый text+directvoice
+запрошены; после userEsc ComputerUse0. Нельзя считать голос готовым или объявлять
+ускорение по старым46.335s PR149. Личные данные неизменны, paid/Google/briefings0.
+Этап3 остаётся частичным. Ближайшее — живой вопрос/replay без новой установки,
+затем ограниченная доработка по фактическим timings; дальнейшие память/нагрузка/
+проактивность не заменяются очередным deployment.
+[Установка, текущий blocker и сохранённый маршрут](../handoff/JARVIS_PR150_INSTALLED_2026-12-07.md).
+
 7декабря — **PR150 подготовлен и защищённый PC package проверен; не установлен**.
 Рабочий PR149 сохранён. Единственный install blocker — backup capacity:
 четыре старых exact duplicate archives уже protectedPC/decrypt/full isolated
