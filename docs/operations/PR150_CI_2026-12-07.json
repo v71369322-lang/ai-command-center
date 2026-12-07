@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "status": "FINAL_CI_SUCCESS_NOT_INSTALLED",
+  "pr": 150,
+  "source_revision": "18f8380e688a5fa2a44786279ffc2f815a5eac07",
+  "merge_ref": "b939aa9aea2a2d0b08f02da4a8e3f6ea6fe58936",
+  "source_and_merge_tree": "632bd8248a5020f67ab245bca5402845ca55af70",
+  "base_branch": "codex/voice-latency-profiling",
+  "base_revision": "3fb1d699065dae01c84f20a5db4a2dd8aae8b27f",
+  "development_start": "c53eb689fc43b693850841cbb7422460490fd585",
+  "ci_run": 47750659962,
+  "ci_run_number": 269,
+  "ci_conclusion": "success",
+  "jobs": [
+    {
+      "id": 146402480649,
+      "name": "synthetic",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "conclusion": "success"
+        },
+        {
+          "name": "Locked dependencies and static checks",
+          "conclusion": "success"
+        },
+        {
+          "name": "Final clean-source tests and container smoke",
+          "conclusion": "success"
+        },
+        {
+          "name": "Ubuntu 24.04 deployment prerequisites (not a VPS test)",
+          "conclusion": "success"
+        },
+        {
+          "name": "Stop only owned synthetic services",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 146402480877,
+      "name": "speech",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "conclusion": "success"
+        },
+        {
+          "name": "Optional offline speech runtime and dependency audit",
+          "conclusion": "success"
+        },
+        {
+          "name": "Source-pinned optional speech image",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "full_suite": {
+    "passed": 3663,
+    "skipped": 1,
+    "warnings": 2,
+    "seconds": 593.22,
+    "new_cases_included": 11,
+    "new_pure": 2,
+    "new_postgresql": 9
+  },
+  "overlapping_sets_not_added": {
+    "infra_passed": 1014,
+    "infra_seconds": 54.55,
+    "speech_passed": 44,
+    "speech_seconds": 0.69,
+    "local_pure_passed": 55
+  },
+  "warnings": [
+    "StarletteDeprecationWarning: existing httpx TestClient integration",
+    "Pydantic UnsupportedFieldAttributeWarning: task_id alias in existing owner password parallel-attempt test"
+  ],
+  "security": {
+    "python_dependencies": 64,
+    "python_advisories": 0,
+    "npm_advisories": 0,
+    "bandit_medium_high": 0,
+    "bandit_reviewed_low": 126
+  },
+  "verified_changes": {
+    "successful_worker_full_audit_scans_before": 4,
+    "successful_worker_full_audit_scans_after": 3,
+    "local_answer_full_audit_scans_before": 2,
+    "local_answer_full_audit_scans_after": 1,
+    "source_profile_checks_atomic_with_publication": true,
+    "local_render_finish_share_audited_control_transaction": true,
+    "full_history_verification_retained": true,
+    "audit_cache_added": false,
+    "calendar_before_after_network_checks_retained": true,
+    "control_lock_across_external_io": false,
+    "source_epoch_leadership_guards_retained": true,
+    "controls_first_20_delivery_budget_uncertain_unchanged": true
+  },
+  "new_pg_coverage": [
+    "Competing NOWAIT Control acquisition blocked between source check and publication",
+    "Source modification and profile revocation at publication boundary block proposal",
+    "Local task answer and clarification render under the verified Control lock, once",
+    "First/middle/last historical audit corruption rejected before reply",
+    "Runtime revocation after audit blocks local render"
+  ],
+  "local_postgresql": "NOT RUN: DockerDesktopLinuxEngine unavailable",
+  "real_postgresql_verification": "PASSED IN CI with synthetic audio and mock Bot API",
+  "ci_is_not_vps_rootless_systemd_phone_acceptance": true,
+  "production_latency_measured": false,
+  "production_speed_improvement_proven": false,
+  "installed": false,
+  "vps_operations_this_scope": 0,
+  "merge_performed": false,
+  "paid_calls": 0,
+  "google_calls": 0,
+  "calendar_writes": 0,
+  "briefing_activation": false,
+  "whole_stage3_complete": false,
+  "remaining": "Fresh authorized exact server preparation/install and direct owner voice latency measurement; existing PR149 is the last verified installed source.",
+  "changed_module_sha256": {
+    "telegram_voice_transcripts": "c83bcd17ee04e94402df8028b697373b6e180a099e65733cdaabac4033a083cd",
+    "voice_worker": "5fe6f44e27cf3b19d4e329064d4288ecb8f1bfb164688ca2f7915856fadd334d",
+    "voice_read_queries": "b1010bdccab7fd4d73cefa1f4817ce63cfab27a7226ef39ebbadc17d95d11738"
+  },
+  "additional_ci_gates": {
+    "encrypted_networkless_restore_audit": "PASS",
+    "actual_migration_reply_loss_reconciliation": "PASS",
+    "api_verifier_closed_web": "PASS",
+    "restart_persistence_cancellation": "PASS",
+    "watchdog_confirmed_runtime_absence": "PASS",
+    "permissions_secret_mount_loopback": "PASS",
+    "telegram_fake_bot_api_container": "PASS",
+    "closed_profile_backup_restore_recreate": "PASS",
+    "first_experiment_config_byte_pins": "PASS",
+    "ubuntu_distinct_uids_mailbox_duplicate": "PASS",
+    "ubuntu_install_readonly_inspection_key_expiry": "PASS",
+    "ubuntu_pinned_image_prerequisites": "PASS"
+  }
+}

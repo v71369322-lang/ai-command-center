@@ -1,5 +1,20 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7декабря — **PR150/18f8380: итоговый CI SUCCESS, НЕ УСТАНОВЛЕНО**.
+Убраны два повторных перехода на local voice path: worker full audits4→3,
+local answer2→1. Source/profile guard атомарен с publication под тем же Control
+lock; полный исторический audit, stop/epoch/leadership/source, Calendar before/
+after HTTP, controls-first/budget20/UNCERTAIN сохранены. CI47750659962/run269:
+3663passed/1skipped/2warnings, все11new cases включены (2pure/9PG),593.22s.
+Infra1014/speech44/local55 не прибавляются. Restore/migration/reply-loss/restart/
+permissions/Telegram mock/container/Ubuntu gates PASS; Python/npm advisories0,
+BanditMH0. Warnings Starlette TestClient и Pydantic alias сохранены. Source18f8380/
+mergeb939aa9/общий tree632bd824 сверены, PR150 зависит от unmergedPR149.
+Docker локально unavailable, PG выполнен в CI. VPS/merge/paid/Google/briefings0;
+последний проверенный live sourcePR149. Реальное ускорение нового кода не измерено,
+Stage3partial. Далее отдельная exact server preparation/approval/live voice.
+[Реализация, итоговый CI и границы выпуска](handoff/JARVIS_ATOMIC_VOICE_PUBLICATION_2026-12-07.md).
+
 7декабря — локально подготовлено объединение voice проверки и публикации под
 одним Control lock: worker full audit scans4→3/local answer2→1, без TTL cache,
 ослабления исторического аудита или полномочий. Source/profile проверены атомарно

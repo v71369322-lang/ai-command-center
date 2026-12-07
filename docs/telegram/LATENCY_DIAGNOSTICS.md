@@ -1,5 +1,11 @@
 # Измерение задержек Telegram и offline voice
 
+PR150/source18f8380: итоговый CI269SUCCESS/3663passed/1skipped/2warnings,
+включая9new real PG cases. Объединение транзакций ниже проверено с настоящими
+Control locks, исторической порчей и revocation; НЕ УСТАНОВЛЕНО. Сам profiler,
+Store.check_audit и транспортные guards не менялись. Новый живой замер впереди.
+[Итоговый CI и границы](../handoff/JARVIS_ATOMIC_VOICE_PUBLICATION_2026-12-07.md).
+
 Локальная доработка7декабря объединяет source/profile проверки worker с полностью
 проверенной транзакцией публикации, а local voice render/finish — с полностью
 проверенной транзакцией collector. Worker full scans4→3, local answer2→1;
