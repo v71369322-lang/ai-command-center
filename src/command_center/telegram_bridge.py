@@ -483,6 +483,9 @@ class TelegramBridge:
                     # same Control lock still covers intake, render and outbox.
                     # Existing RECEIVED rows retain normal recovery/source checks.
                     self.guard()
+                    from .calendar_dialogue import handle_locked
+                    if handle_locked(self, session, iid, intent['text']):
+                        raise Denied('telegram_local_read_dispatch_changed')
                     from .voice_read_queries import local_render
                     reply = local_render(self, session, local_read)
                     self.guard()

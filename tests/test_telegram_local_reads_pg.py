@@ -65,6 +65,33 @@ def test_new_mutation_keeps_durable_intake_and_existing_separate_apply(personal,
         assert len(records(bridge, session)) == 1
 
 
+def test_local_read_preserves_active_meeting_context(personal, store, monkeypatch):
+    from command_center.calendar_dialogue import UPDATED
+    bridge, _ = personal
+    schedule(store)
+    bridge.receive(message(1, 'Запиши мне завтра встречу'))
+    audits = counted_audit(store, monkeypatch)
+    bridge.receive(message(2, 'Мои задачи'))
+    assert len(audits) == 1
+    with store.transaction() as session:
+        history = list(session.scalars(select(Audit).where(Audit.event['kind'].as_string() == UPDATED)))
+        assert len(history) == 1 and history[0].event['state'] == 'OPEN'
+        assert records(bridge, session) == {}
+
+
+def test_local_read_does_not_skip_semantic_meeting_history_validation(personal, store):
+    from command_center.calendar_dialogue import UPDATED
+    bridge, _ = personal
+    with store.transaction() as session:
+        store.audit(session, UPDATED, 'owner', profile=bridge.profile,
+                    fields={}, fields_hash='f' * 64, state='OPEN')
+    with pytest.raises(Denied, match='calendar_dialogue_history_invalid'):
+        bridge.receive(message(1, 'Мои задачи'))
+    with store.transaction() as session:
+        assert session.scalar(select(func.count()).select_from(TelegramInbox)) == 0
+        assert session.scalar(select(func.count()).select_from(TelegramDelivery)) == 0
+
+
 def test_existing_received_read_keeps_recovery_path(personal, store, monkeypatch):
     bridge, _ = personal
     with monkeypatch.context() as patch:
