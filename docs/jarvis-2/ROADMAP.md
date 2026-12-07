@@ -1,5 +1,11 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+7 декабря — PR151 подготовлен к установке: exact images/pins/stock candidate и
+защищённый пакет на ПК проверены. Установка ожидает отдельного разрешения на
+5 конкретных старых дубликатов и exact выпуск; все5 full isolated restores PASS,
+на сервере по-прежнему рабочий PR150. Новый live speedup не измерен, этап3 частичный.
+[Готовый пакет и конкретный план](../handoff/JARVIS_PR151_PREPARATION_2026-12-07.md).
+
 7декабря — **PR151: локальные вопросы и polling, CI SUCCESS, не установлен**.
 Меньше повторных Control admissions/full audit scans для local list/deadline
 text и пустых recovery очередей, без cache/ослабления истории или новых прав.

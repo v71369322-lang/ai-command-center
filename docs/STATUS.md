@@ -1,5 +1,15 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7 декабря — **PR151: точный кандидат и защищённый PC package проверены; не установлен**.
+Source6c5853d/candidateb556deb7/preparation7b12b4b9, CI271 SUCCESS повторно сверен.
+Новые app/speech образы и11 module pins PASS, stock prepare/inspect PASS.
+Работает PR150/обаVERIFIED, те же5 контейнеров/primary DB/noOOM/restart0,
+audit+ledger PASS/OPEN153/4/0/0, Telegramready/voiceIDLE. Все40 архивов/latest
+и quota512МиБ сохранены. Capacity blocker: stock предлагает5 старых дубликатов,
+43755129B; все originals уже protectedPC/AEAD/full isolated restore PASS.
+Удалено0, apply0, paid/Google/briefings0. Новая скорость не измерена, этап3 частичный.
+[Пакет, пять exact файлов, план установки и восстановления](handoff/JARVIS_PR151_PREPARATION_2026-12-07.md).
+
 7декабря — **Draft PR151: меньше проверок для локальных вопросов и пустых очередей;
 итоговый CI SUCCESS, НЕ УСТАНОВЛЕНО**. Source6c5853d/basePR150/merge921e6e15,
 общий tree625d0e61. Новый local list/deadline intake/render/outbox под одним

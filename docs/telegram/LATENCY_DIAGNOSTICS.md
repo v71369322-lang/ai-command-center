@@ -1,5 +1,11 @@
 # Измерение задержек Telegram и offline voice
 
+7 декабря — PR151 подготовлен к установке: exact images/pins/stock candidate и
+защищённый пакет на ПК проверены. Установка ожидает отдельного разрешения на
+5 конкретных старых дубликатов и exact выпуск; все5 full isolated restores PASS,
+на сервере по-прежнему рабочий PR150. Новый live speedup не измерен, этап3 частичный.
+[Готовый пакет и конкретный план](../handoff/JARVIS_PR151_PREPARATION_2026-12-07.md).
+
 7декабря PR151/source6c5853d: для нового local list/deadline text intake/render/
 outbox теперь один fully audited Control transaction (3full scans→1). Свежие
 scoped EXISTS hints убирают2пустых recovery admissions; каждый poll snapshot
