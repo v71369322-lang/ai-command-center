@@ -1,5 +1,17 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+7декабря — **PR151: локальные вопросы и polling, CI SUCCESS, не установлен**.
+Меньше повторных Control admissions/full audit scans для local list/deadline
+text и пустых recovery очередей, без cache/ослабления истории или новых прав.
+Meeting/mixed/mutations/recovery сохраняют прежние handlers. New17pure/16PG
+cases PASS; CI2713696passed/1skip/1warning, container/restore/watchdog/Ubuntu PASS.
+Local2executor failures безDocker сохранены отдельно; полный CI с prerequisites
+прошёл. Реальная новая скорость ещё не измерена. Общий этап3 остаётся частичным;
+это ограниченная доработка надёжности/скорости, не закрытие памяти, нагрузок и
+проактивности. Далее exact release preparation и свежий замер по новому scope.
+VPS/install/merge/paid/Google/briefings0.
+[Код, проверки, границы и продолжение](../handoff/JARVIS_LOCAL_READ_ADMISSION_2026-12-07.md).
+
 7декабря — **PR150 normalresume/text/свежийvoice/replay проверены**.
 Встроенный Telegram работает, ownerconfirmation далаOPEN153 без платных прав.
 Голосовой вопрос о задачах на завтра получает ответ без сохранения/picker;

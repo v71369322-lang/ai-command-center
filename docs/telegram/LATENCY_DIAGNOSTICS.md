@@ -1,5 +1,16 @@
 # Измерение задержек Telegram и offline voice
 
+7декабря PR151/source6c5853d: для нового local list/deadline text intake/render/
+outbox теперь один fully audited Control transaction (3full scans→1). Свежие
+scoped EXISTS hints убирают2пустых recovery admissions; каждый poll snapshot
+всё равно проверяет всю историю. Positive hint не authority; negative-hint race
+не теряет intake и не уходит в long poll. Meeting history, mutations, старый
+RECEIVED recovery и остальные reads сохраняют обычный путь. Store.check_audit,
+sender/UNCERTAIN/source/epoch/lease/fencing unchanged. New17pure/16PG cases PASS,
+CI2713696passed/1skip/1warning плюс отдельные infra/speech/container gates PASS.
+**Не установлен; новый live speedup не измерен.** Paid/Google/briefings/VPS0.
+[Точный scope, pins, проверки и дальнейшая подготовка](../handoff/JARVIS_LOCAL_READ_ADMISSION_2026-12-07.md).
+
 7Dec PR150 freshvoice/text/replay PASS. Сопоставление по audit/delivery показало:
 новый voice server intake→SENT32.684s/ack16.357s/queue→SENT16.332s, Telegram45s;
 обычный text послеbacklog20.439s послеintake/31s поTelegram; recoverytext22.672s/

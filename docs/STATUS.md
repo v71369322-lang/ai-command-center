@@ -1,5 +1,22 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7декабря — **Draft PR151: меньше проверок для локальных вопросов и пустых очередей;
+итоговый CI SUCCESS, НЕ УСТАНОВЛЕНО**. Source6c5853d/basePR150/merge921e6e15,
+общий tree625d0e61. Новый local list/deadline intake/render/outbox под одним
+полностью проверенным Control lock (3audit scans→1); writes/Calendar/mixed/
+meeting context и старые RECEIVED сохраняют существующие handlers. Read-only
+EXISTS hints убирают2пустых admission передpoll, но каждая poll snapshot всё
+равно проверяет всю историю подControl. Negative-hint race коротко pollится и
+не теряет intake; positive hints не полномочия. Store.check_audit/transport/
+controls-first/общий20/UNCERTAIN/source/epoch/lease/fencing unchanged.
+Host42pure/new16PG PASS; expanded425pass/2failed безDocker в узком harness,
+ошибки сохранены. CI271:3696passed/1skipped/1warning, infra1014/speech44 отдельно;
+executor/container/restore/migration/watchdog/Ubuntu gates PASS. Python/npm/speech
+advisories0/Bandit medium-high0/reviewedLOW126; source/merge tree совпадает. Локальные
+synthetic PG/Redis остановлены, CRM и VPS не изменялись. Новая скорость на VPS
+не измерена, paid/Google/briefings0, общий этап3 частичный.
+[Изменение, проверки и дальнейшая подготовка](handoff/JARVIS_LOCAL_READ_ADMISSION_2026-12-07.md).
+
 7декабря12:50МСК — **PR150 text/fresh voice/read-only replay PASS, OPEN153**.
 Встроенная Telegram вкладка подключена штатным Browser runtime; настоящая fresh
 owner confirmation сняла normal stop. Новый read-only VPS scope09:38:53–10:38:53UTC,

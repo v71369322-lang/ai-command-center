@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "status": "PR151_FINAL_CI_SUCCESS_NOT_INSTALLED",
+  "pr": 151,
+  "url": "https://github.com/v71369322-lang/ai-command-center/pull/151",
+  "branch": "codex/telegram-local-read-admission",
+  "source_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+  "merge_ref": "921e6e15f3679c9c8880763c68ec488960fa6019",
+  "tree": "625d0e6152cbdc53d25dae3af94a9f922f9080b4",
+  "base_branch": "codex/telegram-audit-latency",
+  "base_revision": "18f8380e688a5fa2a44786279ffc2f815a5eac07",
+  "ci": {
+    "id": 47837206599,
+    "number": 271,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/v71369322-lang/ai-command-center/actions/runs/47837206599",
+    "tested_revision": "921e6e15f3679c9c8880763c68ec488960fa6019",
+    "tested_tree_equals_source_tree": true,
+    "synthetic_job": 146691341783,
+    "speech_job": 146691342573,
+    "main_suite": {
+      "passed": 3696,
+      "skipped": 1,
+      "failed": 0,
+      "warnings": 1,
+      "seconds": 595.28,
+      "warning": "Starlette TestClient/httpx deprecation"
+    },
+    "infra_passed": 1014,
+    "speech_passed": 44,
+    "speech_seconds": 0.52,
+    "source_pinned_speech_image_import": "passed",
+    "dependency_audits": {
+      "python_advisories": 0,
+      "python_dependencies": 64,
+      "npm_advisories": 0,
+      "speech_advisories": 0,
+      "bandit_medium_high": 0,
+      "bandit_reviewed_low": 126
+    },
+    "gates_passed": [
+      "ruff_contract_exports_web_build_current_synthetic_credential_scan",
+      "encrypted_backup_isolated_networkless_restore_interlock_audit",
+      "old_release_migration_reply_loss_reconciliation_once_boot_preservation",
+      "container_api_worker_approval_verifier_closed_web",
+      "restart_persistence_cancellation_new_work",
+      "sigkill_independent_watchdog_runtime_absence_exact_resume",
+      "f2_coding_failed_checks_repair_independent_replay_mock_pr",
+      "runtime_permissions_secret_mounts_loopback",
+      "telegram_fake_bot_api_actual_pg_redis_worker_broker_coding_report",
+      "closed_profile_backup_restore_recreate_restart",
+      "first_experiment_profile_boundaries_pins",
+      "ubuntu_synthetic_operator_mailbox_duplicate_and_root_inspection",
+      "ubuntu_24_04_networkless_readonly_prerequisites"
+    ],
+    "runner_warnings": "Node punycode and Node20 action deprecation notices retained in CI logs",
+    "production_or_rootless_systemd_acceptance": false
+  },
+  "local": {
+    "pr": 151,
+    "head": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "merge": "921e6e15f3679c9c8880763c68ec488960fa6019",
+    "tree": "625d0e6152cbdc53d25dae3af94a9f922f9080b4",
+    "base": "18f8380e688a5fa2a44786279ffc2f815a5eac07",
+    "local_test_image": "sha256:6aa8601b8850ef578712de37dbd5fb6675d448daef5fa362d6052f07eec073e7",
+    "pins": {
+      "src/command_center/telegram_bridge.py": "08b2160b0cbd7f1c9a9625f0a8b150bea912b60d9ba26ec50a02b983829ca89e",
+      "src/command_center/telegram_local_reads.py": "1e373ae1079c877c0769cddfb829a10238ee7d4df86be41e03f9591417069c5a",
+      "src/command_center/store.py": "dc2716c9e49db9d6a84d08d8cea7172c58e26641c6027b014567661518ffa1b1",
+      "src/command_center/voice_read_queries.py": "b1010bdccab7fd4d73cefa1f4817ce63cfab27a7226ef39ebbadc17d95d11738",
+      "src/command_center/voice_worker.py": "5fe6f44e27cf3b19d4e329064d4288ecb8f1bfb164688ca2f7915856fadd334d",
+      "src/command_center/telegram_service.py": "b9ee19721dc02ae1463ef78092f4b875ceb8a5f9b385afe324568124db441a9c"
+    },
+    "host_pure": {
+      "passed": 42,
+      "seconds": 0.64
+    },
+    "new_linux_pg": {
+      "passed": 16,
+      "warnings": 1,
+      "seconds": 5.99
+    },
+    "expanded_linux_pg": {
+      "passed": 425,
+      "failed": 2,
+      "warnings": 1,
+      "seconds": 165.26,
+      "failures": [
+        "test_complete_service_approval_execution_and_notification[False]",
+        "test_complete_service_approval_execution_and_notification[True]"
+      ],
+      "failure_cause": "Test harness intentionally has no Docker executable/socket/executor image. The complete CI has those prerequisites; local failures are not called skipped or passed."
+    },
+    "local_project": "acc-f1-latency-dev",
+    "local_test_containers_stopped": true,
+    "vps_actions": 0,
+    "deployments": 0,
+    "paid_calls": 0,
+    "google_calls": 0,
+    "briefings": 0
+  },
+  "overlapping_suites_not_added": true,
+  "new_cases": {
+    "pure": 17,
+    "postgresql": 16
+  },
+  "limits": {
+    "vps_actions": 0,
+    "deployments": 0,
+    "merge": 0,
+    "paid_calls": 0,
+    "google_calls": 0,
+    "briefings": 0,
+    "new_model_or_schema_or_service": false,
+    "production_speedup_measured": false,
+    "whole_stage3_complete": false
+  }
+}
