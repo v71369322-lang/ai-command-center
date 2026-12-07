@@ -1,5 +1,22 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7 декабря06:57МСК — **PR149 fresh owner VOICE acceptance/replay PASS**.
+Новое read-only окно03:52:34–04:52:34UTC, старый install grant не продлевался.
+Прямой вопрос распознан верно, ответ на завтра2026-12-08, один queued/completed/
+answered/SENT/intakeDONE, без save/picker/new record. Ack13.406s/full46.335s/
+queue→sent20.540s — ускорение не доказано. Точный decoder cycle: ASR0.369s/
+download0.460s,4audit checks9.036s/admission5.954s. В replycycle5audit11.422s/
+admission11.283s/send0.408s; интервалы вложенные, фон послеSENT не считать задержкой.
+Основная следующая доработка — audit/admission path, модель этим sample не менять.
+Readonly DONE replay/new process:0provider/update/delivery/audit, live restart0.
+Personal/preferences/oldUNCERTAIN unchanged/counts_delta0. Оба VERIFIED/те же5IDs/
+images/start/primaryDB/noOOM/restart0, audit+ledgerPASS/OPEN150/4/0/0, fresh ready/IDLE.
+Все41архива/latest/quota512MiB unchanged/free40828625B. Новый protectedPC diagnostic
+companion independentlyverified, исторический encrypted pending checkpoint сохранён.
+CI268/head/merge-ref unchangedSUCCESS. Apply/reconcile/backup/delete/paid/Google/
+briefings/source edits0 в этом scope. Этап3 частичный; исправление скорости впереди.
+[Свежий голос, измеренные участки и доказательства](handoff/JARVIS_PR149_VOICE_ACCEPTED_2026-12-07.md).
+
 6 декабря18:28МСК — **PR149/3fb1d69 УСТАНОВЛЕН; text PASS, fresh voice PENDING**.
 Новое точное окно15:04:20–16:04:20UTC: удалены только5согласованных дубликатов
 38618061B, copies на protectedPC/decrypt/five full isolated restores PASS,

@@ -1,5 +1,14 @@
 # Измерение задержек Telegram и offline voice
 
+7декабря fresh owner voice PR149 acceptance/replay PASS. Ack13.406s/full46.335s,
+queue→sent20.540s; дата8декабря верна, новых записей нет. В точно сопоставленном
+workcycle ASR0.369s/download0.460s,4audit checks9.036s/admission5.954s; root17.187s.
+Replypollcycle:5audit checks11.422s/admission11.283s/send0.408s, root31.408s
+включает фон послеSENT. Интервалы вложенные; не складывать и не объявлять root
+временем ответа. Один образец показывает значимые расходы audit/admission,
+не доказывает ускорение/SLA/причину каждого исключения. Модель не менялась.
+[Измерения, midnight-aware probe, replay и сохранность](../handoff/JARVIS_PR149_VOICE_ACCEPTED_2026-12-07.md).
+
 6декабря PR149/source3fb1d69 установлен по отдельному часовому разрешению.
 Text acceptance PASS: intake→observed SENT17.954s, правильная дата7декабря,
 без новой записи. В соответствующем pollcycle6полных audit checks17.361s,
