@@ -1,5 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7 декабря — **PR151/source6c5853d УСТАНОВЛЕН, обе VERIFIED**.
+Новое exact окно15:55:55–16:55:55UTC; только5 согласованных копий сняты43755129B,
+PC originals сохранены/fresh decrypt+5 full restores PASS. Прочие35 сохранены+3новых,
+всего38/quota512МиБ unchanged; fresh pre/post restore+PC custody PASS.
+Apply1/exit1, exacttarget уже работал; один stock reconcile, runtime/binding unchanged,
+initial cause UNPROVEN. Primary DB прежняя, все5running/noOOM/restart0,11pins PASS.
+Ранний health failure из-за ещё работающего disposable restore сохранён;
+после его завершения тот же guard PASS. Text PASS, fresh voice FAILED: 2 UNCERTAIN deliveries.
+Paid/Google/briefings0; этап3 частичный.
+[Установка, копии, реальные проверки и продолжение](handoff/JARVIS_PR151_INSTALLED_2026-12-07.md).
+
 7 декабря — **PR151: точный кандидат и защищённый PC package проверены; не установлен**.
 Source6c5853d/candidateb556deb7/preparation7b12b4b9, CI271 SUCCESS повторно сверен.
 Новые app/speech образы и11 module pins PASS, stock prepare/inspect PASS.
