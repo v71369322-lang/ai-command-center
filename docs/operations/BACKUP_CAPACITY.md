@@ -1,5 +1,13 @@
 # Проверка запаса и предложение ротации резервных копий
 
+7Dec PR150 live acceptance: все40прежних DBarchives/latest/byteSHA сохранены,
+used499121495B/free37749417B/quota512MiB unchanged; backup/restore/delete0 в новом
+read-only scope09:38:53–10:38:53UTC. ProtectedPC диагностические metadata дополняют
+предыдущие pre/post restore proofs. Исторический encrypted pending checkpoint
+сохранён без перезаписи; новый recoverycipher/DBbackup не создавались, backup key
+в этой фазе не читался. Перед следующим выпуском нужна новая capacity проверка.
+[Точная приёмка и границы custody](../handoff/JARVIS_PR150_VOICE_ACCEPTED_2026-12-07.md).
+
 7Dec11:47MSK: PR150 installed/обаVERIFIED. Новое exact owner window
 08:29:08–09:29:08UTC; сняты только4согласованных серверных дубликата31907648B.
 Fresh PC AEAD/exactSHA/four full restore proofs/interlocks PASS, отдельный

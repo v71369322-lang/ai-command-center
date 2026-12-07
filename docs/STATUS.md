@@ -1,5 +1,26 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7декабря12:50МСК — **PR150 text/fresh voice/read-only replay PASS, OPEN153**.
+Встроенная Telegram вкладка подключена штатным Browser runtime; настоящая fresh
+owner confirmation сняла normal stop. Новый read-only VPS scope09:38:53–10:38:53UTC,
+старое install окно не продлевалось. Source18f8380/обаVERIFIED/те же5IDs/images/
+start/primaryDB/noOOM/restart0, десять module SHA PASS, audit+ledgerPASS/4/0/0.
+Fresh directvoice правильно отвечает на8декабря: server intake→SENT32.684s/
+queue→SENT16.332s/ack16.357s, Telegram send→reply45s. Текст без backlog31s поTelegram,
+20.439s послеintake; первый text приresume/backlog62s/22.672s. Ранний вывод «6s»
+был неверным сопоставлением старого voice-ответа и исправлен. ASR0.184s, главные
+оставшиеся затраты audit/admission и pre-intake polling; один sample неSLA.
+Один completion накаждыйиз2voice, no save/picker/new record. DONEreplay в новом
+read-only процессе0provider/update/delivery/audit. Personal/preferences/oldUNCERTAIN
+baseline unchanged/counts_delta0. CI269/exacthead/merge-ref unchangedSUCCESS.
+Все40архивов/latest/used499121495B/free37749417B/quota512MiB unchanged. Paid/
+Google/briefings0; apply/reconcile/restart/backup/delete/serverfilewrites0 в этомscope.
+Readiness: два full probe failures, один strict PASS, latest targeted ready7.774s;
+failed проверки не переименованы вPASS. Старый pendingcipher сохранён, новое
+диагностическое metadata дополнение на protectedPC. Тяжёлые probes прекращены,
+скорость всё ещё требует доработки; общий этап3 частичный.
+[Измерения, Browser, проверки и следующий ограниченный приоритет](handoff/JARVIS_PR150_VOICE_ACCEPTED_2026-12-07.md).
+
 7декабря11:47МСК — **PR150/18f8380 УСТАНОВЛЕН; живой замер PENDING**.
 Новое exact окно08:29:08–09:29:08UTC: только4согласованных серверных дубликата
 31907648B сняты через retention interlocks/VERIFIED; PC originals/fresh AEAD/

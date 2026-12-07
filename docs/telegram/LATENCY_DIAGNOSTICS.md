@@ -1,5 +1,21 @@
 # Измерение задержек Telegram и offline voice
 
+7Dec PR150 freshvoice/text/replay PASS. Сопоставление по audit/delivery показало:
+новый voice server intake→SENT32.684s/ack16.357s/queue→SENT16.332s, Telegram45s;
+обычный text послеbacklog20.439s послеintake/31s поTelegram; recoverytext22.672s/
+62s соответственно. Первое заявление «6s text» ошибочно относилось к старому
+voice-ответу; исправлено. Старый ожидавший pausevoice841.401s не speed sample.
+Worker3full audits6.869s/admission3.355s/ASR0.184s/download0.527s/propose4.976s,
+root12.204s. Replycycle8audit19.378s/admission13.364s/collect9.537s/2sends0.638s,
+root43.565s включает intake/ack/фон послеSENT. Nested/inclusive, не складывать.
+PR149 servervoice46.335s vs32.684s теперь — два образца, неSLA/статистика. Следующий
+приоритет pre-intake polling/full audit/admission; ASR model не менять по sample.
+Filter102cycles/28failedflags и208/46пересекаются, не суммировать; failedcycle не
+означает failedrequest, причины всехflags не классифицированы. Строгий final PASS
+и2readiness failures сохранены раздельно, позднее targetedfreshready PASS. Paid/
+Google/briefings0; код/guards/CI unchanged. Тяжёлые probes после проверки остановлены.
+[Сопоставление UI/серверных времён и проверяемые границы](../handoff/JARVIS_PR150_VOICE_ACCEPTED_2026-12-07.md).
+
 7Dec11:47MSK: exact PR150/18f8380 установлен/обаVERIFIED. Profiler и полные
 audit guards сохранены, module pins PASS. Живых sample после установки пока нет:
 normalhalt152/voicePAUSED требует настоящей owner/resume confirmation, затем

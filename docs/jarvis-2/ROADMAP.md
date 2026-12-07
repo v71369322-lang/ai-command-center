@@ -1,5 +1,15 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+7декабря — **PR150 normalresume/text/свежийvoice/replay проверены**.
+Встроенный Telegram работает, ownerconfirmation далаOPEN153 без платных прав.
+Голосовой вопрос о задачах на завтра получает ответ без сохранения/picker;
+данные и настройки сохранены. User-visiblevoice45s/обычныйtext31s, server32.684s/
+20.439s соответственно. Recovery/backlogtext62s; ошибочное раннее6s исправлено.
+ASR0.184s, далее приоритет pre-intake polling/audit/admission без ослабления
+Control/истории/полномочий. Реальные ответы/replay PASS, это не обещание быстрогоSLA
+и не закрытие всего этапа3. Paid/Google/briefings0, новых deployment/cleanup0.
+[Живые сценарии, ограничения и точное продолжение](../handoff/JARVIS_PR150_VOICE_ACCEPTED_2026-12-07.md).
+
 7декабря — **PR150 установлен, приёмка скорости ещё ожидается**.
 Exact18f8380/обаVERIFIED, pre/post restore/PCcustody PASS, только4согласованные
 копии сняты/остальные37сохранены+3новых. После stock install normalhalt152:
