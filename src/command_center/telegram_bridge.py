@@ -1112,18 +1112,23 @@ class TelegramBridge:
                 from .project_inbox import check_content
                 check_content(self.store, body['text'])
             self.store.audit(session, 'telegram_delivery_intent', 'system', delivery_id=oid)
+        send_phase = 'request'
         try:
             with stage('telegram.send'):
                 result = (self.client.send_document(*attachment) if attachment is not None
                           else self.client.call('sendMessage', body))
+            send_phase = 'receipt'
             if (not isinstance(result, dict) or type(result.get('message_id')) is not int
                     or result['message_id'] <= 0 or result.get('chat', {}).get('id') != self.owner):
                 raise ValueError('telegram_message_receipt_invalid')
-        except Exception:
+        except Exception as error:
+            from .telegram_send_failure import describe
+            failure = describe(error, send_phase)
             with self.store.transaction() as session:
                 row = session.get(TelegramDelivery, oid)
                 row.state = 'UNCERTAIN'
-                self.store.audit(session, 'telegram_delivery_uncertain', 'system', delivery_id=oid)
+                self.store.audit(session, 'telegram_delivery_uncertain', 'system', delivery_id=oid,
+                                 method='sendDocument' if attachment is not None else 'sendMessage', failure=failure)
                 if attachment is not None:
                     from .telegram_attachment_retrieval import notice
                     notice(self, session, row)

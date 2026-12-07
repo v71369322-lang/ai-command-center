@@ -51,12 +51,17 @@ def connection(path):
         raise Denied('telegram_connection_invalid_or_unavailable') from None
 
 
+FAILURE_KINDS = frozenset({'http_status', 'response_format', 'response_size', 'timeout',
+                           'connection', 'unexpected', 'unknown'})
+
+
 class TelegramHTTPError(Exception):
-    def __init__(self, code, retryable=False, retry_after=0, *, method=None):
+    def __init__(self, code, retryable=False, retry_after=0, *, method=None, failure_kind='unknown'):
         super().__init__(code)
         self.retryable = retryable
         self.retry_after = retry_after
         self.method = method
+        self.failure_kind = failure_kind if type(failure_kind) is str and failure_kind in FAILURE_KINDS else 'unknown'
 
 
 class BotCredentialFilter(logging.Filter):
@@ -170,10 +175,14 @@ class ConfiguredTelegramHTTP:
 
     def call(self, method, body):
         redact_http_logs()
-        self.check_enabled()
-        if getattr(self, 'runtime_guard', None):
-            self.runtime_guard()
-        self.validate(method, body)
+        try:
+            self.check_enabled()
+            if getattr(self, 'runtime_guard', None):
+                self.runtime_guard()
+            self.validate(method, body)
+        except Denied as error:
+            error.telegram_failure_phase = 'before_http'
+            raise
         url = 'https://api.telegram.org/bot' + self._token + '/' + method
         try:
             with self.client.stream('POST', url, json=body) as response:
@@ -181,7 +190,7 @@ class ConfiguredTelegramHTTP:
                 for chunk in response.iter_bytes(chunk_size=8192):
                     data.extend(chunk)
                     if len(data) > 65536:
-                        raise TelegramHTTPError('telegram_response_too_large')
+                        raise TelegramHTTPError('telegram_response_too_large', failure_kind='response_size')
                 if response.status_code != 200:
                     retry_after = 0
                     retryable = response.status_code >= 500
@@ -192,24 +201,37 @@ class ConfiguredTelegramHTTP:
                         except (KeyError, TypeError, ValueError):
                             retryable = False
                     raise TelegramHTTPError('telegram_http_' + str(response.status_code), retryable,
-                                            retry_after if retryable and response.status_code == 429 else 0)
+                                            retry_after if retryable and response.status_code == 429 else 0,
+                                            failure_kind='http_status')
                 value = json.loads(data)
                 if not isinstance(value, dict) or value.get('ok') is not True or 'result' not in value:
-                    raise TelegramHTTPError('telegram_response_invalid')
-                self.check_enabled()
-                if getattr(self, 'runtime_guard', None):
-                    self.runtime_guard()
+                    raise TelegramHTTPError('telegram_response_invalid', failure_kind='response_format')
+                try:
+                    self.check_enabled()
+                    if getattr(self, 'runtime_guard', None):
+                        self.runtime_guard()
+                except Denied as error:
+                    error.telegram_failure_phase = 'after_response'
+                    raise
                 return value['result']
         except Denied:
             raise
         except TelegramHTTPError as error:
             error.method = method
             raise
+        except httpx.TimeoutException:
+            raise TelegramHTTPError('telegram_transport_unavailable', True, method=method,
+                                    failure_kind='timeout') from None
         except httpx.TransportError:
-            raise TelegramHTTPError('telegram_transport_unavailable', True, method=method) from None
+            raise TelegramHTTPError('telegram_transport_unavailable', True, method=method,
+                                    failure_kind='connection') from None
+        except json.JSONDecodeError:
+            raise TelegramHTTPError('telegram_network_or_response_uncertain', True,
+                                    failure_kind='response_format') from None
         except Exception:
             # A URL-bearing httpx exception must never escape to logs/tracebacks.
-            raise TelegramHTTPError('telegram_network_or_response_uncertain', True) from None
+            raise TelegramHTTPError('telegram_network_or_response_uncertain', True,
+                                    failure_kind='unexpected') from None
 
     def send_document(self, data, filename):
         """One bounded owner-only multipart upload, never arbitrary URLs/file IDs."""
