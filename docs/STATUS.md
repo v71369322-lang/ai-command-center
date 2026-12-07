@@ -1,5 +1,20 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7декабря08:38МСК — **PR150 exact candidate/PC review package PASS; НЕ УСТАНОВЛЕН**.
+Новое preparation окно05:26:06–06:26:06UTC. Imagesdb8d1572/84413b1f собраны из
+source18f8380,10module pins independentlychecked; stockprepare/inspect PASS,
+candidate49359aea/preparation6a949d8d. CI269SUCCESS/3663passed/1skip/2warnings
+повторно сверен. LivePR149/обаVERIFIED/те же5IDs/images/start/primaryDB/noOOM/
+restart0, audit+ledgerPASS/OPEN150/4/0/0, freshready/IDLE; все41archives/latest
+и quota512MiB unchanged. Capacity BLOCKED: free40828625B/required72049028B.
+Stockпредлагает4старыхдубликата31907648B; originalciphertexts protectedPC/
+decrypt/four full rootless networkless audit restores PASS, targetsremoved.
+Encrypted review package independentlyPCverified, profiles/keys preserved,
+install_readyFalse. Delete/apply/paid/Google/Telegram tests/briefings0.
+Далее нужно новое exact разрешение4unlinks+условный install этой версии/живой
+замер; при изменении proposal или нехватке capacity остановиться. Stage3partial.
+[Точный пакет, четыре файла и проверяемый план](handoff/JARVIS_PR150_PREPARATION_2026-12-07.md).
+
 7декабря — **PR150/18f8380: итоговый CI SUCCESS, НЕ УСТАНОВЛЕНО**.
 Убраны два повторных перехода на local voice path: worker full audits4→3,
 local answer2→1. Source/profile guard атомарен с publication под тем же Control

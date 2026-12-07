@@ -1,5 +1,13 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+7декабря — **PR150 подготовлен и защищённый PC package проверен; не установлен**.
+Рабочий PR149 сохранён. Единственный install blocker — backup capacity:
+четыре старых exact duplicate archives уже protectedPC/decrypt/full isolated
+restore PASS; на сервере все41сохранены. Подготовлены source/images/candidate/
+preparation pins и условный план одного нового exact install scope. Paid/Google/
+briefings0. Скорость новой версии ещё не измерена, этап3 остаётся частичным.
+[Пакет, четыре файла и следующее согласование](../handoff/JARVIS_PR150_PREPARATION_2026-12-07.md).
+
 7декабря — **PR150: сокращение повторной работы voice, CI SUCCESS, не установлен**.
 Worker audit scans4→3/local answer2→1 через объединение проверок и записи под
 одним Control lock; полного audit cache и расширения прав нет. Реальные PG

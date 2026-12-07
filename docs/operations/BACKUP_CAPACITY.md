@@ -1,5 +1,15 @@
 # Проверка запаса и предложение ротации резервных копий
 
+7Dec PR150 preparation: quota512MiB/all41archives/latest unchanged, delete0.
+Used496042287B/free40828625B; fresh RAM dump11593110B, stock3-copy forecast
+requires72049028B. Proposal4exactoldduplicates31907648B, projected free72736273B,
+margin687245B: fresh recheck and actual post-prebackup budget check required.
+All4originalciphertexts protectedPC/decrypt/full rootless isolated audit restore
+PASS, targetsremoved. Exact candidate/inspect/encrypted PC review package PASS;
+install_readyFalse, no cleanup/quota expansion authorized. Для4exact unlinks и
+условной установки нужен отдельный новый grant; иных файлов автоматически не трогать.
+[Exact4files, custody, recovery и conditional install plan](../handoff/JARVIS_PR150_PREPARATION_2026-12-07.md).
+
 6Dec18:28MSK: PR149 installed, оба VERIFIED. По новому точному owner grant
 15:04:20–16:04:20UTC сняты только5согласованных серверных дубликатов38618061B;
 отдельный fsynced retention journal VERIFIED, originalciphertexts protectedPC,
