@@ -1,5 +1,14 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7декабря — локально подготовлено объединение voice проверки и публикации под
+одним Control lock: worker full audit scans4→3/local answer2→1, без TTL cache,
+ослабления исторического аудита или полномочий. Source/profile проверены атомарно
+с publication; Calendar HTTP до/после checks и controls-first/budget20/UNCERTAIN
+сохранены.55pure PASS/Ruff/contractsPASS;9newPG collected/NOT RUN locally
+(Docker unavailable), итоговый CI нового source PENDING. НЕ УСТАНОВЛЕНО,
+реальное ускорение не доказано; VPS/paid/Google/briefings0, Stage3partial.
+[Изменение и проверяемые границы](handoff/JARVIS_ATOMIC_VOICE_PUBLICATION_2026-12-07.md).
+
 7 декабря06:57МСК — **PR149 fresh owner VOICE acceptance/replay PASS**.
 Новое read-only окно03:52:34–04:52:34UTC, старый install grant не продлевался.
 Прямой вопрос распознан верно, ответ на завтра2026-12-08, один queued/completed/

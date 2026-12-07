@@ -78,13 +78,18 @@ def allowed_markup(value):
         return False
 
 
-def propose(bridge, voice_inbox_id, response, request, *, expected_epoch=None):
+def propose(bridge, voice_inbox_id, response, request, *, expected_epoch=None, before_publish=None):
     """Import a verified transcript from a future trusted worker; no provider call."""
     transcript = verify_transcript(response, request)
     bridge.check_text(transcript['text'])
     proposal_id = str(uuid5(NAMESPACE_URL, 'acc:voice-transcript:' + voice_inbox_id))
     with bridge.store.transaction() as session:
         bridge.store.check_audit(session)
+        # A trusted worker can recheck its profile/leadership and exact source
+        # under this same Control lock, rather than a separate pre-publish tx.
+        # This hook never substitutes for the full historical audit above.
+        if before_publish is not None:
+            before_publish(session)
         if expected_epoch is not None:
             control = session.get(Control, 1)
             if control.halted or control.recovery or control.epoch != expected_epoch:

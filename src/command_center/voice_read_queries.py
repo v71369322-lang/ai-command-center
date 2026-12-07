@@ -170,6 +170,14 @@ def collect(bridge):
             return
         bridge.store.check_audit(session)
         query = Query(bridge, dict(row.event))
+        if query.queued['intent'].get('local_view') or query.queued['intent'].get('clarify'):
+            # No external I/O: verify the existing Query authority and commit its
+            # local answer under this same audited Control lock. Calendar reads
+            # still use reply's independent before/after-network transactions.
+            bridge.guard()
+            if query.pending(session):
+                query.finish(session, local_render(bridge, session, query.queued['intent']))
+            return True
     from .telegram_agenda import reply
     reply(bridge, query.queued['voice_inbox_id'], query.queued['intent'], query=query)
     return True

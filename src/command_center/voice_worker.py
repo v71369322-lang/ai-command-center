@@ -172,14 +172,18 @@ class VoiceWorker:
             with stage('voice.asr'):
                 response = self.decoder.transcribe(audio)
             verify_transcript(response, request)
-            with store.transaction() as session:
-                self._guard(session, epoch)
+
+            def before_publish(session):
+                # propose owns the transaction and has just verified all audit
+                # links. Keep source/profile/epoch checks atomic with its write.
+                self._guard(session, epoch, audit=False)
                 source = session.get(TelegramInbox, iid)
                 if (source is None or source.fingerprint != fingerprint or source.state != 'DONE'
                         or source.intent != intent):
                     raise Denied('voice_worker_source_changed')
             with stage('voice.propose'):
-                result = propose(self.bridge, iid, response, request, expected_epoch=epoch)
+                result = propose(self.bridge, iid, response, request, expected_epoch=epoch,
+                                 before_publish=before_publish)
             return {'state': 'PROPOSED', **result}
         except Exception as error:
             if admission_busy(error, store):

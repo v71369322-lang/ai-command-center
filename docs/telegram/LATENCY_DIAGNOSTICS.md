@@ -1,5 +1,12 @@
 # Измерение задержек Telegram и offline voice
 
+Локальная доработка7декабря объединяет source/profile проверки worker с полностью
+проверенной транзакцией публикации, а local voice render/finish — с полностью
+проверенной транзакцией collector. Worker full scans4→3, local answer2→1;
+историческая tamper detection и отдельные Calendar before/after HTTP проверки
+сохранены. Это не TTL cache; реальное ускорение пока не измерено/не установлено.
+[Изменение, границы и проверки](../handoff/JARVIS_ATOMIC_VOICE_PUBLICATION_2026-12-07.md).
+
 7декабря fresh owner voice PR149 acceptance/replay PASS. Ack13.406s/full46.335s,
 queue→sent20.540s; дата8декабря верна, новых записей нет. В точно сопоставленном
 workcycle ASR0.369s/download0.460s,4audit checks9.036s/admission5.954s; root17.187s.
