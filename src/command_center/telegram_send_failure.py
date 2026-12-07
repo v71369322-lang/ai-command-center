@@ -1,8 +1,9 @@
 """Finite diagnostic metadata only; never exception text, URLs, credentials or retries."""
 import re
+from sqlalchemy.exc import SQLAlchemyError
 
 from .store import Denied
-from .telegram_transport import FAILURE_KINDS, TelegramHTTPError
+from .telegram_transport import FAILURE_KINDS, TelegramHTTPError, failure_phase
 
 _HTTP_CODES = frozenset({'telegram_response_invalid', 'telegram_response_too_large',
     'telegram_transport_unavailable', 'telegram_network_or_response_uncertain',
@@ -20,6 +21,9 @@ def describe(error, phase):
               'http_status': None, 'retryable': False, 'retry_after': 0}
     if type(phase) is str and phase == 'receipt':
         return {**result, 'phase': 'receipt', 'kind': 'receipt', 'code': 'telegram_message_receipt_invalid'}
+    result['phase'] = failure_phase(error)
+    if isinstance(error, SQLAlchemyError):
+        return {**result, 'kind': 'database', 'code': 'database_error'}
     # Exact trusted types only: a hostile __str__, subclass property, method name,
     # exception chain or arbitrary provider body is never formatted or persisted.
     if type(error) not in {TelegramHTTPError, Denied}:
@@ -28,12 +32,10 @@ def describe(error, phase):
     if type(code) is not str or len(code) > 80:
         return result
     if type(error) is Denied:
-        phase = getattr(error, 'telegram_failure_phase', None)
-        return {**result, 'phase': phase if type(phase) is str and phase in {'before_http', 'after_response'} else 'unknown',
-                'kind': 'denied', 'code': code if code in _DENIED_CODES else 'unclassified'}
+        return {**result, 'kind': 'denied', 'code': code if code in _DENIED_CODES else 'unclassified'}
     match = re.fullmatch(r'telegram_http_([1-5][0-9]{2})', code)
     kind = getattr(error, 'failure_kind', 'unknown')
-    return {**result, 'phase': 'http',
+    return {**result,
             'kind': 'http_status' if match else kind if type(kind) is str and kind in FAILURE_KINDS else 'unknown',
             'code': code if match or code in _HTTP_CODES else 'unclassified',
             'http_status': int(match[1]) if match else None,

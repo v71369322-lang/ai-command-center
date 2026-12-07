@@ -3,6 +3,7 @@ import json
 
 import httpx
 import pytest
+from sqlalchemy.exc import OperationalError
 
 from command_center.store import Denied, digest
 from command_center.telegram_send_failure import describe
@@ -137,3 +138,47 @@ def test_receipt_failure_is_finite_even_with_hostile_exception():
     result = describe(HostileError(), 'receipt')
     assert result['phase'] == 'receipt' and result['kind'] == 'receipt'
     assert result['code'] == 'telegram_message_receipt_invalid' and result['http_status'] is None
+
+
+@pytest.mark.parametrize('after', [False, True])
+def test_database_guard_failure_is_classified_without_sql_or_changed_error_semantics(monkeypatch, after):
+    calls, guards = [], []
+
+    def handle(request):
+        calls.append(True)
+        return httpx.Response(200, json={'ok': True, 'result': {'message_id': 1, 'chat': {'id': OWNER}}})
+
+    def guard():
+        guards.append(True)
+        if len(guards) == (2 if after else 1):
+            raise OperationalError('select ' + PRIVATE, {'secret': PRIVATE}, RuntimeError(PRIVATE))
+
+    client = configured_mock(monkeypatch, handle)
+    client.runtime_guard = guard
+    try:
+        with pytest.raises(TelegramHTTPError if after else OperationalError) as caught:
+            client.call('sendMessage', {'chat_id': OWNER, 'text': 'Public fixture answer'})
+        result = describe(caught.value, 'request')
+        assert result['kind'] == 'database' and result['phase'] == ('after_response' if after else 'before_http')
+        assert PRIVATE not in json.dumps(result) and len(calls) == int(after)
+        if after:
+            assert str(caught.value) == 'telegram_network_or_response_uncertain'
+    finally:
+        client.close()
+
+
+def test_unwritable_diagnostic_attribute_and_hostile_property_cannot_replace_guard_failure(monkeypatch):
+    class GuardFailure(HostileError):
+        @property
+        def telegram_failure_phase(self):
+            raise RuntimeError(PRIVATE)
+
+    calls = []
+    client = configured_mock(monkeypatch, lambda request: calls.append(request))
+    client.runtime_guard = lambda: (_ for _ in ()).throw(GuardFailure())
+    try:
+        with pytest.raises(GuardFailure) as caught:
+            client.call('sendMessage', {'chat_id': OWNER, 'text': 'Public fixture answer'})
+        assert describe(caught.value, 'request')['code'] == 'unclassified' and calls == []
+    finally:
+        client.close()

@@ -4,6 +4,7 @@ import json
 import httpx
 import pytest
 from sqlalchemy import select, update
+from sqlalchemy.exc import OperationalError
 
 from command_center.models import Audit, TelegramDelivery, TelegramInbox
 from command_center.personal_inbox import records
@@ -26,6 +27,8 @@ PRIVATE = 'PRIVATE_FIXTURE_DO_NOT_STORE_IN_AUDIT'
     ('before', 'denied', 'before_http', None),
     ('after', 'denied', 'after_response', None),
     ('unexpected', 'unexpected', 'http', None),
+    ('db_before', 'database', 'before_http', None),
+    ('db_after', 'database', 'after_response', None),
 ])
 def test_real_voice_answer_uncertainty_has_safe_cause_and_never_resends(
         configured, store, monkeypatch, kind, category, phase, status):
@@ -63,15 +66,17 @@ def test_real_voice_answer_uncertainty_has_safe_cause_and_never_resends(
 
         def guard():
             guards.append(True)
-            if len(guards) == (3 if kind == 'after' else 2):
+            if len(guards) == (3 if kind in {'after', 'db_after'} else 2):
+                if kind in {'db_before', 'db_after'}:
+                    raise OperationalError('select ' + PRIVATE, {'secret': PRIVATE}, RuntimeError(PRIVATE))
                 raise Denied('telegram_leadership_lost') from RuntimeError(PRIVATE)
 
-        if kind in {'before', 'after'}:
+        if kind in {'before', 'after', 'db_before', 'db_after'}:
             client.runtime_guard = guard
         result = bridge.deliver_one()
         assert result == {'id': proposal['delivery_id'], 'state': 'UNCERTAIN'}
         client.runtime_guard = None
-        assert len(attempts) == (0 if kind == 'before' else 1)
+        assert len(attempts) == (0 if kind in {'before', 'db_before'} else 1)
         with store.transaction() as session:
             store.check_audit(session)
             row = session.get(TelegramDelivery, result['id'])
@@ -91,7 +96,7 @@ def test_real_voice_answer_uncertainty_has_safe_cause_and_never_resends(
         collect(bridge)
         bridge.recover()
         assert bridge.deliver_one() is None
-        assert len(attempts) == (0 if kind == 'before' else 1)
+        assert len(attempts) == (0 if kind in {'before', 'db_before'} else 1)
     finally:
         client.close()
 
