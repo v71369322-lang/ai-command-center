@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "status": "PR152_FINAL_CI_SUCCESS_NOT_INSTALLED",
+  "pr": 152,
+  "url": "https://github.com/v71369322-lang/ai-command-center/pull/152",
+  "branch": "codex/telegram-send-failure-diagnostics",
+  "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+  "merge_ref": "f26dc2e81540742e22e9c18c8015b62abc133f82",
+  "tree": "2e813ea4771db7b647950f27ddcbd92e5c25d4db",
+  "base_branch": "codex/telegram-local-read-admission",
+  "base_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+  "ci": {
+    "id": 47874987923,
+    "number": 273,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/v71369322-lang/ai-command-center/actions/runs/47874987923",
+    "tested_revision": "f26dc2e81540742e22e9c18c8015b62abc133f82",
+    "tested_tree_equals_source_tree": true,
+    "synthetic_job": 146824315602,
+    "speech_job": 146824315819,
+    "main_suite": {
+      "passed": 3739,
+      "skipped": 1,
+      "failed": 0,
+      "warnings": 1,
+      "seconds": 603.18,
+      "warning": "Starlette TestClient/httpx deprecation",
+      "skip_reason_not_observed_in_summary": true
+    },
+    "infra_passed": 1014,
+    "infra_seconds": 61.51,
+    "speech_passed": 44,
+    "speech_seconds": 0.56,
+    "source_pinned_speech_image_import": "passed",
+    "dependency_audits": {
+      "bandit_medium_high": 0,
+      "bandit_reviewed_low": 127,
+      "npm_advisories": 0,
+      "python_advisories": 0,
+      "python_dependencies": 64,
+      "revision": "f26dc2e81540742e22e9c18c8015b62abc133f82",
+      "speech_advisories": 0
+    },
+    "gates_passed": [
+      "Locked dependency audit and static security gates: PASS",
+      "Encrypted backup → different networkless PostgreSQL container → interlock/audit: PASS",
+      "Old password release → actual migration/restore container → reply loss → reconciliation once → new task → boot/preservation: PASS (CLOUD ROOTFUL TEST ONLY)",
+      "Container API/worker + approval + verifier + closed web smoke: PASS",
+      "Container restart/persistence/cancellation/new-work: PASS",
+      "Worker SIGKILL → independent watchdog → confirmed runtime absence → exact resume: PASS",
+      "F2 container coding → failed checks → repair → independent replay → mock PR: PASS",
+      "Runtime API/worker permissions, secret mounts and loopback binding: PASS",
+      "Telegram service container → fake Bot API → actual PG/Redis/worker/broker → coding repair/replay → mock PR → Telegram report; no socket/ports: PASS",
+      "F2.3 closed profile → synthetic task → encrypted backup/restore → persistent recreate/restart: PASS",
+      "First-experiment profile: API/Telegram config only, broker readonly credentials, worker isolated, byte pin: PASS",
+      "Ubuntu 24.04 → distinct real UIDs → signed mailbox → duplicate blocked: PASS (synthetic backend, no VPS/rootless/systemd proof)",
+      "Ubuntu actual-root install → umask 077 → readonly inspection → repeat preserves key/expiry: PASS (synthetic systemd/baseline, no VPS changes)",
+      "Final cloud verification passed for f26dc2e81540742e22e9c18c8015b62abc133f82",
+      "Ubuntu 24.04 pinned image + prerequisite packages + networkless read-only probe: PASS (not a boot/rootless test)"
+    ],
+    "runner_warnings": "Node punycode/Node20 action deprecation; speech image HF_HUB_DISABLE_IMPLICIT_TOKEN ARG/ENV heuristic and onnxruntime telemetry-device warning retained in original logs",
+    "production_or_rootless_systemd_acceptance": false
+  },
+  "local": {
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "merge_ref": "f26dc2e81540742e22e9c18c8015b62abc133f82",
+    "tree": "2e813ea4771db7b647950f27ddcbd92e5c25d4db",
+    "base_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "local_test_image": "sha256:0bbd9add71da79de0d5763d26b27dc17d57c419caeb8d8f7798e72ca06582595",
+    "pins": {
+      "src/command_center/telegram_bridge.py": "cc4ebfaa1c3642ff8d6bdbf9dbd95ba5f3f3f0254b8fa677c878b07402b804e9",
+      "src/command_center/telegram_transport.py": "df0c6bfc501dcc4619ba5dad3319922f25b67ef16f7a014d565f9eab46e2aafe",
+      "src/command_center/telegram_send_failure.py": "012d89430268d096bf3c9f09eeb3b3ba483414cc790bfd247fc749f1a83ead06",
+      "src/command_center/store.py": "dc2716c9e49db9d6a84d08d8cea7172c58e26641c6027b014567661518ffa1b1",
+      "src/command_center/voice_worker.py": "5fe6f44e27cf3b19d4e329064d4288ecb8f1bfb164688ca2f7915856fadd334d",
+      "src/command_center/voice_read_queries.py": "b1010bdccab7fd4d73cefa1f4817ce63cfab27a7226ef39ebbadc17d95d11738"
+    },
+    "host_pure": {
+      "passed": 32,
+      "seconds": 0.26
+    },
+    "selected_linux_regression": {
+      "passed": 153,
+      "warnings": 1,
+      "seconds": 33.88,
+      "warning": "Starlette TestClient/httpx deprecation"
+    },
+    "new_cases": {
+      "pure": 32,
+      "postgresql": 11
+    },
+    "overlapping_suites_not_added": true,
+    "static_checks": [
+      "ruff src tests scripts infra/vps",
+      "API contract export",
+      "coding requirements export",
+      "current synthetic credential scan"
+    ],
+    "local_test_project": "acc-f1-latency-dev",
+    "local_test_containers_stopped": true,
+    "initial_source_results_preserved_separately": true,
+    "final_first_attempt_output_unavailable": true,
+    "final_observed_rerun_log": ".runtime/pr152-final-tests.log",
+    "limits": {
+      "vps_actions": 0,
+      "deployments": 0,
+      "paid_calls": 0,
+      "google_calls": 0,
+      "briefings": 0,
+      "merge": 0,
+      "production_failure_cause_proven": false,
+      "voice_live_fix_proven": false
+    }
+  },
+  "initial_source": {
+    "revision": "288225318e66f649fd8d947acd4560e968bcdd02",
+    "superseded_run": 47873998416,
+    "results_not_final_source_evidence": true,
+    "host_pure_passed": 29,
+    "new_linux_passed": 38,
+    "selected_linux_passed": 148
+  },
+  "overlapping_suites_not_added": true,
+  "limits": {
+    "vps_actions": 0,
+    "browser_actions": 0,
+    "telegram_writes": 0,
+    "deployments": 0,
+    "server_deletions": 0,
+    "merge": 0,
+    "paid_calls": 0,
+    "google_calls": 0,
+    "briefings": 0,
+    "new_model_or_schema_or_service": false,
+    "production_failure_cause_proven": false,
+    "voice_live_fix_proven": false,
+    "whole_stage3_complete": false
+  },
+  "previous_server_window": {
+    "start_utc": "2026-12-07T15:55:55Z",
+    "end_utc": "2026-12-07T16:55:55Z",
+    "extended": false,
+    "next_server_preparation_requires_new_specific_grant": true
+  },
+  "last_verified_production": {
+    "source_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "fresh_observation_in_this_stage": false,
+    "status": "INSTALLED_VERIFIED_TEXT_PASS_VOICE_DELIVERY_FAILED_UNCERTAIN",
+    "voice_uncertain_deliveries": 2,
+    "existing_uncertain_rows_retried_or_rewritten": false
+  }
+}

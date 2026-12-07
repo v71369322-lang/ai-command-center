@@ -1,5 +1,16 @@
 # Измерение задержек Telegram и offline voice
 
+7 декабря — **Draft PR152/d9901b9: категории ошибок отправки, не установлен**.
+Безопасные метаданные включены в существующий HMAC audit, с различением
+HTTP/receipt/guard/database и этапов до/после HTTP. Тексты исключений/SQL/
+параметры/URL/секреты не сохраняются; UNCERTAIN не повторяется. Final local
+regression: 153 passed / 1 warning; host pure 32 passed отдельно. CI273 SUCCESS:
+3739 passed / 1 skipped / 1 warning, infra1014/speech44 и все gates PASS.
+Новых live samples/замеров нет: PR151 text PASS, две доставки voice UNCERTAIN
+остаются неуспешной приёмкой. Причина не доказана. Новая серверная подготовка
+требует нового конкретного разрешения; старое окно не продлевалось.
+[Код, проверки и критерии дальнейшей приёмки](../handoff/JARVIS_TELEGRAM_SEND_FAILURE_DIAGNOSTICS_2026-12-07.md).
+
 7 декабря — **PR151/source6c5853d УСТАНОВЛЕН, обе VERIFIED**.
 Новое exact окно15:55:55–16:55:55UTC; только5 согласованных копий сняты43755129B,
 PC originals сохранены/fresh decrypt+5 full restores PASS. Прочие35 сохранены+3новых,

@@ -1,5 +1,18 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7 декабря — **Draft PR152: безопасная диагностика сбоев отправки; не установлен**.
+Source d9901b9, база PR151/6c5853d; source и фактический merge-ref f26dc2e имеют
+одно дерево. В существующий защищённый audit добавлены ограниченные категории
+HTTP/timeout/connection/response/receipt/guard/database и этапы до/после HTTP.
+Без текста исключений, SQL, параметров, URL, токенов и новых повторов отправки.
+Final local regression: 153 passed / 1 warning; host pure: 32 passed, наборы
+не складывать. CI273 SUCCESS: 3739 passed / 1 skipped / 1 warning;
+infra1014/speech44 отдельно, container/restore/security/Ubuntu gates PASS.
+Сервер в этом этапе не затрагивался;
+последняя live-проверка PR151: text PASS, два voice reply UNCERTAIN. Причина
+недоставки и её исправление пока не доказаны. Этап 3 частичный.
+[Точные проверки, границы и следующий release](handoff/JARVIS_TELEGRAM_SEND_FAILURE_DIAGNOSTICS_2026-12-07.md).
+
 7 декабря — **PR151/source6c5853d УСТАНОВЛЕН, обе VERIFIED**.
 Новое exact окно15:55:55–16:55:55UTC; только5 согласованных копий сняты43755129B,
 PC originals сохранены/fresh decrypt+5 full restores PASS. Прочие35 сохранены+3новых,
