@@ -1,5 +1,35 @@
 # Проверка запаса и предложение ротации резервных копий
 
+7Dec PR150 live acceptance: все40прежних DBarchives/latest/byteSHA сохранены,
+used499121495B/free37749417B/quota512MiB unchanged; backup/restore/delete0 в новом
+read-only scope09:38:53–10:38:53UTC. ProtectedPC диагностические metadata дополняют
+предыдущие pre/post restore proofs. Исторический encrypted pending checkpoint
+сохранён без перезаписи; новый recoverycipher/DBbackup не создавались, backup key
+в этой фазе не читался. Перед следующим выпуском нужна новая capacity проверка.
+[Точная приёмка и границы custody](../handoff/JARVIS_PR150_VOICE_ACCEPTED_2026-12-07.md).
+
+7Dec11:47MSK: PR150 installed/обаVERIFIED. Новое exact owner window
+08:29:08–09:29:08UTC; сняты только4согласованных серверных дубликата31907648B.
+Fresh PC AEAD/exactSHA/four full restore proofs/interlocks PASS, отдельный
+retention journal VERIFIED. Прочие37архивов byte/SHA сохранены, quota512MiB
+unchanged. После удаления free72736273B, fresh3-copy forecast72446060B READY.
+Pre/automatic apply/post дают40архивов, used499121495B/free37749417B. Pre/post
+full rootless networkless audit restores и независимые PC decrypt PASS; installed
+checkpoint independentlyPCverified, acceptancepending честно сохранён. PC originals
+удалённых копий не удалять. На диске08:46:56UTC free8691843072B. Новая cleanup/
+quota expansion не разрешена; перед следующим выпуском fresh capacity check.
+[Exact4files, custody, recovery и журналы](../handoff/JARVIS_PR150_INSTALLED_2026-12-07.md).
+
+7Dec PR150 preparation: quota512MiB/all41archives/latest unchanged, delete0.
+Used496042287B/free40828625B; fresh RAM dump11593110B, stock3-copy forecast
+requires72049028B. Proposal4exactoldduplicates31907648B, projected free72736273B,
+margin687245B: fresh recheck and actual post-prebackup budget check required.
+All4originalciphertexts protectedPC/decrypt/full rootless isolated audit restore
+PASS, targetsremoved. Exact candidate/inspect/encrypted PC review package PASS;
+install_readyFalse, no cleanup/quota expansion authorized. Для4exact unlinks и
+условной установки нужен отдельный новый grant; иных файлов автоматически не трогать.
+[Exact4files, custody, recovery и conditional install plan](../handoff/JARVIS_PR150_PREPARATION_2026-12-07.md).
+
 6Dec18:28MSK: PR149 installed, оба VERIFIED. По новому точному owner grant
 15:04:20–16:04:20UTC сняты только5согласованных серверных дубликатов38618061B;
 отдельный fsynced retention journal VERIFIED, originalciphertexts protectedPC,

@@ -1,5 +1,43 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+7декабря — **PR150 normalresume/text/свежийvoice/replay проверены**.
+Встроенный Telegram работает, ownerconfirmation далаOPEN153 без платных прав.
+Голосовой вопрос о задачах на завтра получает ответ без сохранения/picker;
+данные и настройки сохранены. User-visiblevoice45s/обычныйtext31s, server32.684s/
+20.439s соответственно. Recovery/backlogtext62s; ошибочное раннее6s исправлено.
+ASR0.184s, далее приоритет pre-intake polling/audit/admission без ослабления
+Control/истории/полномочий. Реальные ответы/replay PASS, это не обещание быстрогоSLA
+и не закрытие всего этапа3. Paid/Google/briefings0, новых deployment/cleanup0.
+[Живые сценарии, ограничения и точное продолжение](../handoff/JARVIS_PR150_VOICE_ACCEPTED_2026-12-07.md).
+
+7декабря — **PR150 установлен, приёмка скорости ещё ожидается**.
+Exact18f8380/обаVERIFIED, pre/post restore/PCcustody PASS, только4согласованные
+копии сняты/остальные37сохранены+3новых. После stock install normalhalt152:
+Telegramready/voicePAUSED. Ownerresume/fresh confirmation и новый text+directvoice
+запрошены; после userEsc ComputerUse0. Нельзя считать голос готовым или объявлять
+ускорение по старым46.335s PR149. Личные данные неизменны, paid/Google/briefings0.
+Этап3 остаётся частичным. Ближайшее — живой вопрос/replay без новой установки,
+затем ограниченная доработка по фактическим timings; дальнейшие память/нагрузка/
+проактивность не заменяются очередным deployment.
+[Установка, текущий blocker и сохранённый маршрут](../handoff/JARVIS_PR150_INSTALLED_2026-12-07.md).
+
+7декабря — **PR150 подготовлен и защищённый PC package проверен; не установлен**.
+Рабочий PR149 сохранён. Единственный install blocker — backup capacity:
+четыре старых exact duplicate archives уже protectedPC/decrypt/full isolated
+restore PASS; на сервере все41сохранены. Подготовлены source/images/candidate/
+preparation pins и условный план одного нового exact install scope. Paid/Google/
+briefings0. Скорость новой версии ещё не измерена, этап3 остаётся частичным.
+[Пакет, четыре файла и следующее согласование](../handoff/JARVIS_PR150_PREPARATION_2026-12-07.md).
+
+7декабря — **PR150: сокращение повторной работы voice, CI SUCCESS, не установлен**.
+Worker audit scans4→3/local answer2→1 через объединение проверок и записи под
+одним Control lock; полного audit cache и расширения прав нет. Реальные PG
+lock/tamper/revocation cases PASS, полный CI3663passed/1skip/2warnings.
+Скорость на VPS не измерена; последний подтверждённый live PR149 остаётся прежним.
+Далее ограниченный выпуск exact PR150 и свежий замер по отдельному scope.
+Paid/Google/briefings0, общий этап3 частичный.
+[Готовый код, проверки и следующий этап](../handoff/JARVIS_ATOMIC_VOICE_PUBLICATION_2026-12-07.md).
+
 7декабря — **PR149 свежий голос/replay PASS, скорость ещё требует исправления**.
 Вопрос о задачах на завтра правильно отвечает на8декабря без новой задачи/picker.
 Полный ответ46.335s, сам ASR0.369s/download0.460s; существенны повторные полные

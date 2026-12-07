@@ -65,6 +65,7 @@ def poller(monkeypatch):
         state.clock += 100  # no real sleep: prove the ready answer does not wait here
 
     monkeypatch.setattr(bridge, 'guard', guard)
+    monkeypatch.setattr(bridge, 'recovery_hints', lambda: (False, False))
     monkeypatch.setattr(bridge, 'recover', lambda: None)
     monkeypatch.setattr(bridge, 'resume_pending', lambda: None)
     monkeypatch.setattr(bridge, 'receive', lambda update: state.events.append(('receive', update['update_id'])))

@@ -420,6 +420,10 @@ class TelegramBridge:
         from .assistant_policy import assistant_only, PERSONAL_INTENTS
         if assistant_only() and intent['kind'] not in PERSONAL_INTENTS:
             intent = {'kind': 'assistant_disabled', 'disabled_intent_hash': digest(intent)}
+        local_read = None
+        if assistant_only() and intent['kind'] == 'capture':
+            from .telegram_local_reads import parse as local_query
+            local_read = local_query(intent['text'])
         iid = self.profile + ':' + update_id
         with self.store.transaction() as session:
             self.store.check_audit(session)
@@ -468,10 +472,26 @@ class TelegramBridge:
                                  experiment_key(scope, 'experiment_prepare_binding'): bind(scope, session)}
                 if session.scalar(select(func.count()).select_from(TelegramInbox)) >= 1000:
                     raise Denied('telegram_inbox_capacity')
-                session.add(TelegramInbox(id=iid, profile=self.profile, fingerprint=digest(intent), intent=intent,
-                                         state='RECEIVED', created_at=self.store.now(session)))
+                row = TelegramInbox(id=iid, profile=self.profile, fingerprint=digest(intent), intent=intent,
+                                    state='RECEIVED', created_at=self.store.now(session))
+                session.add(row)
                 self.store.audit(session, 'telegram_update_received', 'owner', update_id=update_id, profile=self.profile,
                                  intent_hash=digest(intent), **admission)
+                if local_read is not None:
+                    # A new, authenticated local read needs no external I/O or
+                    # second admission. Full history was verified above and the
+                    # same Control lock still covers intake, render and outbox.
+                    # Existing RECEIVED rows retain normal recovery/source checks.
+                    self.guard()
+                    from .calendar_dialogue import handle_locked
+                    if handle_locked(self, session, iid, intent['text']):
+                        raise Denied('telegram_local_read_dispatch_changed')
+                    from .voice_read_queries import local_render
+                    reply = local_render(self, session, local_read)
+                    self.guard()
+                    row.state = 'DONE'
+                    self.enqueue(session, iid + ':reply', reply)
+                    return {'inbox_id': iid, 'state': row.state, 'task_id': None}
         return self._apply_pending(iid, intent)
 
     def _apply_pending(self, iid, intent):
@@ -1211,13 +1231,36 @@ class TelegramBridge:
                 return False
         return True
 
+    def recovery_hints(self):
+        """Fresh read-only hints, never authority to recover, apply or send.
+
+        Empty queues need no Control admission. A positive hint still uses the
+        original locked/audited handlers; the poll snapshot below always takes
+        Control and verifies full history, even after two negative hints.
+        """
+        with self.store.engine.connect() as connection:
+            return connection.execute(select(
+                select(TelegramDelivery.id).where(
+                    TelegramDelivery.profile == self.profile, TelegramDelivery.state == 'SENDING',
+                    TelegramDelivery.deadline <= func.clock_timestamp()).exists(),
+                select(TelegramInbox.id).where(
+                    TelegramInbox.profile == self.profile, TelegramInbox.state == 'RECEIVED').exists(),
+            )).one()
+
     @profile('telegram.poll')
     def poll_once(self, timeout=0):
         from .assistant_policy import assistant_only
         personal = assistant_only()
         self.guard()
-        self.recover()
-        self.resume_pending()
+        if personal:
+            recover, pending_intake = self.recovery_hints()
+            if recover:
+                self.recover()
+            if pending_intake:
+                self.resume_pending()
+        else:
+            self.recover()
+            self.resume_pending()
         with self.store.transaction() as session:
             self.store.check_audit(session)
             rows = session.execute(select(TelegramInbox).where(TelegramInbox.profile == self.profile)).scalars().all()
@@ -1235,7 +1278,7 @@ class TelegramBridge:
         # durable reply is waiting. Sending first could stall a queued /stop.
         with stage('telegram.get_updates'):
             updates = self.client.call('getUpdates', {'offset': offset, 'limit': 20,
-                                                     'timeout': 0 if reply_pending or voice_pending else timeout,
+                                                     'timeout': 0 if reply_pending or voice_pending or personal and pending else timeout,
                                                      'allowed_updates': ['message', 'callback_query']})
         if not isinstance(updates, list) or len(updates) > 20:
             raise Denied('telegram_batch_invalid')

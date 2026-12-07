@@ -1,5 +1,74 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7декабря12:50МСК — **PR150 text/fresh voice/read-only replay PASS, OPEN153**.
+Встроенная Telegram вкладка подключена штатным Browser runtime; настоящая fresh
+owner confirmation сняла normal stop. Новый read-only VPS scope09:38:53–10:38:53UTC,
+старое install окно не продлевалось. Source18f8380/обаVERIFIED/те же5IDs/images/
+start/primaryDB/noOOM/restart0, десять module SHA PASS, audit+ledgerPASS/4/0/0.
+Fresh directvoice правильно отвечает на8декабря: server intake→SENT32.684s/
+queue→SENT16.332s/ack16.357s, Telegram send→reply45s. Текст без backlog31s поTelegram,
+20.439s послеintake; первый text приresume/backlog62s/22.672s. Ранний вывод «6s»
+был неверным сопоставлением старого voice-ответа и исправлен. ASR0.184s, главные
+оставшиеся затраты audit/admission и pre-intake polling; один sample неSLA.
+Один completion накаждыйиз2voice, no save/picker/new record. DONEreplay в новом
+read-only процессе0provider/update/delivery/audit. Personal/preferences/oldUNCERTAIN
+baseline unchanged/counts_delta0. CI269/exacthead/merge-ref unchangedSUCCESS.
+Все40архивов/latest/used499121495B/free37749417B/quota512MiB unchanged. Paid/
+Google/briefings0; apply/reconcile/restart/backup/delete/serverfilewrites0 в этомscope.
+Readiness: два full probe failures, один strict PASS, latest targeted ready7.774s;
+failed проверки не переименованы вPASS. Старый pendingcipher сохранён, новое
+диагностическое metadata дополнение на protectedPC. Тяжёлые probes прекращены,
+скорость всё ещё требует доработки; общий этап3 частичный.
+[Измерения, Browser, проверки и следующий ограниченный приоритет](handoff/JARVIS_PR150_VOICE_ACCEPTED_2026-12-07.md).
+
+7декабря11:47МСК — **PR150/18f8380 УСТАНОВЛЕН; живой замер PENDING**.
+Новое exact окно08:29:08–09:29:08UTC: только4согласованных серверных дубликата
+31907648B сняты через retention interlocks/VERIFIED; PC originals/fresh AEAD/
+четыре full isolated restores PASS. Прочие37архивов сохранены+3новых, итог40,
+used499121495B/free37749417B/quota512MiB unchanged. Pre/post full rootless
+networkless restores и независимые PC decrypt PASS; encrypted installed checkpoint
+independently PC verified, text/voice_completeFalse. Один apply exit1, exacttarget
+уже работал; один stock reconcile, оба VERIFIED, runtime/binding unchanged,
+причина initialfailure UNPROVEN. PrimaryDB прежняя, все5running/noOOM/restart0,
+audit+ledgerPASS/normalhalt152/recoveryFalse/4/0/0, Telegramready/voicePAUSED.
+После userEsc ComputerUse0; owner/resume/fresh confirmation и text+directvoice
+запрошены, новых образцов нет. Голосовая готовность/скорость/replay НЕ ПОДТВЕРЖДЕНЫ.
+Personal/preferences/oldUNCERTAIN unchanged/counts_delta0. CI269/exacthead/merge-ref
+повторноSUCCESS; paid/Google/briefings0, Stage3partial. Без нового deployment
+осталось снять normal stop через настоящую owner confirmation и измерить новый
+вопрос. Окно не продлевать; baseline08:33:39UTC не сбрасывать.
+[Установка, копии, реальный blocker и точное продолжение](handoff/JARVIS_PR150_INSTALLED_2026-12-07.md).
+
+7декабря08:38МСК — **PR150 exact candidate/PC review package PASS; НЕ УСТАНОВЛЕН**.
+Новое preparation окно05:26:06–06:26:06UTC. Imagesdb8d1572/84413b1f собраны из
+source18f8380,10module pins independentlychecked; stockprepare/inspect PASS,
+candidate49359aea/preparation6a949d8d. CI269SUCCESS/3663passed/1skip/2warnings
+повторно сверен. LivePR149/обаVERIFIED/те же5IDs/images/start/primaryDB/noOOM/
+restart0, audit+ledgerPASS/OPEN150/4/0/0, freshready/IDLE; все41archives/latest
+и quota512MiB unchanged. Capacity BLOCKED: free40828625B/required72049028B.
+Stockпредлагает4старыхдубликата31907648B; originalciphertexts protectedPC/
+decrypt/four full rootless networkless audit restores PASS, targetsremoved.
+Encrypted review package independentlyPCverified, profiles/keys preserved,
+install_readyFalse. Delete/apply/paid/Google/Telegram tests/briefings0.
+Далее нужно новое exact разрешение4unlinks+условный install этой версии/живой
+замер; при изменении proposal или нехватке capacity остановиться. Stage3partial.
+[Точный пакет, четыре файла и проверяемый план](handoff/JARVIS_PR150_PREPARATION_2026-12-07.md).
+
+7декабря — **PR150/18f8380: итоговый CI SUCCESS, НЕ УСТАНОВЛЕНО**.
+Убраны два повторных перехода на local voice path: worker full audits4→3,
+local answer2→1. Source/profile guard атомарен с publication под тем же Control
+lock; полный исторический audit, stop/epoch/leadership/source, Calendar before/
+after HTTP, controls-first/budget20/UNCERTAIN сохранены. CI47750659962/run269:
+3663passed/1skipped/2warnings, все11new cases включены (2pure/9PG),593.22s.
+Infra1014/speech44/local55 не прибавляются. Restore/migration/reply-loss/restart/
+permissions/Telegram mock/container/Ubuntu gates PASS; Python/npm advisories0,
+BanditMH0. Warnings Starlette TestClient и Pydantic alias сохранены. Source18f8380/
+mergeb939aa9/общий tree632bd824 сверены, PR150 зависит от unmergedPR149.
+Docker локально unavailable, PG выполнен в CI. VPS/merge/paid/Google/briefings0;
+последний проверенный live sourcePR149. Реальное ускорение нового кода не измерено,
+Stage3partial. Далее отдельная exact server preparation/approval/live voice.
+[Реализация, итоговый CI и границы выпуска](handoff/JARVIS_ATOMIC_VOICE_PUBLICATION_2026-12-07.md).
+
 7декабря — локально подготовлено объединение voice проверки и публикации под
 одним Control lock: worker full audit scans4→3/local answer2→1, без TTL cache,
 ослабления исторического аудита или полномочий. Source/profile проверены атомарно
