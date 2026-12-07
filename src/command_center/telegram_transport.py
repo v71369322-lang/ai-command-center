@@ -11,6 +11,7 @@ from typing import Literal
 
 import httpx
 from pydantic import BaseModel, ConfigDict, Field
+from sqlalchemy.exc import SQLAlchemyError
 
 from .store import Denied, canonical, digest
 from .telegram_menu import keyboard
@@ -51,12 +52,35 @@ def connection(path):
         raise Denied('telegram_connection_invalid_or_unavailable') from None
 
 
+FAILURE_KINDS = frozenset({'http_status', 'response_format', 'response_size', 'timeout',
+                           'connection', 'database', 'unexpected', 'unknown'})
+
+
+def failure_phase(error, default='unknown'):
+    try:
+        value = getattr(error, 'telegram_failure_phase', None)
+    except Exception:
+        return default
+    return value if type(value) is str and value in {'before_http', 'http', 'after_response'} else default
+
+
+def _mark_failure_phase(error, phase):
+    try:
+        error.telegram_failure_phase = phase
+    except Exception:
+        pass  # Diagnostics must not replace the original guard exception.
+
+
 class TelegramHTTPError(Exception):
-    def __init__(self, code, retryable=False, retry_after=0, *, method=None):
+    def __init__(self, code, retryable=False, retry_after=0, *, method=None, failure_kind='unknown',
+                 phase='http'):
         super().__init__(code)
         self.retryable = retryable
         self.retry_after = retry_after
         self.method = method
+        self.failure_kind = failure_kind if type(failure_kind) is str and failure_kind in FAILURE_KINDS else 'unknown'
+        self.telegram_failure_phase = phase if type(phase) is str and phase in {
+            'before_http', 'http', 'after_response'} else 'http'
 
 
 class BotCredentialFilter(logging.Filter):
@@ -170,10 +194,14 @@ class ConfiguredTelegramHTTP:
 
     def call(self, method, body):
         redact_http_logs()
-        self.check_enabled()
-        if getattr(self, 'runtime_guard', None):
-            self.runtime_guard()
-        self.validate(method, body)
+        try:
+            self.check_enabled()
+            if getattr(self, 'runtime_guard', None):
+                self.runtime_guard()
+            self.validate(method, body)
+        except Exception as error:
+            _mark_failure_phase(error, 'before_http')
+            raise
         url = 'https://api.telegram.org/bot' + self._token + '/' + method
         try:
             with self.client.stream('POST', url, json=body) as response:
@@ -181,7 +209,7 @@ class ConfiguredTelegramHTTP:
                 for chunk in response.iter_bytes(chunk_size=8192):
                     data.extend(chunk)
                     if len(data) > 65536:
-                        raise TelegramHTTPError('telegram_response_too_large')
+                        raise TelegramHTTPError('telegram_response_too_large', failure_kind='response_size')
                 if response.status_code != 200:
                     retry_after = 0
                     retryable = response.status_code >= 500
@@ -192,24 +220,38 @@ class ConfiguredTelegramHTTP:
                         except (KeyError, TypeError, ValueError):
                             retryable = False
                     raise TelegramHTTPError('telegram_http_' + str(response.status_code), retryable,
-                                            retry_after if retryable and response.status_code == 429 else 0)
+                                            retry_after if retryable and response.status_code == 429 else 0,
+                                            failure_kind='http_status')
                 value = json.loads(data)
                 if not isinstance(value, dict) or value.get('ok') is not True or 'result' not in value:
-                    raise TelegramHTTPError('telegram_response_invalid')
-                self.check_enabled()
-                if getattr(self, 'runtime_guard', None):
-                    self.runtime_guard()
+                    raise TelegramHTTPError('telegram_response_invalid', failure_kind='response_format')
+                try:
+                    self.check_enabled()
+                    if getattr(self, 'runtime_guard', None):
+                        self.runtime_guard()
+                except Exception as error:
+                    _mark_failure_phase(error, 'after_response')
+                    raise
                 return value['result']
         except Denied:
             raise
         except TelegramHTTPError as error:
             error.method = method
             raise
-        except httpx.TransportError:
-            raise TelegramHTTPError('telegram_transport_unavailable', True, method=method) from None
-        except Exception:
+        except httpx.TimeoutException as error:
+            raise TelegramHTTPError('telegram_transport_unavailable', True, method=method,
+                                    failure_kind='timeout', phase=failure_phase(error, 'http')) from None
+        except httpx.TransportError as error:
+            raise TelegramHTTPError('telegram_transport_unavailable', True, method=method,
+                                    failure_kind='connection', phase=failure_phase(error, 'http')) from None
+        except json.JSONDecodeError as error:
+            raise TelegramHTTPError('telegram_network_or_response_uncertain', True,
+                                    failure_kind='response_format', phase=failure_phase(error, 'http')) from None
+        except Exception as error:
             # A URL-bearing httpx exception must never escape to logs/tracebacks.
-            raise TelegramHTTPError('telegram_network_or_response_uncertain', True) from None
+            raise TelegramHTTPError('telegram_network_or_response_uncertain', True,
+                                    failure_kind='database' if isinstance(error, SQLAlchemyError) else 'unexpected',
+                                    phase=failure_phase(error, 'http')) from None
 
     def send_document(self, data, filename):
         """One bounded owner-only multipart upload, never arbitrary URLs/file IDs."""

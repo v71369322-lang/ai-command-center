@@ -1,0 +1,552 @@
+{
+  "schema": 1,
+  "scope": {
+    "pr": 151,
+    "source_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "previous_revision": "18f8380e688a5fa2a44786279ffc2f815a5eac07",
+    "previous_bundle": "49359aea4199e5e3f4d1220490e959202b14dc3de916c8041aae7310e1bca44f",
+    "candidate_bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+    "preparation_digest": "7b12b4b909e62f4e4d95a6f44dc193f959fc73ce2a583ff2e3fd4aac3ecfdfc9",
+    "approved_at": "2026-12-07T15:55:55+00:00",
+    "approved_until": "2026-12-07T16:55:55+00:00",
+    "owner_instruction": "Owner says разрешаю to a new one-hour action: delete only five named previously copied/restored archives, install PR151/source6c5853d with fresh backup/restore/custody and Telegram latency check. No paid AI, Google writes, briefings, other deletions, quota change or merge.",
+    "deployment_authorized": true,
+    "retention_authorized": false,
+    "backup_quota": 536870912,
+    "quota_activation_authorized": false,
+    "paid_calls_authorized": false,
+    "calendar_writes_authorized": false,
+    "briefing_activation_authorized": false,
+    "merge_authorized": false,
+    "telegram_tests_authorized": true,
+    "images": {
+      "app": "sha256:a91cb41698df80075e5cd50f8ee3d2fd300c731429d72964f4a61e8b27206637",
+      "speech": "sha256:89592a6a7ab54eaa1dddf55d06655fe1444531d2152b9bd242d7dc5ed0b9af1b"
+    }
+  },
+  "status": "INSTALLED_VERIFIED_TEXT_PASS_VOICE_DELIVERY_FAILED_UNCERTAIN",
+  "release": {
+    "source": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "previous_revision": "18f8380e688a5fa2a44786279ffc2f815a5eac07",
+    "previous_bundle": "49359aea4199e5e3f4d1220490e959202b14dc3de916c8041aae7310e1bca44f",
+    "candidate_bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+    "preparation_digest": "7b12b4b909e62f4e4d95a6f44dc193f959fc73ce2a583ff2e3fd4aac3ecfdfc9",
+    "root": "/home/acc-control/jarvis-local-read-6c5853d-release",
+    "source_bundle_sha256": "736ab74418da0197ae40f27269168a75b81525cdc8f58859518454104fdd1f48"
+  },
+  "ci": {
+    "id": 47837206599,
+    "number": 271,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/v71369322-lang/ai-command-center/actions/runs/47837206599",
+    "tested_revision": "921e6e15f3679c9c8880763c68ec488960fa6019",
+    "tested_tree_equals_source_tree": true,
+    "synthetic_job": 146691341783,
+    "speech_job": 146691342573,
+    "main_suite": {
+      "passed": 3696,
+      "skipped": 1,
+      "failed": 0,
+      "warnings": 1,
+      "seconds": 595.28,
+      "warning": "Starlette TestClient/httpx deprecation"
+    },
+    "infra_passed": 1014,
+    "speech_passed": 44,
+    "speech_seconds": 0.52,
+    "source_pinned_speech_image_import": "passed",
+    "dependency_audits": {
+      "python_advisories": 0,
+      "python_dependencies": 64,
+      "npm_advisories": 0,
+      "speech_advisories": 0,
+      "bandit_medium_high": 0,
+      "bandit_reviewed_low": 126
+    },
+    "gates_passed": [
+      "ruff_contract_exports_web_build_current_synthetic_credential_scan",
+      "encrypted_backup_isolated_networkless_restore_interlock_audit",
+      "old_release_migration_reply_loss_reconciliation_once_boot_preservation",
+      "container_api_worker_approval_verifier_closed_web",
+      "restart_persistence_cancellation_new_work",
+      "sigkill_independent_watchdog_runtime_absence_exact_resume",
+      "f2_coding_failed_checks_repair_independent_replay_mock_pr",
+      "runtime_permissions_secret_mounts_loopback",
+      "telegram_fake_bot_api_actual_pg_redis_worker_broker_coding_report",
+      "closed_profile_backup_restore_recreate_restart",
+      "first_experiment_profile_boundaries_pins",
+      "ubuntu_synthetic_operator_mailbox_duplicate_and_root_inspection",
+      "ubuntu_24_04_networkless_readonly_prerequisites"
+    ],
+    "runner_warnings": "Node punycode and Node20 action deprecation notices retained in CI logs",
+    "production_or_rootless_systemd_acceptance": false
+  },
+  "installed": {
+    "status": "INSTALLED_VERIFIED_TEXT_PASS_VOICE_DELIVERY_FAILED_UNCERTAIN",
+    "observed_at": "2026-12-07T16:26:23.305113+00:00",
+    "source_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+    "preparation_digest": "7b12b4b909e62f4e4d95a6f44dc193f959fc73ce2a583ff2e3fd4aac3ecfdfc9",
+    "journals": "VERIFIED",
+    "services": [
+      {
+        "id": "35f0594e2f55b9c2388f53a99198bd306cd1639f49dc2a588c8e6756bcd1812d",
+        "image": "sha256:a91cb41698df80075e5cd50f8ee3d2fd300c731429d72964f4a61e8b27206637",
+        "name": "api",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+        "running": true,
+        "started_at": "2026-12-07T16:02:59.934282509Z"
+      },
+      {
+        "id": "eb107c84514dd71179538379cc842183caeed8f83d5fbe73693c71a6bb7133fd",
+        "image": "sha256:a91cb41698df80075e5cd50f8ee3d2fd300c731429d72964f4a61e8b27206637",
+        "name": "telegram",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+        "running": true,
+        "started_at": "2026-12-07T16:02:59.722675829Z"
+      },
+      {
+        "id": "882c1604eecd2cbf4d1ec05c5ec8744942448067383a635a90b6334e55cd0b4b",
+        "image": "sha256:89592a6a7ab54eaa1dddf55d06655fe1444531d2152b9bd242d7dc5ed0b9af1b",
+        "name": "voice",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+        "running": true,
+        "started_at": "2026-12-07T16:03:00.221279643Z"
+      },
+      {
+        "id": "e5a5feb649c66e6ea13a03d8d059ea4c30a47da615af81ef671760fb73afc028",
+        "image": "sha256:392c708576858a9a583a1b937503a99df57ca5dae63890748f4d0f2fc848abc6",
+        "name": "db",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": false,
+        "restarts": 0,
+        "revision": null,
+        "running": true,
+        "started_at": "2026-10-27T11:11:21.809184753Z"
+      },
+      {
+        "id": "3282364b0b4dfea0bf04ddc619544635cdb2d89a9732981fcacfc6fdbc554d62",
+        "image": "sha256:e965140ddfcc015d5ad17b0d56f3d0195834a0bdcba3c490b253e45ce81138b0",
+        "name": "redis",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": null,
+        "running": true,
+        "started_at": "2026-12-07T16:02:58.49538318Z"
+      }
+    ],
+    "authoritative_db_container_unchanged": true,
+    "runtime_unchanged_after_initial_target_observation": true,
+    "approved_retention_deleted_count": 5,
+    "approved_retention_freed_bytes": 43755129,
+    "original_35_archives_preserved": true,
+    "new_archives": 3,
+    "backup_quota": 536870912,
+    "quota_changed": false,
+    "backup_used": 490874096,
+    "backup_free": 45996816,
+    "control": {
+      "halted": false,
+      "recovery": false,
+      "epoch": 156,
+      "actual": 4,
+      "reserved": 0,
+      "uncertain": 0
+    },
+    "heartbeats": {
+      "telegram_service_heartbeat": {
+        "time": "2026-12-07T16:26:15.448794+00:00",
+        "state": null,
+        "poll_state": "ready",
+        "age_seconds": 16.92
+      },
+      "telegram_voice_worker_heartbeat": {
+        "time": "2026-12-07T16:26:31.585251+00:00",
+        "state": "IDLE",
+        "poll_state": null,
+        "age_seconds": 0.78
+      }
+    },
+    "audit_verified": true,
+    "ledger_verified": true,
+    "briefings_off": true,
+    "paid_calls": 0,
+    "google_calls": 0,
+    "calendar_writes": 0,
+    "apply_attempts": 1,
+    "apply_exit": 1,
+    "reconcile_attempts": 1,
+    "stock_reconcile": {
+      "status": "PLANNING_ACTIVATION_RECONCILED",
+      "candidate_bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+      "runtime_changed": false,
+      "binding_changed": false,
+      "task_admission_resumed": false,
+      "paid_calls": 0
+    },
+    "voice_acceptance_complete": false,
+    "personal_records_created": 0,
+    "all_personal_records_and_preferences_unchanged": true,
+    "old_uncertain_deliveries_unchanged": true,
+    "strict_full_acceptance_passed": false,
+    "voice_queries": [
+      {
+        "completed_count": 1,
+        "events_changed": false,
+        "intake_at": "2026-12-07T16:13:49.408507+00:00",
+        "intake_to_sent_seconds": null,
+        "intent_action": "deadline_view",
+        "model_called": false,
+        "no_save_keyboard": true,
+        "project_selected": false,
+        "proposal_id": "3e400f84-dba4-584f-98f3-c0f0011e778f",
+        "queue_at": "2026-12-07T16:14:11.582243+00:00",
+        "queue_to_sent_seconds": null,
+        "reply_matches_independent_current_records": true,
+        "reply_state": "UNCERTAIN",
+        "sent_at": null,
+        "source_number": "131179658",
+        "source_state": "DONE",
+        "status": "answered",
+        "task_created": false,
+        "tomorrow_header_matches": true,
+        "transcript_matches_owner_question": true
+      },
+      {
+        "completed_count": 1,
+        "events_changed": false,
+        "intake_at": "2026-12-07T16:21:44.567679+00:00",
+        "intake_to_sent_seconds": null,
+        "intent_action": "deadline_view",
+        "model_called": false,
+        "no_save_keyboard": true,
+        "project_selected": false,
+        "proposal_id": "8ff6cbfe-3a3c-5180-a6c0-e2333d950422",
+        "queue_at": "2026-12-07T16:22:05.190653+00:00",
+        "queue_to_sent_seconds": null,
+        "reply_matches_independent_current_records": true,
+        "reply_state": "UNCERTAIN",
+        "sent_at": null,
+        "source_number": "131179660",
+        "source_state": "DONE",
+        "status": "answered",
+        "task_created": false,
+        "tomorrow_header_matches": true,
+        "transcript_matches_owner_question": true
+      }
+    ],
+    "voice_delivery_failure_proof": {
+      "observed_at": "2026-12-07T16:27:03.122609+00:00",
+      "source_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+      "audit_verified": true,
+      "new_uncertain_voice_answers": [
+        {
+          "proposal_id": "3e400f84-dba4-584f-98f3-c0f0011e778f",
+          "delivery_id": "cf634678ad521ff173aaf9aac89758a8bd18344f0066da28ea2c3788a57c0790",
+          "state": "UNCERTAIN",
+          "message_id_known": false,
+          "request_anchor_verified": true,
+          "offline_send_validation_passed": true,
+          "body_identical_to_verified_text_reply": true
+        },
+        {
+          "proposal_id": "8ff6cbfe-3a3c-5180-a6c0-e2333d950422",
+          "delivery_id": "9f6ede6db331932ab3400ff4d861f71dc1350650066dd9580dfbde643d4e8c5e",
+          "state": "UNCERTAIN",
+          "message_id_known": false,
+          "request_anchor_verified": true,
+          "offline_send_validation_passed": true,
+          "body_identical_to_verified_text_reply": true
+        }
+      ],
+      "http_calls": 0,
+      "database_read_only": true,
+      "credentials_binding_unchanged": true,
+      "cause_proven": false,
+      "automatic_resends": 0,
+      "manual_journal_changes": 0,
+      "old_uncertain_deliveries_unchanged": true
+    },
+    "browser_ui_timings": {
+      "source_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+      "browser": "existing Telegram Web tab",
+      "normal_resume_request_at": "2026-12-07T19:11:14+03:00",
+      "fresh_resume_prompt_epoch": 155,
+      "resume_open_reply_at": "2026-12-07T19:12:11+03:00",
+      "fresh_text_sent_at": "2026-12-07T19:12:30+03:00",
+      "fresh_text_reply_at": "2026-12-07T19:12:48+03:00",
+      "telegram_message_timestamp_delta_seconds": 18,
+      "resolution_seconds": 1,
+      "question": "Какие задачи на завтрашний день?",
+      "answer_date": "2026-12-08",
+      "new_answer_observed_after_exact_outgoing_question": true,
+      "raw_private_chat_exported": false,
+      "old_pr150_clean_text_seconds": 31,
+      "single_samples_not_sla": true,
+      "confirmation_wait_timed_out_before_actual_reply": true,
+      "confirmation_clicked_once": true,
+      "fresh_voice_sent_at": "2026-12-07T19:13:33+03:00",
+      "fresh_voice_ack_at": "2026-12-07T19:14:03+03:00",
+      "fresh_voice_ack_seconds": 30,
+      "fresh_voice_full_answer_observed": false,
+      "independent_followup_text_sent_at": "2026-12-07T19:20:01+03:00",
+      "independent_followup_text_reply_at": "2026-12-07T19:20:22+03:00",
+      "independent_followup_text_seconds": 21,
+      "second_fresh_voice_sent_at": "2026-12-07T19:21:36+03:00",
+      "second_fresh_voice_ack_at": "2026-12-07T19:21:56+03:00",
+      "second_fresh_voice_ack_seconds": 20,
+      "second_fresh_voice_full_answer_observed": false
+    },
+    "failed_probes": [
+      {
+        "observed_at": "2026-12-07T16:07:45.875000+00:00",
+        "probe": "health.py",
+        "status": "failed",
+        "type": "AssertionError",
+        "line": 21,
+        "reason": "restore target absence asserted while authorized postbackup isolated restore was still running",
+        "live_runtime_modified": false,
+        "guard_removed": false,
+        "next_action": "wait for verified postbackup and disposable removal, then rerun unchanged probe"
+      },
+      {
+        "probe": "voice_acceptance_probe.py check",
+        "type": "AssertionError",
+        "line": 91,
+        "reason": "first new voice answer delivery became UNCERTAIN; original strict acceptance failed and is retained",
+        "guards_weakened": false
+      }
+    ],
+    "transient_stale_snapshot": {
+      "observed_at": "2026-12-07T16:25:23.149298+00:00",
+      "status": "stale",
+      "final_database_heartbeat_observed_at": "2026-12-07T16:26:32.367345+00:00",
+      "final_fresh_heartbeat_verified": true
+    },
+    "voice_question_module_pins": {
+      "latency": "20e52d1329beeb04f855055cfffc9c6f2bcdbe31c3c9c6f83633f1851efbda75",
+      "personal_deadlines": "10506d418216393505da804033c4c8d70ed42d33969d8742a630b3877373eee3",
+      "store": "dc2716c9e49db9d6a84d08d8cea7172c58e26641c6027b014567661518ffa1b1",
+      "telegram_agenda": "3ad719858e217675f277bc7c48170583069f4591c1933ddefbe8d37671aef311",
+      "telegram_bridge": "08b2160b0cbd7f1c9a9625f0a8b150bea912b60d9ba26ec50a02b983829ca89e",
+      "telegram_local_reads": "1e373ae1079c877c0769cddfb829a10238ee7d4df86be41e03f9591417069c5a",
+      "telegram_voice_requests": "5df9841e9d890448bd034b333adae86f154d66a0e2fd9ef8f43af4b1a7a75826",
+      "telegram_voice_transcripts": "c83bcd17ee04e94402df8028b697373b6e180a099e65733cdaabac4033a083cd",
+      "voice_read_queries": "b1010bdccab7fd4d73cefa1f4817ce63cfab27a7226ef39ebbadc17d95d11738",
+      "voice_worker": "5fe6f44e27cf3b19d4e329064d4288ecb8f1bfb164688ca2f7915856fadd334d"
+    },
+    "backup_proofs": [
+      {
+        "phase": "pre",
+        "file": "backup_ea6b837d46c44398994c3abefe84c1ff.enc",
+        "sha256": "210cf36554a2d1e4a4e5184d19b72257dc8ae6d436c2cb801f3fc79b5cd1831c",
+        "bytes": 11834469,
+        "independent_pc_decrypt_verified": true,
+        "full_isolated_restore": true,
+        "plaintext_written": false
+      },
+      {
+        "phase": "post",
+        "file": "backup_4f234b509a154101b479e5ffda3a7e0a.enc",
+        "sha256": "ea51d30dc48d601b44ea91d4a7b83440ccc1c6234d23610a17455a1611bcf065",
+        "bytes": 11837453,
+        "independent_pc_decrypt_verified": true,
+        "full_isolated_restore": true,
+        "plaintext_written": false
+      }
+    ],
+    "whole_stage3_complete": false,
+    "disk_free": 7775182848,
+    "memory": {
+      "MemAvailable": "5430336 kB",
+      "MemTotal": "8025552 kB",
+      "SwapFree": "3940348 kB",
+      "SwapTotal": "4012540 kB"
+    },
+    "text_acceptance": {
+      "briefing_activation": false,
+      "calendar_writes": 0,
+      "counts_delta": {
+        "active": 0,
+        "blocked": 0,
+        "deferred": 0,
+        "delegated": 0,
+        "waiting": 0
+      },
+      "fresh_direct_voice_acceptance_complete": false,
+      "google_calls": 0,
+      "no_save_or_project_picker": true,
+      "observed_at": "2026-12-07T16:25:23.149298+00:00",
+      "paid_calls": 0,
+      "personal_data_unchanged": true,
+      "questions": [
+        {
+          "intake_to_sent_seconds": 13.539,
+          "kind": "capture",
+          "no_save_keyboard": true,
+          "number": "131179657",
+          "period": null,
+          "plan_proposed": false,
+          "plan_reply_hash": null,
+          "planning": false,
+          "public_text_question": true,
+          "reply_matches_independent_current_records": true,
+          "reply_sha256": "a1664ea49a133645e43b603370e257aa218a9b5602d389328bb22ca71270dd0d",
+          "reply_state": "SENT",
+          "tomorrow_header_matches": true
+        },
+        {
+          "intake_to_sent_seconds": 13.574,
+          "kind": "capture",
+          "no_save_keyboard": true,
+          "number": "131179659",
+          "period": null,
+          "plan_proposed": false,
+          "plan_reply_hash": null,
+          "planning": false,
+          "public_text_question": true,
+          "reply_matches_independent_current_records": true,
+          "reply_sha256": "a1664ea49a133645e43b603370e257aa218a9b5602d389328bb22ca71270dd0d",
+          "reply_state": "SENT",
+          "tomorrow_header_matches": true
+        }
+      ],
+      "source_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+      "status": "TEXT_ACCEPTANCE_PASS",
+      "tomorrow_header_matches": true,
+      "two_independent_text_queries_verified": true,
+      "voice_delivery_acceptance_passed": false
+    },
+    "voice_replay": {
+      "database_transaction_read_only": true,
+      "existing_replays": 2,
+      "independent_new_process": true,
+      "live_service_restart_performed": false,
+      "new_audit_events": 0,
+      "new_deliveries": 0,
+      "new_updates": 0,
+      "original_done_intake_unchanged": true,
+      "provider_calls": 0,
+      "status": "COMPLETED_VOICE_READ_REPLAY_READ_ONLY_PASS"
+    }
+  },
+  "retention_exact_files": [
+    {
+      "bundle": "aa4d9b9bba1c88232555e3988a355c5c4bef426e5bca600ca415f723e2898403",
+      "created_at": "2026-11-30T12:10:32.188938+00:00",
+      "dump_sha256": "cd1b997ebb29a33ba23e1b13ec11e2b5743c90ef87781b562cd95d347fc255b2",
+      "name": "backup_8653bb20033440f49201f2c9fbe34244.enc",
+      "sha256": "567a9d24c2a8905ac7a049ecc5f3772473edcba1a16664f09698344c41c78b99",
+      "size": 8065333
+    },
+    {
+      "bundle": "aa4d9b9bba1c88232555e3988a355c5c4bef426e5bca600ca415f723e2898403",
+      "created_at": "2026-11-30T12:25:54.253042+00:00",
+      "dump_sha256": "b0b14d570f6d6e5059114cea1cfac60592d155dfe31126700806714f345d5b24",
+      "name": "backup_846315073aec4ca885788e17fde8fca7.enc",
+      "sha256": "56d0636d9c2a3fc4e0b27815cd144b40a20ff0fbe46a11b46a30374314c26aca",
+      "size": 8089443
+    },
+    {
+      "bundle": "aa4d9b9bba1c88232555e3988a355c5c4bef426e5bca600ca415f723e2898403",
+      "created_at": "2026-12-02T10:18:45.497174+00:00",
+      "dump_sha256": "52028c8efeb949a80ce5aead18f0963067fb9744c9002afc2bd2506067240433",
+      "name": "backup_f36bfdbdd56d4281a5457348ee6c18f2.enc",
+      "sha256": "8cb7060fc2451babf61f19677a9e694c10e5e1de6b456b260010704840068d13",
+      "size": 8927310
+    },
+    {
+      "bundle": "b74c54f5d5a7db39271dccc7fa1e7d5874cd065fbbaed95b0845a3ac30df723e",
+      "created_at": "2026-12-03T02:58:15.215299+00:00",
+      "dump_sha256": "d41c4460e9775676c09766064fb1f9f237151834e7b253dcc73388cbcb01d5d8",
+      "name": "backup_e93e8a38157145b2b93a0476b618aea2.enc",
+      "sha256": "b29bb718b7f2b7ba0f850767da4dd6f7f809119f71e3befb3c39cd1cc627656c",
+      "size": 9325361
+    },
+    {
+      "bundle": "b74c54f5d5a7db39271dccc7fa1e7d5874cd065fbbaed95b0845a3ac30df723e",
+      "created_at": "2026-12-03T03:19:38.537509+00:00",
+      "dump_sha256": "db63060d5da3e6ad44e2499e5d59856fb4b79bb3399d51cc6799580f2720a575",
+      "name": "backup_be202eac70ef4e478d5e284335f77b6e.enc",
+      "sha256": "9805d68d4924bf1857350036d8ff31b3b416b049856bdd5a72bae8a8e7054bb2",
+      "size": 9347682
+    }
+  ],
+  "retention_phase": "VERIFIED",
+  "early_health_probe_failure": {
+    "observed_at": "2026-12-07T16:07:45.875000+00:00",
+    "probe": "health.py",
+    "status": "failed",
+    "type": "AssertionError",
+    "line": 21,
+    "reason": "restore target absence asserted while authorized postbackup isolated restore was still running",
+    "live_runtime_modified": false,
+    "guard_removed": false,
+    "next_action": "wait for verified postbackup and disposable removal, then rerun unchanged probe"
+  },
+  "apply_classification": {
+    "rows": [
+      {
+        "status": "EXACT_ATTACHMENT_ACTIVATION_STARTED",
+        "approved_until": 1796662555
+      },
+      {
+        "status": "BLOCKED_REQUIRES_INSPECTION"
+      }
+    ],
+    "exit": [
+      "1"
+    ],
+    "cause_proven": false,
+    "apply_attempts": 1
+  },
+  "encrypted_installed_checkpoint": {
+    "file": "/home/acc-control/jarvis-local-read-6c5853d-release/installed-checkpoint-recovery.enc",
+    "bytes": 3179707,
+    "sha256": "911548edb396234243c8c197907cb7566ea3d8db65a12bf57c5036ad6b379b23",
+    "source_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "candidate_bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+    "journals": "VERIFIED",
+    "contains_db_dump": false,
+    "contains_model_or_image_payloads": false,
+    "contains_protected_credentials": true,
+    "voice_acceptance_complete": false,
+    "text_acceptance_passed": true,
+    "acceptance_status": "INSTALLED_VERIFIED_TEXT_PASS_VOICE_DELIVERY_FAILED_UNCERTAIN"
+  },
+  "pc_checkpoint_proof": {
+    "status": "PC_INSTALLED_CHECKPOINT_INDEPENDENTLY_VERIFIED",
+    "bytes": 3179707,
+    "sha256": "911548edb396234243c8c197907cb7566ea3d8db65a12bf57c5036ad6b379b23",
+    "source_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "journals": "VERIFIED",
+    "source_preparation_all_file_pins_verified": true,
+    "same_voice_calendar_profiles_and_keys": true,
+    "active_telegram_binding_matches_prepared": true,
+    "plaintext_keys_or_dump_written": false,
+    "text_acceptance_passed": true,
+    "voice_acceptance_complete": false,
+    "acceptance_status": "INSTALLED_VERIFIED_TEXT_PASS_VOICE_DELIVERY_FAILED_UNCERTAIN"
+  },
+  "application_source_changed_during_installation": false,
+  "merge": 0,
+  "google_writes": 0,
+  "briefings_activated": 0,
+  "whole_stage3_complete": false
+}

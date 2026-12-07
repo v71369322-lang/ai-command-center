@@ -1,5 +1,34 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+7 декабря — **PR151/source6c5853d УСТАНОВЛЕН, обе VERIFIED**.
+Новое exact окно15:55:55–16:55:55UTC; только5 согласованных копий сняты43755129B,
+PC originals сохранены/fresh decrypt+5 full restores PASS. Прочие35 сохранены+3новых,
+всего38/quota512МиБ unchanged; fresh pre/post restore+PC custody PASS.
+Apply1/exit1, exacttarget уже работал; один stock reconcile, runtime/binding unchanged,
+initial cause UNPROVEN. Primary DB прежняя, все5running/noOOM/restart0,11pins PASS.
+Ранний health failure из-за ещё работающего disposable restore сохранён;
+после его завершения тот же guard PASS. Text PASS, fresh voice FAILED: 2 UNCERTAIN deliveries.
+Paid/Google/briefings0; этап3 частичный.
+[Установка, копии, реальные проверки и продолжение](../handoff/JARVIS_PR151_INSTALLED_2026-12-07.md).
+
+7 декабря — PR151 подготовлен к установке: exact images/pins/stock candidate и
+защищённый пакет на ПК проверены. Установка ожидает отдельного разрешения на
+5 конкретных старых дубликатов и exact выпуск; все5 full isolated restores PASS,
+на сервере по-прежнему рабочий PR150. Новый live speedup не измерен, этап3 частичный.
+[Готовый пакет и конкретный план](../handoff/JARVIS_PR151_PREPARATION_2026-12-07.md).
+
+7декабря — **PR151: локальные вопросы и polling, CI SUCCESS, не установлен**.
+Меньше повторных Control admissions/full audit scans для local list/deadline
+text и пустых recovery очередей, без cache/ослабления истории или новых прав.
+Meeting/mixed/mutations/recovery сохраняют прежние handlers. New17pure/16PG
+cases PASS; CI2713696passed/1skip/1warning, container/restore/watchdog/Ubuntu PASS.
+Local2executor failures безDocker сохранены отдельно; полный CI с prerequisites
+прошёл. Реальная новая скорость ещё не измерена. Общий этап3 остаётся частичным;
+это ограниченная доработка надёжности/скорости, не закрытие памяти, нагрузок и
+проактивности. Далее exact release preparation и свежий замер по новому scope.
+VPS/install/merge/paid/Google/briefings0.
+[Код, проверки, границы и продолжение](../handoff/JARVIS_LOCAL_READ_ADMISSION_2026-12-07.md).
+
 7декабря — **PR150 normalresume/text/свежийvoice/replay проверены**.
 Встроенный Telegram работает, ownerconfirmation далаOPEN153 без платных прав.
 Голосовой вопрос о задачах на завтра получает ответ без сохранения/picker;

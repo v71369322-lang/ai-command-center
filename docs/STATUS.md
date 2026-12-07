@@ -1,5 +1,43 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7 декабря — **PR151/source6c5853d УСТАНОВЛЕН, обе VERIFIED**.
+Новое exact окно15:55:55–16:55:55UTC; только5 согласованных копий сняты43755129B,
+PC originals сохранены/fresh decrypt+5 full restores PASS. Прочие35 сохранены+3новых,
+всего38/quota512МиБ unchanged; fresh pre/post restore+PC custody PASS.
+Apply1/exit1, exacttarget уже работал; один stock reconcile, runtime/binding unchanged,
+initial cause UNPROVEN. Primary DB прежняя, все5running/noOOM/restart0,11pins PASS.
+Ранний health failure из-за ещё работающего disposable restore сохранён;
+после его завершения тот же guard PASS. Text PASS, fresh voice FAILED: 2 UNCERTAIN deliveries.
+Paid/Google/briefings0; этап3 частичный.
+[Установка, копии, реальные проверки и продолжение](handoff/JARVIS_PR151_INSTALLED_2026-12-07.md).
+
+7 декабря — **PR151: точный кандидат и защищённый PC package проверены; не установлен**.
+Source6c5853d/candidateb556deb7/preparation7b12b4b9, CI271 SUCCESS повторно сверен.
+Новые app/speech образы и11 module pins PASS, stock prepare/inspect PASS.
+Работает PR150/обаVERIFIED, те же5 контейнеров/primary DB/noOOM/restart0,
+audit+ledger PASS/OPEN153/4/0/0, Telegramready/voiceIDLE. Все40 архивов/latest
+и quota512МиБ сохранены. Capacity blocker: stock предлагает5 старых дубликатов,
+43755129B; все originals уже protectedPC/AEAD/full isolated restore PASS.
+Удалено0, apply0, paid/Google/briefings0. Новая скорость не измерена, этап3 частичный.
+[Пакет, пять exact файлов, план установки и восстановления](handoff/JARVIS_PR151_PREPARATION_2026-12-07.md).
+
+7декабря — **Draft PR151: меньше проверок для локальных вопросов и пустых очередей;
+итоговый CI SUCCESS, НЕ УСТАНОВЛЕНО**. Source6c5853d/basePR150/merge921e6e15,
+общий tree625d0e61. Новый local list/deadline intake/render/outbox под одним
+полностью проверенным Control lock (3audit scans→1); writes/Calendar/mixed/
+meeting context и старые RECEIVED сохраняют существующие handlers. Read-only
+EXISTS hints убирают2пустых admission передpoll, но каждая poll snapshot всё
+равно проверяет всю историю подControl. Negative-hint race коротко pollится и
+не теряет intake; positive hints не полномочия. Store.check_audit/transport/
+controls-first/общий20/UNCERTAIN/source/epoch/lease/fencing unchanged.
+Host42pure/new16PG PASS; expanded425pass/2failed безDocker в узком harness,
+ошибки сохранены. CI271:3696passed/1skipped/1warning, infra1014/speech44 отдельно;
+executor/container/restore/migration/watchdog/Ubuntu gates PASS. Python/npm/speech
+advisories0/Bandit medium-high0/reviewedLOW126; source/merge tree совпадает. Локальные
+synthetic PG/Redis остановлены, CRM и VPS не изменялись. Новая скорость на VPS
+не измерена, paid/Google/briefings0, общий этап3 частичный.
+[Изменение, проверки и дальнейшая подготовка](handoff/JARVIS_LOCAL_READ_ADMISSION_2026-12-07.md).
+
 7декабря12:50МСК — **PR150 text/fresh voice/read-only replay PASS, OPEN153**.
 Встроенная Telegram вкладка подключена штатным Browser runtime; настоящая fresh
 owner confirmation сняла normal stop. Новый read-only VPS scope09:38:53–10:38:53UTC,
