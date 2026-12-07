@@ -1,5 +1,30 @@
 # Измерение задержек Telegram и offline voice
 
+Локальная доработка7декабря объединяет source/profile проверки worker с полностью
+проверенной транзакцией публикации, а local voice render/finish — с полностью
+проверенной транзакцией collector. Worker full scans4→3, local answer2→1;
+историческая tamper detection и отдельные Calendar before/after HTTP проверки
+сохранены. Это не TTL cache; реальное ускорение пока не измерено/не установлено.
+[Изменение, границы и проверки](../handoff/JARVIS_ATOMIC_VOICE_PUBLICATION_2026-12-07.md).
+
+7декабря fresh owner voice PR149 acceptance/replay PASS. Ack13.406s/full46.335s,
+queue→sent20.540s; дата8декабря верна, новых записей нет. В точно сопоставленном
+workcycle ASR0.369s/download0.460s,4audit checks9.036s/admission5.954s; root17.187s.
+Replypollcycle:5audit checks11.422s/admission11.283s/send0.408s, root31.408s
+включает фон послеSENT. Интервалы вложенные; не складывать и не объявлять root
+временем ответа. Один образец показывает значимые расходы audit/admission,
+не доказывает ускорение/SLA/причину каждого исключения. Модель не менялась.
+[Измерения, midnight-aware probe, replay и сохранность](../handoff/JARVIS_PR149_VOICE_ACCEPTED_2026-12-07.md).
+
+6декабря PR149/source3fb1d69 установлен по отдельному часовому разрешению.
+Text acceptance PASS: intake→observed SENT17.954s, правильная дата7декабря,
+без новой записи. В соответствующем pollcycle6полных audit checks17.361s,
+11admission calls6.267s и send0.309s. Цикл33.395s включает фон после SENT;
+это inclusive durations, их не складывать и не считать полной задержкой ответа.
+Fresh voice/ASR измерение ещё PENDING; ускорение не доказано. Данные не дают
+разрешения ослаблять audit или повторять deployment.
+[Живые измерения, ограничения и точный checkpoint](../handoff/JARVIS_PR149_INSTALLED_2026-12-06.md).
+
 После живой проверки PR148 полный ответ на короткую voice занял44.180секунды,
 из них22.416секунды после durable read queue. Эти данные не разделяют ASR,
 ожидание admission, проверку audit, построение ответа и сетевую отправку.
@@ -62,7 +87,7 @@ send/commit. Все полные audit проверки, source/epoch/lease/fenc
 PostgreSQL с mock audio/decoder: исходный PROPOSED/FAILED, все ожидаемые измерения,
 однократную загрузку и IDLE при следующем обходе.
 
-До отдельной разрешённой установки эти строки на VPS не появятся. После установки
+До установки6декабря эти строки на VPS отсутствовали. Для голосовой приёмки
 нужны свежая прямая owner voice и ограниченное read-only чтение только этих JSON,
 сверка stage durations с существующими durable timestamps и проверка отсутствия
 дублей/изменения данных. Сначала измерить, затем выбирать ограниченное исправление.

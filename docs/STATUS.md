@@ -1,5 +1,78 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+7декабря — локально подготовлено объединение voice проверки и публикации под
+одним Control lock: worker full audit scans4→3/local answer2→1, без TTL cache,
+ослабления исторического аудита или полномочий. Source/profile проверены атомарно
+с publication; Calendar HTTP до/после checks и controls-first/budget20/UNCERTAIN
+сохранены.55pure PASS/Ruff/contractsPASS;9newPG collected/NOT RUN locally
+(Docker unavailable), итоговый CI нового source PENDING. НЕ УСТАНОВЛЕНО,
+реальное ускорение не доказано; VPS/paid/Google/briefings0, Stage3partial.
+[Изменение и проверяемые границы](handoff/JARVIS_ATOMIC_VOICE_PUBLICATION_2026-12-07.md).
+
+7 декабря06:57МСК — **PR149 fresh owner VOICE acceptance/replay PASS**.
+Новое read-only окно03:52:34–04:52:34UTC, старый install grant не продлевался.
+Прямой вопрос распознан верно, ответ на завтра2026-12-08, один queued/completed/
+answered/SENT/intakeDONE, без save/picker/new record. Ack13.406s/full46.335s/
+queue→sent20.540s — ускорение не доказано. Точный decoder cycle: ASR0.369s/
+download0.460s,4audit checks9.036s/admission5.954s. В replycycle5audit11.422s/
+admission11.283s/send0.408s; интервалы вложенные, фон послеSENT не считать задержкой.
+Основная следующая доработка — audit/admission path, модель этим sample не менять.
+Readonly DONE replay/new process:0provider/update/delivery/audit, live restart0.
+Personal/preferences/oldUNCERTAIN unchanged/counts_delta0. Оба VERIFIED/те же5IDs/
+images/start/primaryDB/noOOM/restart0, audit+ledgerPASS/OPEN150/4/0/0, fresh ready/IDLE.
+Все41архива/latest/quota512MiB unchanged/free40828625B. Новый protectedPC diagnostic
+companion independentlyverified, исторический encrypted pending checkpoint сохранён.
+CI268/head/merge-ref unchangedSUCCESS. Apply/reconcile/backup/delete/paid/Google/
+briefings/source edits0 в этом scope. Этап3 частичный; исправление скорости впереди.
+[Свежий голос, измеренные участки и доказательства](handoff/JARVIS_PR149_VOICE_ACCEPTED_2026-12-07.md).
+
+6 декабря18:28МСК — **PR149/3fb1d69 УСТАНОВЛЕН; text PASS, fresh voice PENDING**.
+Новое точное окно15:04:20–16:04:20UTC: удалены только5согласованных дубликатов
+38618061B, copies на protectedPC/decrypt/five full isolated restores PASS,
+отдельный retention journal VERIFIED. Прочие38архивов сохранены+3новых, итог41,
+quota512MiB unchanged/free40828625B. Pre/post full restores и PC decrypt PASS;
+installed checkpoint independentlyPCverified, voice_completeFalse. Один apply
+exit1 при работающем exact target, один stock reconcile/оба VERIFIED/runtime
+unchanged; причина initialfailure UNPROVEN, apply не повторялся. PrimaryDB прежняя,
+все5running/noOOM/restart0, audit+ledgerPASS/OPEN150/4/0/0, Telegramready/voiceIDLE.
+Настоящий текстовый вопрос получил правильный ответ на завтра2026-12-07 за17.954s,
+без save/picker/new record; personal/preferences/oldUNCERTAIN unchanged. В его
+pollcycle6full audit checks17.361s, admission6.267s, send0.309s; интервалы вложенные,
+цикл включает фон после SENT, не равен времени ответа. Ускорение/ASR не доказаны.
+Fresh voice queue/completion/replay NOT RUN/PENDING. CI268SUCCESS/3652passed/
+1skipped/1warning повторно сверен с exact head/merge-ref. Paid/Google/briefings0,
+Stage3partial; следующая проверка не требует повторного deployment.
+[Установка, измерения, восстановление и точное продолжение](handoff/JARVIS_PR149_INSTALLED_2026-12-06.md).
+
+6 декабря15:25МСК — **PR149/3fb1d69 staged/inspect и protected PC package PASS;
+НЕ УСТАНОВЛЕНО, capacity BLOCKED**. Новое preparation window12:15–13:15UTC,
+без продления старых grant. Exact app/speech hashes и новые module pins проверены,
+candidateb7c9aa80/preparation25476b79, CI268SUCCESS/3652passed/1skipped/1warning.
+Live PR148/оба VERIFIED/те же5IDs/images/start/primaryDB/noOOM/restart0,
+audit+ledgerPASS/OPEN147/4/0/0, fresh Telegramready/voiceIDLE, briefings off.
+Все43архива/latest/quota512MiB unchanged, free36021084B. Fresh3-copy forecast
+требует69731936B; stock предлагает5старых дубликатов38618061B. Все5на protectedPC,
+независимая decrypt и full rootless networkless audit restores PASS, временные
+targets удалены. Source/preparation/profile/key pins independentlyPCverified.
+Delete/apply/Telegram tests/Google/paid/briefing activation0. Для5exact unlinks
+и установки exactcandidate с живым замером нужен новый отдельный grant.
+[Точный пакет, пять файлов и план живой проверки](handoff/JARVIS_PR149_PREPARATION_2026-12-06.md).
+
+6 декабря — **PR149/3fb1d69: итоговый CI SUCCESS, НЕ УСТАНОВЛЕНО**.
+Измерение slow-cycle stages без личного текста/идентификаторов/секретов;
+audit/authority/controls-first/UNCERTAIN/budget20 неизменны. Причина44сек ещё
+не доказана, скорость нового кода в production не измерена. CI47642563404/run268:
+3652passed/1skipped/1warning, все18new cases включены (16pure/2PG). Infra1014/
+speech44/local96 пересекаются и не прибавляются. Restore/restart/security/
+container/Ubuntu probes PASS, это не VPS acceptance. Source3fb1d699/merge45c774a0,
+treesfd0b7d13 совпадают. Первый CI267 остановил speech audit на filelock4.2.4;
+точечный hashed update4.3.3, остальные packages unchanged, ignores0, новый audit0.
+VPS/paid/Google/briefings/deployment0. DraftPR149 зависит от unmergedPR148;
+live last-knownPR148/ad91ec0, Stage3partial. Следующий этап требует нового
+серверного scope: fresh reconciliation/capacity/exact preparation, затем
+отдельное exact install approval и живой замер; старое окно не продлевалось.
+[Проверенный локальный этап и границы](handoff/JARVIS_LATENCY_PROFILING_2026-12-06.md).
+
 6 декабря — локально подготовлено измерение задержек Telegram/voice; НЕ УСТАНОВЛЕНО.
 Фиксированные slow-cycle timings без текста/секретов, audit/authority/send guards
 сохранены. Причина44сек ещё не доказана; это диагностика, не обещание ускорения.

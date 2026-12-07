@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "status": "PR149_FRESH_VOICE_ACCEPTANCE_PASS_LATENCY_REMAINS_HIGH",
+  "source_revision": "3fb1d699065dae01c84f20a5db4a2dd8aae8b27f",
+  "pr": 149,
+  "authorization": {
+    "source_revision": "3fb1d699065dae01c84f20a5db4a2dd8aae8b27f",
+    "candidate_bundle": "b7c9aa8037ee26dc283ab3714862c9ca3cec7263bb9889a351357ea9ca9f0be3",
+    "preparation_digest": "25476b793e5717876ec694c9f6b73c19e1e1b81399c1893cb3caaef1ef7610b7",
+    "images": {
+      "app": "sha256:b632fd591ab56956515dcb9471fab4aa546901018f11545ff109c72cd7cd493d",
+      "speech": "sha256:37178581851d22886c5d3e396a0e61b71124df125fd954529903c64186a34581"
+    },
+    "approved_at": "2026-12-07T03:52:34+00:00",
+    "approved_until": "2026-12-07T04:52:34+00:00",
+    "observation_since": "2026-12-06T15:04:20+00:00",
+    "owner_instruction": "Owner separately authorizes one new hour to read VPS state, measure the submitted voice latency and verify absence of duplicates; no installation, paid AI or Google changes.",
+    "read_only_server_authorized": true,
+    "telegram_acceptance_authorized": true,
+    "deployment_authorized": false,
+    "retention_authorized": false,
+    "paid_calls_authorized": false,
+    "calendar_writes_authorized": false,
+    "briefing_activation_authorized": false,
+    "merge_authorized": false
+  },
+  "observed_at": "2026-12-07T03:55:48.177622+00:00",
+  "journals": "VERIFIED",
+  "runtime_unchanged": true,
+  "primary_db_unchanged": true,
+  "all_41_archives_unchanged": true,
+  "backup_used": 496042287,
+  "backup_free": 40828625,
+  "quota_changed": false,
+  "control": {
+    "halted": false,
+    "recovery": false,
+    "epoch": 150,
+    "actual": 4,
+    "reserved": 0,
+    "uncertain": 0
+  },
+  "audit_verified": true,
+  "ledger_verified": true,
+  "heartbeat_snapshot": {
+    "telegram_service_heartbeat": {
+      "time": "2026-12-07T03:53:13.709401+00:00",
+      "state": null,
+      "poll_state": "ready",
+      "age_seconds": 22.11
+    },
+    "telegram_voice_worker_heartbeat": {
+      "time": "2026-12-07T03:53:17.108000+00:00",
+      "state": "IDLE",
+      "poll_state": null,
+      "age_seconds": 18.71
+    }
+  },
+  "module_pins": {
+    "voice_read_queries": "4a6c26bead580af4c3463e2bb67dd07271a2afed273ad0c0172b5ed147b3c09f",
+    "telegram_voice_transcripts": "f2cb6902e4d99040a3eecba0fc26d0a9d103c710a4531d5a5d9fac4cb226db52",
+    "telegram_agenda": "3ad719858e217675f277bc7c48170583069f4591c1933ddefbe8d37671aef311",
+    "telegram_bridge": "38f8c56aa6c8e2cab107eb484f8359e7f7226518e8be87d8f729b1f370ab937e",
+    "telegram_voice_requests": "5df9841e9d890448bd034b333adae86f154d66a0e2fd9ef8f43af4b1a7a75826",
+    "personal_deadlines": "10506d418216393505da804033c4c8d70ed42d33969d8742a630b3877373eee3",
+    "latency": "20e52d1329beeb04f855055cfffc9c6f2bcdbe31c3c9c6f83633f1851efbda75",
+    "store": "dc2716c9e49db9d6a84d08d8cea7172c58e26641c6027b014567661518ffa1b1",
+    "voice_worker": "213226bbfef6d53aba3beb3a3c2fe371c1f05f0086a63939d33e007db077d5db"
+  },
+  "developer_services_stopped": true,
+  "voice_acceptance": {
+    "intake_at": "2026-12-07T03:51:32.781332+00:00",
+    "queue_at": "2026-12-07T03:51:58.576751+00:00",
+    "sent_at": "2026-12-07T03:52:19.116589+00:00",
+    "source_state": "DONE",
+    "intent_action": "deadline_view",
+    "transcript_matches_owner_question": true,
+    "completed_count": 1,
+    "status": "answered",
+    "task_created": false,
+    "project_selected": false,
+    "events_changed": false,
+    "model_called": false,
+    "reply_state": "SENT",
+    "tomorrow_header_matches": true,
+    "queue_to_sent_seconds": 20.54,
+    "no_save_keyboard": true,
+    "reply_matches_independent_current_records": true,
+    "intake_to_sent_seconds": 46.335
+  },
+  "voice_ack_intake_to_sent_seconds": 13.406,
+  "expected_tomorrow": "2026-12-08",
+  "timezone": "Europe/Moscow",
+  "decoder_cycle": {
+    "observed_at": "2026-12-07T03:51:58.579662+00:00",
+    "operation": "voice.process",
+    "elapsed_ms": 17187,
+    "failed": false,
+    "stages": [
+      {
+        "name": "db.admission",
+        "calls": 4,
+        "elapsed_ms": 5954
+      },
+      {
+        "name": "db.audit",
+        "calls": 4,
+        "elapsed_ms": 9036
+      },
+      {
+        "name": "voice.asr",
+        "calls": 1,
+        "elapsed_ms": 369
+      },
+      {
+        "name": "voice.download",
+        "calls": 1,
+        "elapsed_ms": 460
+      },
+      {
+        "name": "voice.propose",
+        "calls": 1,
+        "elapsed_ms": 2479
+      }
+    ]
+  },
+  "reply_poll_cycle": {
+    "observed_at": "2026-12-07T03:52:25.623062+00:00",
+    "operation": "telegram.poll",
+    "elapsed_ms": 31408,
+    "failed": false,
+    "stages": [
+      {
+        "name": "db.admission",
+        "calls": 10,
+        "elapsed_ms": 11283
+      },
+      {
+        "name": "db.audit",
+        "calls": 5,
+        "elapsed_ms": 11422
+      },
+      {
+        "name": "telegram.background",
+        "calls": 1,
+        "elapsed_ms": 5084
+      },
+      {
+        "name": "telegram.get_updates",
+        "calls": 1,
+        "elapsed_ms": 299
+      },
+      {
+        "name": "telegram.send",
+        "calls": 1,
+        "elapsed_ms": 408
+      },
+      {
+        "name": "voice.collect",
+        "calls": 1,
+        "elapsed_ms": 12194
+      }
+    ]
+  },
+  "filtered_slow_cycles_in_bounded_window": 21,
+  "observation_start": "2026-12-07T03:51:10+00:00",
+  "observation_end": "2026-12-07T03:52:45+00:00",
+  "max_lines_per_service": 200,
+  "raw_logs_included": false,
+  "inclusive_intervals_not_additive": true,
+  "single_sample_not_sla_or_controlled_comparison": true,
+  "speed_improvement_proven": false,
+  "asr_model_changed": false,
+  "non_test_records_and_preferences_unchanged": true,
+  "old_uncertain_fingerprints_unchanged": true,
+  "counts_delta": {
+    "active": 0,
+    "deferred": 0,
+    "delegated": 0,
+    "waiting": 0,
+    "blocked": 0
+  },
+  "event_counts": {
+    "telegram_google_agenda_read": 0,
+    "owner_personal_briefings_changed": 0,
+    "personal_inbox_reminder_queued": 0,
+    "owner_google_calendar_binding_changed": 0,
+    "google_calendar_sync_prepared": 0,
+    "google_calendar_sync_unknown": 0,
+    "google_calendar_sync_completed": 0,
+    "google_calendar_sync_rejected": 0,
+    "personal_inbox_record_created": 0,
+    "telegram_voice_read_query_queued": 1,
+    "telegram_voice_read_query_completed": 1
+  },
+  "voice_replay": {
+    "status": "COMPLETED_VOICE_READ_REPLAY_READ_ONLY_PASS",
+    "existing_replays": 1,
+    "provider_calls": 0,
+    "new_updates": 0,
+    "new_deliveries": 0,
+    "new_audit_events": 0,
+    "original_done_intake_unchanged": true,
+    "independent_new_process": true,
+    "database_transaction_read_only": true,
+    "live_service_restart_performed": false
+  },
+  "paid_calls": 0,
+  "google_calls": 0,
+  "calendar_writes": 0,
+  "briefing_activation": false,
+  "apply_attempts_this_scope": 0,
+  "reconcile_attempts_this_scope": 0,
+  "db_backups_this_scope": 0,
+  "archive_deletions_this_scope": 0,
+  "live_service_restarts_this_scope": 0,
+  "production_network_fault_injected": false,
+  "whole_stage3_complete": false,
+  "prior_encrypted_checkpoint_unchanged": {
+    "bytes": 3083856,
+    "sha256": "a1524e888449b00efa59d0e67bd92f6c85ed2ad625c146c4854bb948b56057de",
+    "historical_voice_pending_preserved": true
+  },
+  "new_encrypted_runtime_capsule_created": false,
+  "inspection_only_no_application_changes": true,
+  "day_rollover_handling": "Compare each stored response with tomorrow relative to its own intake date in Europe/Moscow; historical text reply is not rerendered as if sent today.",
+  "diagnostic_companion": {
+    "status": "PC_DIAGNOSTIC_COMPANION_VERIFIED",
+    "bytes": 26525,
+    "sha256": "8e3ad84c5667583862f58ce3162ff0666859344050d28bd65818aabc41e948bf",
+    "contains_credentials": false,
+    "prior_encrypted_runtime_checkpoint_unchanged": true,
+    "contains_raw_logs_audio_or_transcripts": false,
+    "voice_acceptance_complete": true
+  }
+}
