@@ -76,7 +76,7 @@ def test_request_only_issues_card_and_confirmation_reuses_normal_resume(bridge, 
     assert 'Обычная остановка снята' in fake.sent[-1]['text']
 
 
-@pytest.mark.parametrize('change', [None, 'unknown', 'busy', 'paid', 'profile', 'extra', 'legacy'])
+@pytest.mark.parametrize('change', [None, 'unknown', 'busy', 'leader_busy', 'paid', 'profile', 'extra', 'legacy'])
 def test_assistant_resume_tolerates_only_idle_offline_heartbeat(bridge, store, monkeypatch, change):
     service, _ = bridge
     click = issued(bridge, store)
@@ -86,6 +86,8 @@ def test_assistant_resume_tolerates_only_idle_offline_heartbeat(bridge, store, m
              'state': 'PAUSED', 'paid_api': False}
     if change == 'busy':
         event['state'] = 'TRANSCRIBING'
+    elif change == 'leader_busy':
+        event['state'] = 'BUSY'
     elif change == 'paid':
         event['paid_api'] = True
     elif change == 'profile':
