@@ -1,5 +1,12 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+8 декабря — **Установка PR152 остановлена: stock proposal изменился с3 на4 файла**.
+Свежий расчёт резерва больше на4685B, разрешение на три не расширялось.
+Удалено0/apply0; PR151/обаVERIFIED/те же5контейнеров/все38архивов сохранены.
+Все4 PC originals/AEAD/full isolated restores проверены (сохранённые3+новый1).
+Candidate/source/CI прежние, capacity snapshot пакета на3 устарел.
+[Четыре exact файла, доказательства и продолжение](../handoff/JARVIS_PR152_INSTALL_BLOCKED_2026-12-08.md).
+
 8 декабря — **PR152: exact выпуск и защищённый PC package проверены; не установлен**.
 Source d9901b9 / candidate e554a025 / preparation a351daf5; CI273 повторно SUCCESS.
 Новые app/speech образы и 13 module pins, штатные prepare/inspect PASS.
