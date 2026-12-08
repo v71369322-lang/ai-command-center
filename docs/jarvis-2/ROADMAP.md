@@ -1,5 +1,17 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+8 декабря — **PR152/source d9901b9 УСТАНОВЛЕН, оба VERIFIED**.
+Новое окно04:07:17–05:07:17UTC; ровно4 copies/38985819B удалены, PC originals
+и остальные34 сохранены+3 fresh backups, итог37/quota512МиБ unchanged.
+Pre/post full isolated restore/PC custody и encrypted installed checkpoint PASS.
+Один apply exit1, exacttarget уже работал; один stock reconcile, без ручных journal
+правок. Два resume отказа из-за BUSY heartbeat доказаны; временная120s voice pause
+и настоящая owner confirmation дали OPEN159, тот же worker автоматически восстановлен.
+Постоянного кодового fix этого конфликта ещё нет. Text SENT21.198s/9.548s послеintake,
+voice PENDING — нового sample нет. Личные данные/старые UNCERTAIN сохранены.
+Paid/Google/briefings/merge0; общий этап3 частичный.
+[Установка, диагностика, проверки и продолжение](../handoff/JARVIS_PR152_INSTALLED_2026-12-08.md).
+
 8 декабря — **Установка PR152 остановлена: stock proposal изменился с3 на4 файла**.
 Свежий расчёт резерва больше на4685B, разрешение на три не расширялось.
 Удалено0/apply0; PR151/обаVERIFIED/те же5контейнеров/все38архивов сохранены.
