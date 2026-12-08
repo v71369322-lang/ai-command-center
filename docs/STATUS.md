@@ -1,5 +1,17 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+8 декабря — **PR152: exact выпуск и защищённый PC package проверены; не установлен**.
+Source d9901b9 / candidate e554a025 / preparation a351daf5; CI273 повторно SUCCESS.
+Новые app/speech образы и 13 module pins, штатные prepare/inspect PASS.
+На сервере прежний PR151, оба VERIFIED, те же пять контейнеров/primary DB,
+noOOM/restart0, audit/ledger PASS, OPEN156, ready/IDLE. Все38 архивов/latest и
+квота512МиБ сохранены. Условие установки — отдельное разрешение на три exact
+старые server copies (28891695B); PC originals/AEAD/3 full isolated restores PASS.
+Encrypted review package независимо PC verified, install_readyFalse; удалено0,
+apply0, paid/Google/Telegram tests/briefings0. Личные записи и старые UNCERTAIN
+не менялись, новая причина/устранение недоставки не доказаны. Этап3 частичный.
+[Пакет, три exact файла и проверяемый план установки](handoff/JARVIS_PR152_PREPARATION_2026-12-08.md).
+
 7 декабря — **Draft PR152: безопасная диагностика сбоев отправки; не установлен**.
 Source d9901b9, база PR151/6c5853d; source и фактический merge-ref f26dc2e имеют
 одно дерево. В существующий защищённый audit добавлены ограниченные категории
