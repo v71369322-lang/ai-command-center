@@ -1,5 +1,16 @@
 # Измерение задержек Telegram и offline voice
 
+8 декабря — **PR153/source62b3dc2: CI274 SUCCESS, НЕ УСТАНОВЛЕН**.
+Exact admission timeout возвращает внутренний CONTENDED без heartbeat write;
+после освобождения lock прежний BUSY больше не создаёт ложную активность.
+Advisory BUSY, transport projection, полномочия и полный audit сохранены.
+Реальные PG lock/callback регрессии в CI; основной3742 passed/1 skipped/2 warnings,
+отдельно infra1014/speech44. Local PG/container NOT RUN: Docker daemon OFF.
+Новых live замеров нет; уменьшение задержки не заявляется. VPS/Telegram/paid/
+Google/briefings/deployment0. Следующий шаг — подготовка exact выпуска после
+нового ограниченного разрешения, установка согласуется по готовому пакету.
+[Причина, проверки и продолжение](../handoff/JARVIS_RESUME_CONTENTION_2026-12-08.md).
+
 8 декабря — **PR152: fresh owner voice/text/read-only replay PASS**.
 Новый voice131179669: точная расшифровка/9декабря/один completion/DONE/полный SENT,
 ответ виден в Telegram Web. Intake→SENT51.997s, queue→SENT16.045s; скорость ещё

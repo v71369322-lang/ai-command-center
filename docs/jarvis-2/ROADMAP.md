@@ -1,5 +1,16 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+8 декабря — **PR153/source62b3dc2: CI274 SUCCESS, НЕ УСТАНОВЛЕН**.
+Исправлен конфликт owner resume после admission timeout голосового worker.
+Настоящая занятость, полномочия и audit остаются барьерами. Основной CI3742
+passed/1 skipped/2 warnings; отдельно infra1014/speech44. Существующий длинный
+voice→задачи/идеи/напоминания путь проверяется synthetic регрессиями с реальным PG,
+без повторной реализации Inbox. Local PG/container NOT RUN: Docker daemon OFF.
+Общий этап3 частичный; live PR153 ещё не проверен. Далее отдельная подготовка
+точного выпуска с новым ограниченным разрешением, затем решение об установке.
+Сервер/paid/Google/брифинги этим локальным этапом не активируются.
+[Результат и границы](../handoff/JARVIS_RESUME_CONTENTION_2026-12-08.md).
+
 8 декабря — **PR152: fresh owner voice/text/read-only replay PASS**.
 Новый voice131179669: точная расшифровка/9декабря/один completion/DONE/полный SENT,
 ответ виден в Telegram Web. Intake→SENT51.997s, queue→SENT16.045s; скорость ещё

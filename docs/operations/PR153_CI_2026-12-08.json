@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "pr": 153,
+  "status": "PR153_FINAL_CI_SUCCESS_NOT_INSTALLED",
+  "source_revision": "62b3dc289497d63fd5e19249a7a80e991d40b8fb",
+  "merge_ref": "2f013341bd56260b82dab9c1f01b50ca917f57ee",
+  "tree": "0e05e3045ffa620095b6b6a19b054ca106cd6670",
+  "base_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+  "base_branch": "codex/telegram-send-failure-diagnostics",
+  "branch": "codex/voice-resume-contention",
+  "documentation_branch": "codex/pr153-ci-handoff",
+  "worktree_created": false,
+  "pins": {
+    "src/command_center/voice_worker.py": "db415cb26d493f4bc2b269cd6c4666811df7a8bca0a4ab2c7c467699a4934270",
+    "src/command_center/telegram_control.py": "1119eaabd59803db2d5fd2871455f0d8f63c938749c06950c3d765d71229ece6",
+    "src/command_center/store.py": "dc2716c9e49db9d6a84d08d8cea7172c58e26641c6027b014567661518ffa1b1",
+    "tests/test_voice_resume_contention_pg.py": "989b5f805752fcde4fa022f2abe7ecf1072b2beef38d1f944e289611ada5c903",
+    "tests/test_telegram_control.py": "77e42e23faa8eb97e0ae09ff27992b9d95ebcfbf98ced825442aa6208c556c70",
+    "tests/test_voice_worker.py": "a0d4a0887640411a6b4a7378140eac0aca3b9f2c26588328efdb584e467908d4"
+  },
+  "ci": {
+    "id": 47993555766,
+    "number": 274,
+    "url": "https://github.com/v71369322-lang/ai-command-center/actions/runs/47993555766",
+    "status": "completed",
+    "conclusion": "success",
+    "tested_revision": "2f013341bd56260b82dab9c1f01b50ca917f57ee",
+    "tested_tree_equals_source_tree": true,
+    "synthetic_job": 147231319561,
+    "speech_job": 147231319808,
+    "main_suite": {
+      "passed": 3742,
+      "failed": 0,
+      "skipped": 1,
+      "warnings": 2,
+      "seconds": 827.36
+    },
+    "infra_suite": {
+      "passed": 1014,
+      "seconds": 86.2
+    },
+    "speech_passed": 44,
+    "speech_seconds": 0.55,
+    "source_pinned_speech_image_import": "passed",
+    "speech_advisories": 0,
+    "python_dependencies": 64,
+    "python_advisories": 0,
+    "npm_advisories": 0,
+    "bandit_medium_high": 0,
+    "bandit_reviewed_low": 127,
+    "gates": {
+      "clean_source_static_exports_security": "passed",
+      "encrypted_isolated_pg_restore": "passed",
+      "telegram_transition_migration_reconciliation": "passed",
+      "container_api_worker_approval_verifier_web": "passed",
+      "restart_persistence_cancellation": "passed",
+      "independent_watchdog_and_exact_resume": "passed",
+      "coding_repair_replay_mock_pr": "passed",
+      "runtime_boundaries": "passed",
+      "fake_telegram_service_pg_redis_broker": "passed",
+      "deployment_profile_backup_restore": "passed",
+      "first_experiment_readonly_credentials": "passed",
+      "operations_distinct_uids_mailbox_duplicates": "passed",
+      "operations_root_install_permissions_preservation": "passed",
+      "ubuntu_2404_networkless_readonly_prerequisites": "passed",
+      "owned_synthetic_cleanup": "passed"
+    },
+    "warnings": [
+      "Starlette httpx deprecation",
+      "Pydantic Field alias has no effect",
+      "GitHub action Node20 and punycode deprecation"
+    ],
+    "evidence": "Completed job logs and commit workflow run; actual checkout and final cloud gate identify exact merge revision.",
+    "rootful_synthetic_not_vps_rootless_systemd_phone_or_real_google_acceptance": true
+  },
+  "local": {
+    "static_checks": "Ruff src/tests/scripts/infra/vps; both exports; current synthetic credential scan passed",
+    "host_offline_and_failure_diagnostics": {
+      "passed": 42,
+      "seconds": 0.99
+    },
+    "host_selected_mixed_parser": {
+      "passed": 14,
+      "seconds": 0.32
+    },
+    "pg_worker_control_collected": 70,
+    "pg_and_container_execution": "NOT_RUN_DOCKER_DESKTOP_LINUX_DAEMON_OFF",
+    "test_failures_in_local_pg": "No tests executed: prerequisite pipe absent before docker start or build.",
+    "local_exact_source_image": null,
+    "other_projects_started_or_changed": false
+  },
+  "new_pg_cases": 3,
+  "overlapping_suites_not_added": true,
+  "behavior": {
+    "exact_admission_contention_not_audited": true,
+    "advisory_leader_busy_still_blocks_resume": true,
+    "telegram_control_transport_only_unchanged": true,
+    "full_audit_and_resume_guards_unchanged": true,
+    "new_audit_state_or_schema_or_service_or_dependency": false
+  },
+  "daily_journey_regressions": [
+    "test_mixed_inbox",
+    "test_mixed_review",
+    "test_spoken_reminder_minutes"
+  ],
+  "synthetic_asr_telegram_calendar_not_live_acceptance": true,
+  "limits": {
+    "vps": 0,
+    "ssh": 0,
+    "browser": 0,
+    "telegram_writes": 0,
+    "deployments": 0,
+    "paid_calls": 0,
+    "google_calls": 0,
+    "briefing_activation": 0,
+    "merge": 0,
+    "production_fix_proven": false,
+    "whole_jarvis_stage3_complete": false
+  }
+}

@@ -1,5 +1,17 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+8 декабря — **PR153/source62b3dc2: CI274 SUCCESS, НЕ УСТАНОВЛЕН**.
+Exact admission timeout больше не публикует вымышленный BUSY heartbeat и не
+аннулирует owner card после освобождения lock. Настоящий advisory BUSY, полный
+audit и проверки полномочий сохранены; transport projection не менялся.
+Основной CI3742 passed/1 skipped/2 warnings; отдельно infra1014 и speech44.
+Повседневный voice→task/idea/reminder путь покрыт существующими synthetic
+регрессиями с реальным PG; это не новая live/Google проверка. Local Docker daemon
+OFF, local PG/container NOT RUN. VPS/Telegram/paid/Google/briefings/deployment0.
+Общий этап3 частичный. Далее — новое ограниченное разрешение на подготовку
+выпуска; установка только после готового exact пакета. Старое окно истекло.
+[Исправление, CI и следующий шаг](handoff/JARVIS_RESUME_CONTENTION_2026-12-08.md).
+
 8 декабря — **PR152: fresh owner voice/text/read-only replay PASS**.
 Новый voice131179669: точная расшифровка/9декабря/один completion/DONE/полный SENT,
 ответ виден в Telegram Web. Intake→SENT51.997s, queue→SENT16.045s; скорость ещё
