@@ -1,5 +1,16 @@
 # Измерение задержек Telegram и offline voice
 
+8 декабря — **PR152: fresh owner voice/text/read-only replay PASS**.
+Новый voice131179669: точная расшифровка/9декабря/один completion/DONE/полный SENT,
+ответ виден в Telegram Web. Intake→SENT51.997s, queue→SENT16.045s; скорость ещё
+недостаточна. ASR0.410s; существенны ожидание/audit/admission, inclusive не складывать.
+Strict audit/ledger/personal/старые UNCERTAIN baseline PASS/counts_delta0, независимый
+replay1/0provider/update/delivery/audit. Те же5 runtime/primaryDB, все37 архивов
+unchanged, OPEN159/ready/IDLE. Новый encrypted accepted checkpoint PC verified,
+старый PENDING сохранён. Paid/Google/briefings0, новых deployment/restarts/deletions0.
+Общий этап3 частичный; следующий bounded local priority — resume BUSY и latency.
+[Живой результат, времена и продолжение](../handoff/JARVIS_PR152_VOICE_ACCEPTED_2026-12-08.md).
+
 8 декабря — **PR152/source d9901b9 УСТАНОВЛЕН, оба VERIFIED**.
 Новое окно04:07:17–05:07:17UTC; ровно4 copies/38985819B удалены, PC originals
 и остальные34 сохранены+3 fresh backups, итог37/quota512МиБ unchanged.
