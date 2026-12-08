@@ -1,5 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+8 декабря — **PR153: exact выпуск/защищённый PC package проверены; НЕ УСТАНОВЛЕН**.
+Source62b3dc2/candidateb11b07f5/preparation71c913ed; CI274 повторно SUCCESS.
+Новые app/speech images и14 module pins, stock prepare/inspect PASS.
+Работает PR152/оба VERIFIED/те же5контейнеров/primary PG/noOOM/restart0,
+audit/ledger PASS/OPEN159/ready/IDLE. Все37 архивов/latest/quota512МиБ сохранены.
+Capacity blocked: stock предлагает3 exact старые copies/32264087B; PC originals/
+AEAD/3 full isolated restores PASS. Encrypted package независимо PC verified.
+Apply/deletions/paid/Google/Telegram tests/briefings0; личные записи/старые UNCERTAIN
+сохранены. Этап3 частичный, новый live resume/ускорение ещё не проверены.
+[Пакет, три exact файла и план установки](handoff/JARVIS_PR153_PREPARATION_2026-12-08.md).
+
 8 декабря — **PR153/source62b3dc2: CI274 SUCCESS, НЕ УСТАНОВЛЕН**.
 Exact admission timeout больше не публикует вымышленный BUSY heartbeat и не
 аннулирует owner card после освобождения lock. Настоящий advisory BUSY, полный

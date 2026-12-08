@@ -1,5 +1,15 @@
 # Измерение задержек Telegram и offline voice
 
+8 декабря — **PR153: exact выпуск/защищённый PC package проверены; НЕ УСТАНОВЛЕН**.
+Source62b3dc2/candidateb11b07f5/preparation71c913ed, CI274 SUCCESS; app/speech/
+14 module pins/stock inspect PASS. Runtime PR152/оба VERIFIED/те же5 контейнеров,
+ready/IDLE/OPEN159; личные записи и37 архивов сохранены. Capacity blocked:
+3 exact старые copies/32264087B предложены stock; PC/AEAD/3 restores PASS.
+Удалено0/apply0/paid/Google/Telegram tests/briefings0. Новых live замеров нет.
+Далее отдельное решение об установке и проверка fresh owner resume без operator
+pause; candidate не доказывает ускорение. Общий этап3 частичный.
+[Пакет и проверяемый план](../handoff/JARVIS_PR153_PREPARATION_2026-12-08.md).
+
 8 декабря — **PR153/source62b3dc2: CI274 SUCCESS, НЕ УСТАНОВЛЕН**.
 Exact admission timeout возвращает внутренний CONTENDED без heartbeat write;
 после освобождения lock прежний BUSY больше не создаёт ложную активность.

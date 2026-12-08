@@ -1,5 +1,15 @@
 # Jarvis 2.0 — единый маршрут к ежедневному использованию
 
+8 декабря — **PR153: выпуск подготовлен; установка ожидает отдельного решения**.
+Source62b3dc2/candidateb11b07f5/preparation71c913ed, CI274 SUCCESS; exact images/
+14 module pins/prepare/inspect/encrypted PC package PASS. На сервере PR152,
+оба VERIFIED/те же5 runtime, audit/ledger/личные записи и37 архивов сохранены.
+Для места stock предлагает3 старые copies/32264087B; originals/AEAD/3 full isolated
+restores проверены. Удалено0/apply0/paid/Google/Telegram tests/briefings0.
+Общий этап3 частичный. Далее отдельное решение о precise retention/установке
+и live owner resume при работающем voice worker; ускорение не доказано.
+[Пакет, границы и следующий шаг](../handoff/JARVIS_PR153_PREPARATION_2026-12-08.md).
+
 8 декабря — **PR153/source62b3dc2: CI274 SUCCESS, НЕ УСТАНОВЛЕН**.
 Исправлен конфликт owner resume после admission timeout голосового worker.
 Настоящая занятость, полномочия и audit остаются барьерами. Основной CI3742
