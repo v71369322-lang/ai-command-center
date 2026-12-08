@@ -184,8 +184,8 @@ def test_real_admission_contention_retries_without_download_or_false_heartbeat(b
         holder = pool.submit(hold)
         try:
             assert locked.wait(5)
-            assert process_or_pause(runner) == {'state': 'BUSY'}
-            assert not heartbeat(runner, lambda: pytest.fail('no lock acquired'), 'b' * 64, 'BUSY')
+            assert process_or_pause(runner) == {'state': 'CONTENDED'}
+            assert not heartbeat(runner, lambda: pytest.fail('no state observed'), 'b' * 64, 'CONTENDED')
             assert download.calls == 0
         finally:
             release.set()
@@ -259,7 +259,7 @@ def test_contention_after_download_does_not_permanently_fail_voice(bridge, store
 
     download = BusyDownload()
     try:
-        assert process_or_pause(worker(service, download)) == {'state': 'BUSY'}
+        assert process_or_pause(worker(service, download)) == {'state': 'CONTENDED'}
     finally:
         store.transaction = transaction
     assert worker(service, Download()).process_one()['state'] == 'PROPOSED'

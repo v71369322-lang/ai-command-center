@@ -1,0 +1,711 @@
+{
+  "schema": 1,
+  "status": "PR152_PREPARED_PC_VERIFIED_CAPACITY_BLOCKED_NOT_INSTALLED",
+  "observed_at": "2026-12-08T02:52:18.767687+00:00",
+  "pr": 152,
+  "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+  "base_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+  "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+  "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+  "source_bundle_sha256": "d8daa849940d0dd85cda6b1fa8518d5adfe2611615ad3a2ea19ff9ca3e888338",
+  "candidate_directory": "/home/acc-control/jarvis-send-diagnostics-d9901b9-release/candidate",
+  "scope": {
+    "pr": 152,
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "previous_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "approved_at": "2026-12-08T02:41:55+00:00",
+    "approved_until": "2026-12-08T03:41:55+00:00",
+    "owner_instruction": "Owner explicitly approved the proposed new one-hour PR152 d9901b9 VPS preparation: reconciliation, exact images and review package. No installation, deletions or paid calls. Prior grant not extended.",
+    "preparation_authorized": true,
+    "read_only_reconciliation_authorized": true,
+    "isolated_restore_authorized": true,
+    "protected_pc_custody_authorized": true,
+    "deployment_authorized": false,
+    "retention_authorized": false,
+    "quota_activation_authorized": false,
+    "paid_calls_authorized": false,
+    "calendar_writes_authorized": false,
+    "briefing_activation_authorized": false,
+    "telegram_tests_authorized": false,
+    "merge_authorized": false
+  },
+  "ci": {
+    "id": 47874987923,
+    "number": 273,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/v71369322-lang/ai-command-center/actions/runs/47874987923",
+    "tested_revision": "f26dc2e81540742e22e9c18c8015b62abc133f82",
+    "tested_tree_equals_source_tree": true,
+    "synthetic_job": 146824315602,
+    "speech_job": 146824315819,
+    "main_suite": {
+      "passed": 3739,
+      "skipped": 1,
+      "failed": 0,
+      "warnings": 1,
+      "seconds": 603.18,
+      "warning": "Starlette TestClient/httpx deprecation",
+      "skip_reason_not_observed_in_summary": true
+    },
+    "infra_passed": 1014,
+    "infra_seconds": 61.51,
+    "speech_passed": 44,
+    "speech_seconds": 0.56,
+    "source_pinned_speech_image_import": "passed",
+    "dependency_audits": {
+      "bandit_medium_high": 0,
+      "bandit_reviewed_low": 127,
+      "npm_advisories": 0,
+      "python_advisories": 0,
+      "python_dependencies": 64,
+      "revision": "f26dc2e81540742e22e9c18c8015b62abc133f82",
+      "speech_advisories": 0
+    },
+    "gates_passed": [
+      "Locked dependency audit and static security gates: PASS",
+      "Encrypted backup → different networkless PostgreSQL container → interlock/audit: PASS",
+      "Old password release → actual migration/restore container → reply loss → reconciliation once → new task → boot/preservation: PASS (CLOUD ROOTFUL TEST ONLY)",
+      "Container API/worker + approval + verifier + closed web smoke: PASS",
+      "Container restart/persistence/cancellation/new-work: PASS",
+      "Worker SIGKILL → independent watchdog → confirmed runtime absence → exact resume: PASS",
+      "F2 container coding → failed checks → repair → independent replay → mock PR: PASS",
+      "Runtime API/worker permissions, secret mounts and loopback binding: PASS",
+      "Telegram service container → fake Bot API → actual PG/Redis/worker/broker → coding repair/replay → mock PR → Telegram report; no socket/ports: PASS",
+      "F2.3 closed profile → synthetic task → encrypted backup/restore → persistent recreate/restart: PASS",
+      "First-experiment profile: API/Telegram config only, broker readonly credentials, worker isolated, byte pin: PASS",
+      "Ubuntu 24.04 → distinct real UIDs → signed mailbox → duplicate blocked: PASS (synthetic backend, no VPS/rootless/systemd proof)",
+      "Ubuntu actual-root install → umask 077 → readonly inspection → repeat preserves key/expiry: PASS (synthetic systemd/baseline, no VPS changes)",
+      "Final cloud verification passed for f26dc2e81540742e22e9c18c8015b62abc133f82",
+      "Ubuntu 24.04 pinned image + prerequisite packages + networkless read-only probe: PASS (not a boot/rootless test)"
+    ],
+    "runner_warnings": "Node punycode/Node20 action deprecation; speech image HF_HUB_DISABLE_IMPLICIT_TOKEN ARG/ENV heuristic and onnxruntime telemetry-device warning retained in original logs",
+    "production_or_rootless_systemd_acceptance": false
+  },
+  "git": {
+    "verified_main": "f5ff8b2757b1b759b08a173fdac9d3e51f84d227",
+    "branch": "codex/pr152-release-preparation",
+    "base_checkpoint": "6037c7669b7b258f75c1dbeafdb958db63838220",
+    "worktree_created": false,
+    "application_branch_unchanged": true,
+    "pr_draft": true,
+    "pr_merged": false
+  },
+  "runtime": {
+    "before_observed_at": "2026-12-08T02:43:16.398002+00:00",
+    "after_observed_at": "2026-12-08T02:49:48.175527+00:00",
+    "deployment": {
+      "bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+      "directory": "/home/acc-control/jarvis-local-read-6c5853d-release/candidate",
+      "phase": "VERIFIED",
+      "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b"
+    },
+    "activation": {
+      "phase": "VERIFIED",
+      "preparation_digest": "7b12b4b909e62f4e4d95a6f44dc193f959fc73ce2a583ff2e3fd4aac3ecfdfc9",
+      "previous": "49359aea4199e5e3f4d1220490e959202b14dc3de916c8041aae7310e1bca44f",
+      "target": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa"
+    },
+    "services": [
+      {
+        "id": "35f0594e2f55b9c2388f53a99198bd306cd1639f49dc2a588c8e6756bcd1812d",
+        "image": "sha256:a91cb41698df80075e5cd50f8ee3d2fd300c731429d72964f4a61e8b27206637",
+        "name": "api",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+        "running": true,
+        "started_at": "2026-12-07T16:02:59.934282509Z"
+      },
+      {
+        "id": "eb107c84514dd71179538379cc842183caeed8f83d5fbe73693c71a6bb7133fd",
+        "image": "sha256:a91cb41698df80075e5cd50f8ee3d2fd300c731429d72964f4a61e8b27206637",
+        "name": "telegram",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+        "running": true,
+        "started_at": "2026-12-07T16:02:59.722675829Z"
+      },
+      {
+        "id": "882c1604eecd2cbf4d1ec05c5ec8744942448067383a635a90b6334e55cd0b4b",
+        "image": "sha256:89592a6a7ab54eaa1dddf55d06655fe1444531d2152b9bd242d7dc5ed0b9af1b",
+        "name": "voice",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+        "running": true,
+        "started_at": "2026-12-07T16:03:00.221279643Z"
+      },
+      {
+        "id": "e5a5feb649c66e6ea13a03d8d059ea4c30a47da615af81ef671760fb73afc028",
+        "image": "sha256:392c708576858a9a583a1b937503a99df57ca5dae63890748f4d0f2fc848abc6",
+        "name": "db",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": false,
+        "restarts": 0,
+        "revision": null,
+        "running": true,
+        "started_at": "2026-10-27T11:11:21.809184753Z"
+      },
+      {
+        "id": "3282364b0b4dfea0bf04ddc619544635cdb2d89a9732981fcacfc6fdbc554d62",
+        "image": "sha256:e965140ddfcc015d5ad17b0d56f3d0195834a0bdcba3c490b253e45ce81138b0",
+        "name": "redis",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": null,
+        "running": true,
+        "started_at": "2026-12-07T16:02:58.49538318Z"
+      }
+    ],
+    "same_five_containers_images_and_starts": true,
+    "primary_database_unchanged": true,
+    "health": {
+      "rootless_runtime_policy_verified": true,
+      "developer_services_stopped": true,
+      "disposable_targets_removed": true,
+      "candidate_not_activated": true,
+      "temporary_app_tag_points_to_previous_image": "sha256:71c049a700df0eb6688895e31fe631b1b66bb192cf65a1b080bbb8bd4b9852bf",
+      "source": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+      "journals": "VERIFIED"
+    },
+    "audit_verified": true,
+    "ledger_verified": true,
+    "control": {
+      "halted": false,
+      "recovery": false,
+      "epoch": 156,
+      "actual": 4,
+      "reserved": 0,
+      "uncertain": 0
+    },
+    "heartbeats": {
+      "telegram_service_heartbeat": {
+        "time": "2026-12-08T02:49:24.579465+00:00",
+        "state": null,
+        "poll_state": "ready",
+        "age_seconds": 28.38
+      },
+      "telegram_voice_worker_heartbeat": {
+        "time": "2026-12-08T02:49:49.687305+00:00",
+        "state": "IDLE",
+        "poll_state": null,
+        "age_seconds": 3.27
+      }
+    },
+    "attention": {
+      "version": 1,
+      "configured": true,
+      "enabled": false,
+      "timezone": "Europe/Moscow",
+      "quiet_end": "08:00",
+      "quiet_start": "23:00",
+      "report_times": [
+        "09:00"
+      ]
+    },
+    "briefing_profile_events": 0,
+    "units": [
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-first-experiment-recovery-apply.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-first-experiment-recovery-oom-rollback.service"
+      },
+      {
+        "active": "inactive",
+        "load": "loaded",
+        "sub": "dead",
+        "unit": "acc-gh-runner.service"
+      },
+      {
+        "active": "inactive",
+        "load": "loaded",
+        "sub": "dead",
+        "unit": "acc-operations-runner.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-operations.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-runtime-memory-fix-apply.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-runtime-memory-fix-build.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-telegram-inbox-control-apply.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-telegram-memory-containment.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-telegram-memory-fix-build-v2.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-telegram-planning-admission-apply.service"
+      }
+    ],
+    "journal_summary": [
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-first-experiment-recovery-apply.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-first-experiment-recovery-oom-rollback.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-gh-runner.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-operations-runner.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-operations.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-runtime-memory-fix-apply.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-runtime-memory-fix-build.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-telegram-inbox-control-apply.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-telegram-memory-containment.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-telegram-memory-fix-build-v2.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-telegram-planning-admission-apply.service"
+      }
+    ],
+    "disk_free_before": 7177302016,
+    "disk_free_after": 6730260480,
+    "memory_before": {
+      "MemAvailable": "5481188 kB",
+      "MemTotal": "8025552 kB",
+      "SwapFree": "3939580 kB",
+      "SwapTotal": "4012540 kB"
+    },
+    "memory_after": {
+      "MemAvailable": "5470476 kB",
+      "MemTotal": "8025552 kB",
+      "SwapFree": "3939580 kB",
+      "SwapTotal": "4012540 kB"
+    }
+  },
+  "images": {
+    "credentials_mounted": false,
+    "images": {
+      "app": {
+        "filelock": "not_speech_scope",
+        "image": "sha256:e3a58446f217e843b0e060d2db5d0831ae2f1114915afa5acce08f4639e6fd76",
+        "revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+        "source_module_hashes": {
+          "latency": "20e52d1329beeb04f855055cfffc9c6f2bcdbe31c3c9c6f83633f1851efbda75",
+          "personal_deadlines": "10506d418216393505da804033c4c8d70ed42d33969d8742a630b3877373eee3",
+          "store": "dc2716c9e49db9d6a84d08d8cea7172c58e26641c6027b014567661518ffa1b1",
+          "telegram_agenda": "3ad719858e217675f277bc7c48170583069f4591c1933ddefbe8d37671aef311",
+          "telegram_bridge": "cc4ebfaa1c3642ff8d6bdbf9dbd95ba5f3f3f0254b8fa677c878b07402b804e9",
+          "telegram_local_reads": "1e373ae1079c877c0769cddfb829a10238ee7d4df86be41e03f9591417069c5a",
+          "telegram_send_failure": "012d89430268d096bf3c9f09eeb3b3ba483414cc790bfd247fc749f1a83ead06",
+          "telegram_service": "b9ee19721dc02ae1463ef78092f4b875ceb8a5f9b385afe324568124db441a9c",
+          "telegram_transport": "df0c6bfc501dcc4619ba5dad3319922f25b67ef16f7a014d565f9eab46e2aafe",
+          "telegram_voice_requests": "5df9841e9d890448bd034b333adae86f154d66a0e2fd9ef8f43af4b1a7a75826",
+          "telegram_voice_transcripts": "c83bcd17ee04e94402df8028b697373b6e180a099e65733cdaabac4033a083cd",
+          "voice_read_queries": "b1010bdccab7fd4d73cefa1f4817ce63cfab27a7226ef39ebbadc17d95d11738",
+          "voice_worker": "5fe6f44e27cf3b19d4e329064d4288ecb8f1bfb164688ca2f7915856fadd334d"
+        }
+      },
+      "speech": {
+        "filelock": "4.3.3",
+        "image": "sha256:b3d91a94d35fae5a73f25feec0ae019e09b4199f96e37d1e1a658447c82466fe",
+        "revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+        "source_module_hashes": {
+          "latency": "20e52d1329beeb04f855055cfffc9c6f2bcdbe31c3c9c6f83633f1851efbda75",
+          "personal_deadlines": "10506d418216393505da804033c4c8d70ed42d33969d8742a630b3877373eee3",
+          "store": "dc2716c9e49db9d6a84d08d8cea7172c58e26641c6027b014567661518ffa1b1",
+          "telegram_agenda": "3ad719858e217675f277bc7c48170583069f4591c1933ddefbe8d37671aef311",
+          "telegram_bridge": "cc4ebfaa1c3642ff8d6bdbf9dbd95ba5f3f3f0254b8fa677c878b07402b804e9",
+          "telegram_local_reads": "1e373ae1079c877c0769cddfb829a10238ee7d4df86be41e03f9591417069c5a",
+          "telegram_send_failure": "012d89430268d096bf3c9f09eeb3b3ba483414cc790bfd247fc749f1a83ead06",
+          "telegram_service": "b9ee19721dc02ae1463ef78092f4b875ceb8a5f9b385afe324568124db441a9c",
+          "telegram_transport": "df0c6bfc501dcc4619ba5dad3319922f25b67ef16f7a014d565f9eab46e2aafe",
+          "telegram_voice_requests": "5df9841e9d890448bd034b333adae86f154d66a0e2fd9ef8f43af4b1a7a75826",
+          "telegram_voice_transcripts": "c83bcd17ee04e94402df8028b697373b6e180a099e65733cdaabac4033a083cd",
+          "voice_read_queries": "b1010bdccab7fd4d73cefa1f4817ce63cfab27a7226ef39ebbadc17d95d11738",
+          "voice_worker": "5fe6f44e27cf3b19d4e329064d4288ecb8f1bfb164688ca2f7915856fadd334d"
+        }
+      }
+    },
+    "live_services_changed": false,
+    "network": "none",
+    "paid_calls": 0,
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "status": "NEW_IMAGE_MODULE_PINS_VERIFIED"
+  },
+  "backup_capacity": {
+    "plan": {
+      "archive_bytes_assumption": 24256558,
+      "capacity_sufficient_after_proposal": true,
+      "current_bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+      "deployment_authorized": false,
+      "eligible_count": 10,
+      "estimate_not_universal_max_dump_guarantee": true,
+      "file_deletions": 0,
+      "free_before": 45996816,
+      "fresh_archive_allowance_count": 3,
+      "fresh_ram_dump_bytes": 12062743,
+      "growth_reserve_bytes": 2097152,
+      "header_crypto_allowance": 65536,
+      "latest_preserved": "backup_4f234b509a154101b479e5ffda3a7e0a.enc",
+      "measured_growth_factor": 2,
+      "observed_used": 490874096,
+      "pc_copies_or_restores_verified": false,
+      "plaintext_dump_written": false,
+      "previous_bundle": "49359aea4199e5e3f4d1220490e959202b14dc3de916c8041aae7310e1bca44f",
+      "projected_free": 74888511,
+      "protected_names": [
+        "backup_06f87ac87f80482a95f3dc2ae4917d86.enc",
+        "backup_14fb75c0281a4807bdb493fdecdb16ab.enc",
+        "backup_1a38d46584a245bf927c40399f353c29.enc",
+        "backup_2b3e34f8fab4439fa56eeaf4ceab75fd.enc",
+        "backup_2e2bc5c302654623b56cacd72b9f6c98.enc",
+        "backup_4522e11e3ac245e18dbea7f1bdcfc844.enc",
+        "backup_4c6b2cd57f8441b08427587a8bb81979.enc",
+        "backup_4f234b509a154101b479e5ffda3a7e0a.enc",
+        "backup_4f24caca50f54528acfb67d52357f248.enc",
+        "backup_612a6130cb81446fb48f65dfe880d1d6.enc",
+        "backup_63e731a7126a4b6eb541c598e62d6e13.enc",
+        "backup_7122448426154819a8523f1dffe2c50a.enc",
+        "backup_764b72f1bbe3423e9888394a614557c8.enc",
+        "backup_77a6b1eeadb6423b9bf8ff7dfecc3571.enc",
+        "backup_8058d5f49dbe413ebb429c522f86bf11.enc",
+        "backup_8fd24723caf041fd93f05477fb49f4ca.enc",
+        "backup_9b5919cf448b481d945924728787f1a8.enc",
+        "backup_9b80cb18123940cebf4df47328321206.enc",
+        "backup_9daace93780f4ff8829e0c68d81b9b65.enc",
+        "backup_ab57bdf724a349cf8b397ac25ccaa84f.enc",
+        "backup_c0fa8d95f800453dac0792806b66e874.enc",
+        "backup_c24a98a43fc448f4a72855e6a53e22b8.enc",
+        "backup_cbf5789699a848558844295183b01c7d.enc",
+        "backup_ccb9cd3f23ce43f0b867a610cbead5be.enc",
+        "backup_d5536ff39a294845927a5461b6d0476d.enc",
+        "backup_ea6b837d46c44398994c3abefe84c1ff.enc",
+        "backup_ed4c9f87fdd94d1c86e55a241cde2e89.enc",
+        "backup_ee90dc5b13414005ab398ff2da06e644.enc"
+      ],
+      "quota": 536870912,
+      "read_only": true,
+      "remove_bytes": 28891695,
+      "remove_exact_files": [
+        {
+          "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+          "created_at": "2026-12-03T05:33:14.194311+00:00",
+          "dump_sha256": "7a8434b47acee3b691141b40516c5e35050e58aa758dbbb3d87fc7e0d873119e",
+          "name": "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+          "sha256": "f95693b46c05adf3d36a42e4f1a66af20f2f510e6f76e7fb8007909dd56ac1e0",
+          "size": 9402363
+        },
+        {
+          "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+          "created_at": "2026-12-03T05:48:49.129613+00:00",
+          "dump_sha256": "d44de7e33be1ac53234e334273d5107ad2c77fc74a16ad634072254ca06546a0",
+          "name": "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+          "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83",
+          "size": 9412474
+        },
+        {
+          "bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+          "created_at": "2026-12-04T10:29:10.737815+00:00",
+          "dump_sha256": "ec4545c3054c45ac6eb7812da1d1d1eec398b7c2468fc9b6f20be34e3f10ba7e",
+          "name": "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+          "sha256": "57826af2088a11d6b63ebd7de04b947a83ee5be247aae3578f78d287f9a953c3",
+          "size": 10076858
+        }
+      ],
+      "required_free": 74866826,
+      "retention_authorized": false,
+      "schema": 1,
+      "status": "EXACT_ROTATION_PROPOSED"
+    },
+    "archive_count": 38,
+    "all_archives_latest_and_quota_preserved": true,
+    "archive_inventory_digest": "7cc182fda476cf5cc14ca665ed8f0b33382bbe0e0457eca0034564436098c79c",
+    "latest": "backup_4f234b509a154101b479e5ffda3a7e0a.enc",
+    "used": 490874096,
+    "quota": 536870912,
+    "free": 45996816,
+    "initial_required_free": 74852948,
+    "initial_dump_bytes": 12060430,
+    "proposal_must_be_freshly_rechecked_before_any_deletion": true
+  },
+  "pc_copies": {
+    "observed_at": "2026-12-08T02:45:08.124681+00:00",
+    "copies": [
+      {
+        "file": "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+        "size": 9402363,
+        "sha256": "f95693b46c05adf3d36a42e4f1a66af20f2f510e6f76e7fb8007909dd56ac1e0",
+        "independent_decrypt_header_dump_verified": true,
+        "full_isolated_restore_tested": false
+      },
+      {
+        "file": "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+        "size": 9412474,
+        "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83",
+        "independent_decrypt_header_dump_verified": true,
+        "full_isolated_restore_tested": false
+      },
+      {
+        "file": "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+        "size": 10076858,
+        "sha256": "57826af2088a11d6b63ebd7de04b947a83ee5be247aae3578f78d287f9a953c3",
+        "independent_decrypt_header_dump_verified": true,
+        "full_isolated_restore_tested": false
+      }
+    ],
+    "plaintext_key_or_dump_written": false,
+    "server_deletions": 0
+  },
+  "isolated_restores": {
+    "disposable_targets_removed": true,
+    "final_tcp_readiness": true,
+    "memory_mib": 1024,
+    "network": "none",
+    "observed_at": "2026-12-08T02:49:00.994668+00:00",
+    "primary_modified": false,
+    "results": [
+      {
+        "file": "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+        "result": {
+          "audit_anchor_verified": true,
+          "offsite_verified": false,
+          "primary_modified": false,
+          "restore": "VERIFIED_DISPOSABLE",
+          "rpo_rto_proven": false
+        },
+        "sha256": "f95693b46c05adf3d36a42e4f1a66af20f2f510e6f76e7fb8007909dd56ac1e0"
+      },
+      {
+        "file": "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+        "result": {
+          "audit_anchor_verified": true,
+          "offsite_verified": false,
+          "primary_modified": false,
+          "restore": "VERIFIED_DISPOSABLE",
+          "rpo_rto_proven": false
+        },
+        "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83"
+      },
+      {
+        "file": "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+        "result": {
+          "audit_anchor_verified": true,
+          "offsite_verified": false,
+          "primary_modified": false,
+          "restore": "VERIFIED_DISPOSABLE",
+          "rpo_rto_proven": false
+        },
+        "sha256": "57826af2088a11d6b63ebd7de04b947a83ee5be247aae3578f78d287f9a953c3"
+      }
+    ],
+    "tmpfs_mib": 512
+  },
+  "review_package": {
+    "status": "STAGED_CAPACITY_BLOCKED_NOT_INSTALL_READY",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+    "installed": false,
+    "deployment_authorized": false,
+    "retention_authorized": false,
+    "quota_changed": false,
+    "capacity_status": "EXACT_ROTATION_PROPOSED",
+    "free_before": 45996816,
+    "required_free": 74866826,
+    "archives_deleted": 0,
+    "paid_calls": 0,
+    "google_calls": 0,
+    "briefing_activation": false,
+    "file": "/home/acc-control/jarvis-send-diagnostics-d9901b9-release/release-review.enc",
+    "bytes": 3187295,
+    "sha256": "2f223b07e86b77fd6af3a5935109081c0073e7cdbfab6bb6ae46d8738c67e92a",
+    "contains_db_dump": false,
+    "contains_model_or_image_payloads": false
+  },
+  "pc_package_verification": {
+    "status": "ENCRYPTED_STAGED_REVIEW_PC_VERIFIED_CAPACITY_BLOCKED",
+    "bytes": 3187295,
+    "sha256": "2f223b07e86b77fd6af3a5935109081c0073e7cdbfab6bb6ae46d8738c67e92a",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+    "source_bundle_and_prepared_files_verified": true,
+    "existing_voice_profile_preserved": true,
+    "exact_images_and_thirteen_module_pins_verified": true,
+    "same_telegram_owner_bot_and_voice_connection_binding": true,
+    "calendar_key_fingerprints_verified": true,
+    "calendar_profiles_and_keys_preserved": true,
+    "primary_modified": false,
+    "plaintext_key_or_dump_written": false,
+    "installed": false,
+    "install_ready": false
+  },
+  "pc_directory": "C:/Users/Zver/.codex/private-backups/jarvis-2/send-diagnostics-release-20261208-024155",
+  "pc_acl": "owner_and_SYSTEM_only_inheritance_disabled",
+  "personal": {
+    "before_observed_at": "2026-12-08T02:46:58.441941+00:00",
+    "after_observed_at": "2026-12-08T02:50:11.402230+00:00",
+    "records": 59,
+    "all_existing_uncertain_deliveries": 3,
+    "unchanged_since_new_baseline": true,
+    "same_as_last_pr151_snapshot": true,
+    "fingerprint_fields": [
+      "deadlines",
+      "effort",
+      "priorities",
+      "projects",
+      "records",
+      "uncertain_deliveries"
+    ],
+    "private_values_not_exported": true,
+    "current_stage_telegram_writes": 0,
+    "provider_calls": 0,
+    "database_writes": 0
+  },
+  "limits": {
+    "deployment": 0,
+    "apply_attempts": 0,
+    "reconcile_mutations": 0,
+    "server_archive_deletions": 0,
+    "quota_changes": 0,
+    "primary_restore": 0,
+    "service_restarts": 0,
+    "telegram_test_sends": 0,
+    "paid_calls": 0,
+    "google_calls": 0,
+    "calendar_writes": 0,
+    "briefing_activation": 0,
+    "merge": 0,
+    "diagnostic_candidate_live_acceptance": false,
+    "production_failure_cause_proven": false,
+    "whole_jarvis_stage3_complete": false
+  }
+}

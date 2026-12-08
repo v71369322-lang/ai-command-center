@@ -37,11 +37,16 @@ def process_or_pause(worker):
     except OperationalError as error:
         if not admission_busy(error, worker.bridge.store):
             raise
-        return {'state': 'BUSY'}
+        return {'state': 'CONTENDED'}
 
 
 def heartbeat(worker, guard, fingerprint, state):
     """A busy admission lock produces no invented heartbeat or audit evidence."""
+    # A timed-out Control admission did not observe worker/control state. The
+    # lock may be available now; publishing BUSY then would invalidate an owner
+    # resume card with invented activity. Advisory-leader BUSY stays a barrier.
+    if state == 'CONTENDED':
+        return False
     store = worker.bridge.store
     try:
         with store.transaction() as session:

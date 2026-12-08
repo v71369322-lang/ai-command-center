@@ -1,5 +1,60 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+8 декабря — **PR152: fresh owner voice/text/read-only replay PASS**.
+Новый voice131179669: точная расшифровка/9декабря/один completion/DONE/полный SENT,
+ответ виден в Telegram Web. Intake→SENT51.997s, queue→SENT16.045s; скорость ещё
+недостаточна. ASR0.410s; существенны ожидание/audit/admission, inclusive не складывать.
+Strict audit/ledger/personal/старые UNCERTAIN baseline PASS/counts_delta0, независимый
+replay1/0provider/update/delivery/audit. Те же5 runtime/primaryDB, все37 архивов
+unchanged, OPEN159/ready/IDLE. Новый encrypted accepted checkpoint PC verified,
+старый PENDING сохранён. Paid/Google/briefings0, новых deployment/restarts/deletions0.
+Общий этап3 частичный; следующий bounded local priority — resume BUSY и latency.
+[Живой результат, времена и продолжение](handoff/JARVIS_PR152_VOICE_ACCEPTED_2026-12-08.md).
+
+8 декабря — **PR152/source d9901b9 УСТАНОВЛЕН, оба VERIFIED**.
+Новое окно04:07:17–05:07:17UTC; ровно4 copies/38985819B удалены, PC originals
+и остальные34 сохранены+3 fresh backups, итог37/quota512МиБ unchanged.
+Pre/post full isolated restore/PC custody и encrypted installed checkpoint PASS.
+Один apply exit1, exacttarget уже работал; один stock reconcile, без ручных journal
+правок. Два resume отказа из-за BUSY heartbeat доказаны; временная120s voice pause
+и настоящая owner confirmation дали OPEN159, тот же worker автоматически восстановлен.
+Постоянного кодового fix этого конфликта ещё нет. Text SENT21.198s/9.548s послеintake,
+voice PENDING — нового sample нет. Личные данные/старые UNCERTAIN сохранены.
+Paid/Google/briefings/merge0; общий этап3 частичный.
+[Установка, диагностика, проверки и продолжение](handoff/JARVIS_PR152_INSTALLED_2026-12-08.md).
+
+8 декабря — **Установка PR152 остановлена: stock proposal изменился с3 на4 файла**.
+Свежий расчёт резерва больше на4685B, разрешение на три не расширялось.
+Удалено0/apply0; PR151/обаVERIFIED/те же5контейнеров/все38архивов сохранены.
+Все4 PC originals/AEAD/full isolated restores проверены (сохранённые3+новый1).
+Candidate/source/CI прежние, capacity snapshot пакета на3 устарел.
+[Четыре exact файла, доказательства и продолжение](handoff/JARVIS_PR152_INSTALL_BLOCKED_2026-12-08.md).
+
+8 декабря — **PR152: exact выпуск и защищённый PC package проверены; не установлен**.
+Source d9901b9 / candidate e554a025 / preparation a351daf5; CI273 повторно SUCCESS.
+Новые app/speech образы и 13 module pins, штатные prepare/inspect PASS.
+На сервере прежний PR151, оба VERIFIED, те же пять контейнеров/primary DB,
+noOOM/restart0, audit/ledger PASS, OPEN156, ready/IDLE. Все38 архивов/latest и
+квота512МиБ сохранены. Условие установки — отдельное разрешение на три exact
+старые server copies (28891695B); PC originals/AEAD/3 full isolated restores PASS.
+Encrypted review package независимо PC verified, install_readyFalse; удалено0,
+apply0, paid/Google/Telegram tests/briefings0. Личные записи и старые UNCERTAIN
+не менялись, новая причина/устранение недоставки не доказаны. Этап3 частичный.
+[Пакет, три exact файла и проверяемый план установки](handoff/JARVIS_PR152_PREPARATION_2026-12-08.md).
+
+7 декабря — **Draft PR152: безопасная диагностика сбоев отправки; не установлен**.
+Source d9901b9, база PR151/6c5853d; source и фактический merge-ref f26dc2e имеют
+одно дерево. В существующий защищённый audit добавлены ограниченные категории
+HTTP/timeout/connection/response/receipt/guard/database и этапы до/после HTTP.
+Без текста исключений, SQL, параметров, URL, токенов и новых повторов отправки.
+Final local regression: 153 passed / 1 warning; host pure: 32 passed, наборы
+не складывать. CI273 SUCCESS: 3739 passed / 1 skipped / 1 warning;
+infra1014/speech44 отдельно, container/restore/security/Ubuntu gates PASS.
+Сервер в этом этапе не затрагивался;
+последняя live-проверка PR151: text PASS, два voice reply UNCERTAIN. Причина
+недоставки и её исправление пока не доказаны. Этап 3 частичный.
+[Точные проверки, границы и следующий release](handoff/JARVIS_TELEGRAM_SEND_FAILURE_DIAGNOSTICS_2026-12-07.md).
+
 7 декабря — **PR151/source6c5853d УСТАНОВЛЕН, обе VERIFIED**.
 Новое exact окно15:55:55–16:55:55UTC; только5 согласованных копий сняты43755129B,
 PC originals сохранены/fresh decrypt+5 full restores PASS. Прочие35 сохранены+3новых,

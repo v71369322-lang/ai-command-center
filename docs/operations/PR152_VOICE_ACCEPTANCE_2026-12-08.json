@@ -1,0 +1,514 @@
+{
+  "schema": 1,
+  "status": "PR152_FRESH_OWNER_VOICE_ACCEPTANCE_PASS",
+  "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+  "grant_until": "2026-12-08T05:07:17+00:00",
+  "voice": {
+    "completed_count": 1,
+    "events_changed": false,
+    "intake_at": "2026-12-08T04:35:48.446207+00:00",
+    "intake_to_sent_seconds": 51.997,
+    "intent_action": "deadline_view",
+    "model_called": false,
+    "no_save_keyboard": true,
+    "project_selected": false,
+    "proposal_id": "dfe5bee6-48d5-506e-a8d9-ac4846f65b5f",
+    "queue_at": "2026-12-08T04:36:24.398690+00:00",
+    "queue_to_sent_seconds": 16.045,
+    "reply_matches_independent_current_records": true,
+    "reply_state": "SENT",
+    "sent_at": "2026-12-08T04:36:40.443204+00:00",
+    "source_number": "131179669",
+    "source_state": "DONE",
+    "status": "answered",
+    "task_created": false,
+    "tomorrow_header_matches": true,
+    "transcript_matches_owner_question": true
+  },
+  "strict_full_acceptance": {
+    "audit_verified": true,
+    "briefing_activation": false,
+    "calendar_writes": 0,
+    "checks_passed": true,
+    "control": {
+      "actual": 4,
+      "epoch": 159,
+      "halted": false,
+      "recovery": false,
+      "reserved": 0,
+      "uncertain": 0
+    },
+    "counts": {
+      "active": 45
+    },
+    "counts_delta": {
+      "active": 0,
+      "blocked": 0,
+      "deferred": 0,
+      "delegated": 0,
+      "waiting": 0
+    },
+    "event_counts": {
+      "google_calendar_sync_completed": 0,
+      "google_calendar_sync_prepared": 0,
+      "google_calendar_sync_rejected": 0,
+      "google_calendar_sync_unknown": 0,
+      "owner_google_calendar_binding_changed": 0,
+      "owner_personal_briefings_changed": 0,
+      "personal_inbox_record_created": 0,
+      "personal_inbox_reminder_queued": 0,
+      "telegram_google_agenda_read": 0,
+      "telegram_voice_read_query_completed": 1,
+      "telegram_voice_read_query_queued": 1
+    },
+    "fingerprint_changes": [],
+    "fingerprints": {
+      "deadlines": "1cfba5908c5b5b85dfc05f1d9faf05509caf574e7ab1e66ab01784a97ad6db25",
+      "effort": "1cfba5908c5b5b85dfc05f1d9faf05509caf574e7ab1e66ab01784a97ad6db25",
+      "priorities": "1cfba5908c5b5b85dfc05f1d9faf05509caf574e7ab1e66ab01784a97ad6db25",
+      "projects": "61aae79225832f40a537d86f8457d885050ab4961fcffae932144ff9dce12f46",
+      "records": "3f80a7939b27a2b7a30636bb28fcf97b51df82b32f09883fb943e76136af1deb",
+      "uncertain_deliveries": "7602d05a432c6868a1b500ac2c67c96b658e4f17a5e060eaaf658271d7663db3"
+    },
+    "google_calls": 0,
+    "health": {
+      "description": "Обработчик получает сообщения.",
+      "live_connected": true,
+      "mode": "live",
+      "status": "polling",
+      "voice_enabled": false
+    },
+    "inputs": [
+      {
+        "intake_to_sent_seconds": 10.733,
+        "kind": "resume_request",
+        "number": "131179661",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "reply_sha256": "2a9c9445ff1c4390a497af0b9d69566448787c587154296832e31fa884d9b62a",
+        "reply_state": "SENT"
+      },
+      {
+        "intake_to_sent_seconds": 18.847,
+        "kind": "resume_confirm",
+        "number": "131179662",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "reply_sha256": "ae44eddbab9b75f4bfe37435bc5cd14f8e6b47d194525fd5824d3c39965be7ba",
+        "reply_state": "SENT"
+      },
+      {
+        "intake_to_sent_seconds": 21.198,
+        "kind": "capture",
+        "no_save_keyboard": true,
+        "number": "131179663",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "public_text_question": true,
+        "reply_matches_independent_current_records": true,
+        "reply_sha256": "7f411124bd17c72ec786184f00d192da0d138eb8c3966ca6b9839046273948d7",
+        "reply_state": "SENT",
+        "tomorrow_header_matches": true
+      },
+      {
+        "intake_to_sent_seconds": 10.229,
+        "kind": "resume_request",
+        "number": "131179664",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "reply_sha256": "53fc6b62b3bed3715fbd9e998498098d2f372ebb1f7bf76fec0dff0347a75da9",
+        "reply_state": "SENT"
+      },
+      {
+        "intake_to_sent_seconds": 36.001,
+        "kind": "resume_confirm",
+        "number": "131179665",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "reply_sha256": "ae44eddbab9b75f4bfe37435bc5cd14f8e6b47d194525fd5824d3c39965be7ba",
+        "reply_state": "SENT"
+      },
+      {
+        "intake_to_sent_seconds": 8.258,
+        "kind": "resume_request",
+        "number": "131179666",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "reply_sha256": "7f45f126235564a550859182acc3c746728e0fc491a2287f73b77d062e899cbc",
+        "reply_state": "SENT"
+      },
+      {
+        "intake_to_sent_seconds": 18.447,
+        "kind": "resume_confirm",
+        "number": "131179667",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "reply_sha256": "a11afa5a2339f6973d21ccb2cdb451c3266c2b47f165cea61679762968ab22c7",
+        "reply_state": "SENT"
+      },
+      {
+        "intake_to_sent_seconds": 9.548,
+        "kind": "capture",
+        "no_save_keyboard": true,
+        "number": "131179668",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "public_text_question": true,
+        "reply_matches_independent_current_records": true,
+        "reply_sha256": "7f411124bd17c72ec786184f00d192da0d138eb8c3966ca6b9839046273948d7",
+        "reply_state": "SENT",
+        "tomorrow_header_matches": true
+      },
+      {
+        "intake_to_sent_seconds": 18.579,
+        "kind": "voice_request",
+        "number": "131179669",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "reply_sha256": "dcfa5efeb5d803099b2ce75fd992f6d044f7d2de101bbde4e64d2fc93e037eff",
+        "reply_state": "SENT"
+      }
+    ],
+    "ledger_verified": true,
+    "non_test_records_unchanged": true,
+    "observed_at": "2026-12-08T04:38:03.886203+00:00",
+    "paid_calls": 0,
+    "poll_state": "ready",
+    "production_network_fault_injected": false,
+    "source": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "test_records": [],
+    "voice_queries": [
+      {
+        "completed_count": 1,
+        "events_changed": false,
+        "intake_at": "2026-12-08T04:35:48.446207+00:00",
+        "intake_to_sent_seconds": 51.997,
+        "intent_action": "deadline_view",
+        "model_called": false,
+        "no_save_keyboard": true,
+        "project_selected": false,
+        "proposal_id": "dfe5bee6-48d5-506e-a8d9-ac4846f65b5f",
+        "queue_at": "2026-12-08T04:36:24.398690+00:00",
+        "queue_to_sent_seconds": 16.045,
+        "reply_matches_independent_current_records": true,
+        "reply_state": "SENT",
+        "sent_at": "2026-12-08T04:36:40.443204+00:00",
+        "source_number": "131179669",
+        "source_state": "DONE",
+        "status": "answered",
+        "task_created": false,
+        "tomorrow_header_matches": true,
+        "transcript_matches_owner_question": true
+      }
+    ]
+  },
+  "independent_readonly_replay": {
+    "database_transaction_read_only": true,
+    "existing_replays": 1,
+    "independent_new_process": true,
+    "live_service_restart_performed": false,
+    "new_audit_events": 0,
+    "new_deliveries": 0,
+    "new_updates": 0,
+    "original_done_intake_unchanged": true,
+    "provider_calls": 0,
+    "status": "COMPLETED_VOICE_READ_REPLAY_READ_ONLY_PASS"
+  },
+  "ui": {
+    "complete_answer_visible": true,
+    "voice_message_time_msk": "07:35",
+    "reply_time_msk": "07:36",
+    "precise_ui_seconds_not_observed": true
+  },
+  "timings": {
+    "asr_cycles": [
+      {
+        "elapsed_ms": 16693,
+        "failed": false,
+        "observed_at": "2026-12-08T04:36:24.401459+00:00",
+        "operation": "voice.process",
+        "stages": [
+          {
+            "calls": 3,
+            "elapsed_ms": 6749,
+            "name": "db.admission"
+          },
+          {
+            "calls": 3,
+            "elapsed_ms": 7235,
+            "name": "db.audit"
+          },
+          {
+            "calls": 1,
+            "elapsed_ms": 410,
+            "name": "voice.asr"
+          },
+          {
+            "calls": 1,
+            "elapsed_ms": 461,
+            "name": "voice.download"
+          },
+          {
+            "calls": 1,
+            "elapsed_ms": 5072,
+            "name": "voice.propose"
+          }
+        ]
+      }
+    ],
+    "reply_window_cycles": [
+      {
+        "elapsed_ms": 28051,
+        "failed": false,
+        "observed_at": "2026-12-08T04:36:45.048837+00:00",
+        "operation": "telegram.poll",
+        "stages": [
+          {
+            "calls": 7,
+            "elapsed_ms": 6926,
+            "name": "db.admission"
+          },
+          {
+            "calls": 4,
+            "elapsed_ms": 9728,
+            "name": "db.audit"
+          },
+          {
+            "calls": 1,
+            "elapsed_ms": 2819,
+            "name": "telegram.background"
+          },
+          {
+            "calls": 1,
+            "elapsed_ms": 2293,
+            "name": "telegram.get_updates"
+          },
+          {
+            "calls": 1,
+            "elapsed_ms": 479,
+            "name": "telegram.send"
+          },
+          {
+            "calls": 1,
+            "elapsed_ms": 10059,
+            "name": "voice.collect"
+          }
+        ]
+      },
+      {
+        "elapsed_ms": 12964,
+        "failed": false,
+        "observed_at": "2026-12-08T04:37:00.968375+00:00",
+        "operation": "telegram.poll",
+        "stages": [
+          {
+            "calls": 4,
+            "elapsed_ms": 4417,
+            "name": "db.admission"
+          },
+          {
+            "calls": 2,
+            "elapsed_ms": 5202,
+            "name": "db.audit"
+          },
+          {
+            "calls": 1,
+            "elapsed_ms": 5911,
+            "name": "telegram.background"
+          },
+          {
+            "calls": 1,
+            "elapsed_ms": 2369,
+            "name": "telegram.get_updates"
+          },
+          {
+            "calls": 1,
+            "elapsed_ms": 200,
+            "name": "voice.collect"
+          }
+        ]
+      }
+    ],
+    "inclusive_not_additive": true,
+    "filtered_cycles": 303,
+    "failed_cycle_flags": 69,
+    "failed_flags_are_not_failed_requests": true
+  },
+  "installed_capsule": {
+    "file": "/home/acc-control/jarvis-send-diagnostics-d9901b9-release/installed-voice-accepted-recovery.enc",
+    "bytes": 3201463,
+    "sha256": "681b8267f96c0616c682241674140a5ab3b3f6ddeb7c7a85ca9c829f1e8ba1a0",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "journals": "VERIFIED",
+    "contains_db_dump": false,
+    "contains_model_or_image_payloads": false,
+    "contains_protected_credentials": true,
+    "voice_acceptance_complete": true,
+    "text_acceptance_passed": true,
+    "acceptance_status": "INSTALLED_VERIFIED_VOICE_ACCEPTANCE_PASS"
+  },
+  "pc_verification": {
+    "status": "PC_INSTALLED_CHECKPOINT_INDEPENDENTLY_VERIFIED",
+    "bytes": 3201463,
+    "sha256": "681b8267f96c0616c682241674140a5ab3b3f6ddeb7c7a85ca9c829f1e8ba1a0",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "journals": "VERIFIED",
+    "source_preparation_all_file_pins_verified": true,
+    "same_voice_calendar_profiles_and_keys": true,
+    "active_telegram_binding_matches_prepared": true,
+    "plaintext_keys_or_dump_written": false,
+    "text_acceptance_passed": true,
+    "voice_acceptance_complete": true,
+    "acceptance_status": "INSTALLED_VERIFIED_VOICE_ACCEPTANCE_PASS"
+  },
+  "live": {
+    "observed_at": "2026-12-08T04:40:11.749046+00:00",
+    "deployment": {
+      "bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+      "directory": "/home/acc-control/jarvis-send-diagnostics-d9901b9-release/candidate",
+      "phase": "VERIFIED",
+      "revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83"
+    },
+    "activation": {
+      "phase": "VERIFIED",
+      "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+      "previous": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+      "target": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2"
+    },
+    "services": [
+      {
+        "id": "da4000445515407bc2d88d159463c0bbc44647abc64cdca467c3698676cce14a",
+        "image": "sha256:e3a58446f217e843b0e060d2db5d0831ae2f1114915afa5acce08f4639e6fd76",
+        "name": "api",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+        "running": true,
+        "started_at": "2026-12-08T04:13:23.125358974Z"
+      },
+      {
+        "id": "b47008f6de9fcf7fffdf919daa5d9c79b8479df5423002a23e5ef89bce114e06",
+        "image": "sha256:e3a58446f217e843b0e060d2db5d0831ae2f1114915afa5acce08f4639e6fd76",
+        "name": "telegram",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+        "running": true,
+        "started_at": "2026-12-08T04:13:23.495532351Z"
+      },
+      {
+        "id": "a38ea4f1974cae4ba339b8b5f2356c0ae43426a7e4edfcdb58c9367eab6997b8",
+        "image": "sha256:b3d91a94d35fae5a73f25feec0ae019e09b4199f96e37d1e1a658447c82466fe",
+        "name": "voice",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+        "running": true,
+        "started_at": "2026-12-08T04:26:05.693060798Z"
+      },
+      {
+        "id": "e5a5feb649c66e6ea13a03d8d059ea4c30a47da615af81ef671760fb73afc028",
+        "image": "sha256:392c708576858a9a583a1b937503a99df57ca5dae63890748f4d0f2fc848abc6",
+        "name": "db",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": false,
+        "restarts": 0,
+        "revision": null,
+        "running": true,
+        "started_at": "2026-10-27T11:11:21.809184753Z"
+      },
+      {
+        "id": "f7cca327ebe655871d7467561fad83a33f7fb1229ee128948c807a2e3464a357",
+        "image": "sha256:e965140ddfcc015d5ad17b0d56f3d0195834a0bdcba3c490b253e45ce81138b0",
+        "name": "redis",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": null,
+        "running": true,
+        "started_at": "2026-12-08T04:13:21.90445868Z"
+      }
+    ],
+    "archives_unchanged": true,
+    "archive_count": 37,
+    "used": 488163539
+  },
+  "database": {
+    "observed_at": "2026-12-08T04:40:19.191361+00:00",
+    "read_only": true,
+    "audit_verified": true,
+    "ledger_verified": true,
+    "control": {
+      "halted": false,
+      "recovery": false,
+      "epoch": 159,
+      "actual": 4,
+      "reserved": 0,
+      "uncertain": 0
+    },
+    "heartbeats": {
+      "telegram_service_heartbeat": {
+        "time": "2026-12-08T04:40:11.405512+00:00",
+        "state": null,
+        "poll_state": "ready",
+        "age_seconds": 7.79
+      },
+      "telegram_voice_worker_heartbeat": {
+        "time": "2026-12-08T04:39:55.273460+00:00",
+        "state": "IDLE",
+        "poll_state": null,
+        "age_seconds": 23.92
+      }
+    },
+    "attention": {
+      "version": 1,
+      "configured": true,
+      "enabled": false,
+      "timezone": "Europe/Moscow",
+      "quiet_end": "08:00",
+      "quiet_start": "23:00",
+      "report_times": [
+        "09:00"
+      ]
+    },
+    "personal_briefing_profile_events": 0
+  },
+  "limits": {
+    "new_deployments": 0,
+    "service_restarts": 0,
+    "archive_deletions": 0,
+    "paid_calls": 0,
+    "google_calls": 0,
+    "briefings": 0,
+    "old_uncertain_rows_retried_or_cleared": false,
+    "original_send_failure_cause_proven": false,
+    "whole_stage3_complete": false
+  }
+}

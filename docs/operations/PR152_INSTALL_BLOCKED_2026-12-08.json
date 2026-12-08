@@ -1,0 +1,768 @@
+{
+  "status": "INSTALLATION_STOPPED_PROPOSAL_CHANGED_NO_DELETION",
+  "observed_at": "2026-12-08T03:06:18.803583+00:00",
+  "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+  "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+  "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+  "owner_grant": {
+    "pr": 152,
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+    "approved_at": "2026-12-08T03:02:55+00:00",
+    "approved_until": "2026-12-08T04:02:55+00:00",
+    "owner_instruction": "Owner approved new hour: only the three named archived ciphertext deletions, exact PR152 installation and Telegram delivery check, conditional on unchanged proposal and all preconditions. No paid calls, Google writes or briefings.",
+    "deployment_authorized": true,
+    "retention_authorized": false,
+    "paid_calls_authorized": false,
+    "calendar_writes_authorized": false,
+    "briefing_activation_authorized": false,
+    "telegram_tests_authorized": true,
+    "merge_authorized": false,
+    "remove_exact_files": [
+      {
+        "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+        "created_at": "2026-12-03T05:33:14.194311+00:00",
+        "dump_sha256": "7a8434b47acee3b691141b40516c5e35050e58aa758dbbb3d87fc7e0d873119e",
+        "name": "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+        "sha256": "f95693b46c05adf3d36a42e4f1a66af20f2f510e6f76e7fb8007909dd56ac1e0",
+        "size": 9402363
+      },
+      {
+        "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+        "created_at": "2026-12-03T05:48:49.129613+00:00",
+        "dump_sha256": "d44de7e33be1ac53234e334273d5107ad2c77fc74a16ad634072254ca06546a0",
+        "name": "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+        "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83",
+        "size": 9412474
+      },
+      {
+        "bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+        "created_at": "2026-12-04T10:29:10.737815+00:00",
+        "dump_sha256": "ec4545c3054c45ac6eb7812da1d1d1eec398b7c2468fc9b6f20be34e3f10ba7e",
+        "name": "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+        "sha256": "57826af2088a11d6b63ebd7de04b947a83ee5be247aae3578f78d287f9a953c3",
+        "size": 10076858
+      }
+    ],
+    "previous_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "previous_bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa"
+  },
+  "capacity": {
+    "schema": 1,
+    "status": "EXACT_ROTATION_PROPOSED",
+    "quota": 536870912,
+    "observed_used": 490874096,
+    "free_before": 45996816,
+    "archive_bytes_assumption": 24265348,
+    "fresh_archive_allowance_count": 3,
+    "growth_reserve_bytes": 2097152,
+    "required_free": 74893196,
+    "latest_preserved": "backup_4f234b509a154101b479e5ffda3a7e0a.enc",
+    "current_bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+    "previous_bundle": "49359aea4199e5e3f4d1220490e959202b14dc3de916c8041aae7310e1bca44f",
+    "protected_names": [
+      "backup_06f87ac87f80482a95f3dc2ae4917d86.enc",
+      "backup_14fb75c0281a4807bdb493fdecdb16ab.enc",
+      "backup_1a38d46584a245bf927c40399f353c29.enc",
+      "backup_2b3e34f8fab4439fa56eeaf4ceab75fd.enc",
+      "backup_2e2bc5c302654623b56cacd72b9f6c98.enc",
+      "backup_4522e11e3ac245e18dbea7f1bdcfc844.enc",
+      "backup_4c6b2cd57f8441b08427587a8bb81979.enc",
+      "backup_4f234b509a154101b479e5ffda3a7e0a.enc",
+      "backup_4f24caca50f54528acfb67d52357f248.enc",
+      "backup_612a6130cb81446fb48f65dfe880d1d6.enc",
+      "backup_63e731a7126a4b6eb541c598e62d6e13.enc",
+      "backup_7122448426154819a8523f1dffe2c50a.enc",
+      "backup_764b72f1bbe3423e9888394a614557c8.enc",
+      "backup_77a6b1eeadb6423b9bf8ff7dfecc3571.enc",
+      "backup_8058d5f49dbe413ebb429c522f86bf11.enc",
+      "backup_8fd24723caf041fd93f05477fb49f4ca.enc",
+      "backup_9b5919cf448b481d945924728787f1a8.enc",
+      "backup_9b80cb18123940cebf4df47328321206.enc",
+      "backup_9daace93780f4ff8829e0c68d81b9b65.enc",
+      "backup_ab57bdf724a349cf8b397ac25ccaa84f.enc",
+      "backup_c0fa8d95f800453dac0792806b66e874.enc",
+      "backup_c24a98a43fc448f4a72855e6a53e22b8.enc",
+      "backup_cbf5789699a848558844295183b01c7d.enc",
+      "backup_ccb9cd3f23ce43f0b867a610cbead5be.enc",
+      "backup_d5536ff39a294845927a5461b6d0476d.enc",
+      "backup_ea6b837d46c44398994c3abefe84c1ff.enc",
+      "backup_ed4c9f87fdd94d1c86e55a241cde2e89.enc",
+      "backup_ee90dc5b13414005ab398ff2da06e644.enc"
+    ],
+    "eligible_count": 10,
+    "remove_exact_files": [
+      {
+        "name": "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+        "size": 9402363,
+        "sha256": "f95693b46c05adf3d36a42e4f1a66af20f2f510e6f76e7fb8007909dd56ac1e0",
+        "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+        "created_at": "2026-12-03T05:33:14.194311+00:00",
+        "dump_sha256": "7a8434b47acee3b691141b40516c5e35050e58aa758dbbb3d87fc7e0d873119e"
+      },
+      {
+        "name": "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+        "size": 9412474,
+        "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83",
+        "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+        "created_at": "2026-12-03T05:48:49.129613+00:00",
+        "dump_sha256": "d44de7e33be1ac53234e334273d5107ad2c77fc74a16ad634072254ca06546a0"
+      },
+      {
+        "name": "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+        "size": 10076858,
+        "sha256": "57826af2088a11d6b63ebd7de04b947a83ee5be247aae3578f78d287f9a953c3",
+        "bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+        "created_at": "2026-12-04T10:29:10.737815+00:00",
+        "dump_sha256": "ec4545c3054c45ac6eb7812da1d1d1eec398b7c2468fc9b6f20be34e3f10ba7e"
+      },
+      {
+        "name": "backup_cc75220769e7448cb481938556fe87da.enc",
+        "size": 10094124,
+        "sha256": "b876c0f525ae841cc33237d5b576c284648c8078cf452f755a14c84c2728a880",
+        "bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+        "created_at": "2026-12-04T10:45:17.527417+00:00",
+        "dump_sha256": "300c853d869c1654bb27ed6b2167882ca1ba221ad9b2fc96723893e48cff8a21"
+      }
+    ],
+    "remove_bytes": 38985819,
+    "projected_free": 84982635,
+    "capacity_sufficient_after_proposal": true,
+    "file_deletions": 0,
+    "retention_authorized": false,
+    "deployment_authorized": false,
+    "pc_copies_or_restores_verified": false,
+    "read_only": true,
+    "observed_at": "2026-12-08T03:03:35.050079+00:00",
+    "fresh_ram_dump_bytes": 12067138,
+    "measured_growth_factor": 2,
+    "header_crypto_allowance": 65536,
+    "plaintext_dump_written": false,
+    "not_maximum_dump_guarantee": true,
+    "preparation_launched": false,
+    "apply_attempts": 0,
+    "quota_changed": false,
+    "archives_deleted": 0
+  },
+  "authorized_file_count": 3,
+  "new_proposal_count": 4,
+  "three_copy_projected_free": 74888511,
+  "shortfall_bytes": 4685,
+  "pc_copies": {
+    "observed_at": "2026-12-08T03:04:03.389849+00:00",
+    "copies": [
+      {
+        "file": "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+        "size": 9402363,
+        "sha256": "f95693b46c05adf3d36a42e4f1a66af20f2f510e6f76e7fb8007909dd56ac1e0",
+        "independent_decrypt_header_dump_verified": true,
+        "full_isolated_restore_tested": false
+      },
+      {
+        "file": "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+        "size": 9412474,
+        "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83",
+        "independent_decrypt_header_dump_verified": true,
+        "full_isolated_restore_tested": false
+      },
+      {
+        "file": "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+        "size": 10076858,
+        "sha256": "57826af2088a11d6b63ebd7de04b947a83ee5be247aae3578f78d287f9a953c3",
+        "independent_decrypt_header_dump_verified": true,
+        "full_isolated_restore_tested": false
+      },
+      {
+        "file": "backup_cc75220769e7448cb481938556fe87da.enc",
+        "size": 10094124,
+        "sha256": "b876c0f525ae841cc33237d5b576c284648c8078cf452f755a14c84c2728a880",
+        "independent_decrypt_header_dump_verified": true,
+        "full_isolated_restore_tested": false
+      }
+    ],
+    "plaintext_key_or_dump_written": false,
+    "server_deletions": 0
+  },
+  "restore_batches": [
+    {
+      "disposable_targets_removed": true,
+      "final_tcp_readiness": true,
+      "memory_mib": 1024,
+      "network": "none",
+      "observed_at": "2026-12-08T02:49:00.994668+00:00",
+      "primary_modified": false,
+      "results": [
+        {
+          "file": "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+          "result": {
+            "audit_anchor_verified": true,
+            "offsite_verified": false,
+            "primary_modified": false,
+            "restore": "VERIFIED_DISPOSABLE",
+            "rpo_rto_proven": false
+          },
+          "sha256": "f95693b46c05adf3d36a42e4f1a66af20f2f510e6f76e7fb8007909dd56ac1e0"
+        },
+        {
+          "file": "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+          "result": {
+            "audit_anchor_verified": true,
+            "offsite_verified": false,
+            "primary_modified": false,
+            "restore": "VERIFIED_DISPOSABLE",
+            "rpo_rto_proven": false
+          },
+          "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83"
+        },
+        {
+          "file": "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+          "result": {
+            "audit_anchor_verified": true,
+            "offsite_verified": false,
+            "primary_modified": false,
+            "restore": "VERIFIED_DISPOSABLE",
+            "rpo_rto_proven": false
+          },
+          "sha256": "57826af2088a11d6b63ebd7de04b947a83ee5be247aae3578f78d287f9a953c3"
+        }
+      ],
+      "tmpfs_mib": 512
+    },
+    {
+      "disposable_targets_removed": true,
+      "final_tcp_readiness": true,
+      "memory_mib": 1024,
+      "network": "none",
+      "observed_at": "2026-12-08T03:05:22.338870+00:00",
+      "primary_modified": false,
+      "results": [
+        {
+          "file": "backup_cc75220769e7448cb481938556fe87da.enc",
+          "result": {
+            "audit_anchor_verified": true,
+            "offsite_verified": false,
+            "primary_modified": false,
+            "restore": "VERIFIED_DISPOSABLE",
+            "rpo_rto_proven": false
+          },
+          "sha256": "b876c0f525ae841cc33237d5b576c284648c8078cf452f755a14c84c2728a880"
+        }
+      ],
+      "tmpfs_mib": 512
+    }
+  ],
+  "all_four_restores_verified": true,
+  "live": {
+    "activation": {
+      "phase": "VERIFIED",
+      "preparation_digest": "7b12b4b909e62f4e4d95a6f44dc193f959fc73ce2a583ff2e3fd4aac3ecfdfc9",
+      "previous": "49359aea4199e5e3f4d1220490e959202b14dc3de916c8041aae7310e1bca44f",
+      "target": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa"
+    },
+    "backup_used": 490874096,
+    "backups": [
+      {
+        "name": "backup_1a38d46584a245bf927c40399f353c29.enc",
+        "sha256": "a0c85cfb256bdbbd002a28a47bbccec64f12b37259492ea9e71a515299adedf2",
+        "size": 6853295
+      },
+      {
+        "name": "backup_63e731a7126a4b6eb541c598e62d6e13.enc",
+        "sha256": "c0ac98daab200775e7961e254b30a61db2f3ed4eadc4bdf6e6c1e70d79ebb4a3",
+        "size": 6756501
+      },
+      {
+        "name": "backup_14fb75c0281a4807bdb493fdecdb16ab.enc",
+        "sha256": "fbbb78ddba1cb5c938f6240265af737b1319e0dadfda58bdf80736b1d3cda999",
+        "size": 11661745
+      },
+      {
+        "name": "backup_9b5919cf448b481d945924728787f1a8.enc",
+        "sha256": "48ae9d01cc28a334456aa645cb04ca02b7084f15ad11e3edc57c5532aab422d5",
+        "size": 6817546
+      },
+      {
+        "name": "backup_ccb9cd3f23ce43f0b867a610cbead5be.enc",
+        "sha256": "1fbcae3c628338eb98a79674bac00a92a22f28ef33ba3843879abff0e030f766",
+        "size": 11664534
+      },
+      {
+        "name": "backup_9b80cb18123940cebf4df47328321206.enc",
+        "sha256": "320e2d283948db9b32cc30d78afb2507399e7a2ba829c756783000df59df4b4c",
+        "size": 8063994
+      },
+      {
+        "name": "backup_26b1dbdf5fdf4edcb0b18b0866629dda.enc",
+        "sha256": "a0b6eb21f619b595094bd06c3007a91f9d760928093e856451d826a0b3cb1ecf",
+        "size": 10722055
+      },
+      {
+        "name": "backup_cc75220769e7448cb481938556fe87da.enc",
+        "sha256": "b876c0f525ae841cc33237d5b576c284648c8078cf452f755a14c84c2728a880",
+        "size": 10094124
+      },
+      {
+        "name": "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+        "sha256": "57826af2088a11d6b63ebd7de04b947a83ee5be247aae3578f78d287f9a953c3",
+        "size": 10076858
+      },
+      {
+        "name": "backup_4c6b2cd57f8441b08427587a8bb81979.enc",
+        "sha256": "a8e9ad6507d5d8b6aa0788264530f0a0e41f6b93202b94ced0f67f806990a628",
+        "size": 11835808
+      },
+      {
+        "name": "backup_8058d5f49dbe413ebb429c522f86bf11.enc",
+        "sha256": "5433b65d38fa17fe7102621ca264c6442421b8cea63782a488a7a335863cedb7",
+        "size": 5426389
+      },
+      {
+        "name": "backup_06f87ac87f80482a95f3dc2ae4917d86.enc",
+        "sha256": "cb1de4ffc28b22ed3ab3f52c2929573afc6a4a422f74fd08740685891bc5182a",
+        "size": 7992239
+      },
+      {
+        "name": "backup_00b542d92b31404dadc395ac7e313079.enc",
+        "sha256": "29bde62ddbb3ef8e213fe6efd3f90b7cd11d01c080b7e15c11fa4e8e929e249d",
+        "size": 11271975
+      },
+      {
+        "name": "backup_4f234b509a154101b479e5ffda3a7e0a.enc",
+        "sha256": "ea51d30dc48d601b44ea91d4a7b83440ccc1c6234d23610a17455a1611bcf065",
+        "size": 11837453
+      },
+      {
+        "name": "backup_269809baec2b4f90847b8c610b34b424.enc",
+        "sha256": "53c02fd90782828d3890a75258eac9796406cf63a83489f236308a0f08d5a0d7",
+        "size": 10829876
+      },
+      {
+        "name": "backup_612a6130cb81446fb48f65dfe880d1d6.enc",
+        "sha256": "9d2e5c0669cf367a82cee10b716a41a7b67abf3f1a3b750b5a9a28d3c45fed64",
+        "size": 11268492
+      },
+      {
+        "name": "backup_2e2bc5c302654623b56cacd72b9f6c98.enc",
+        "sha256": "fc5f641d4fd808dfd7856cfac4f4b95aac5a2b8073bba33707dc56503272fbeb",
+        "size": 11660577
+      },
+      {
+        "name": "backup_ea6b837d46c44398994c3abefe84c1ff.enc",
+        "sha256": "210cf36554a2d1e4a4e5184d19b72257dc8ae6d436c2cb801f3fc79b5cd1831c",
+        "size": 11834469
+      },
+      {
+        "name": "backup_2b3e34f8fab4439fa56eeaf4ceab75fd.enc",
+        "sha256": "8b7ec81e6079f0b55baf351304bcaa7bcced7a7ffd32af56c4547efd4ca7b8f1",
+        "size": 7489988
+      },
+      {
+        "name": "backup_764b72f1bbe3423e9888394a614557c8.enc",
+        "sha256": "a30f768ff69b04d37b3555d5b66da407680f95cbf548f0cf5f614513f151c93e",
+        "size": 7791112
+      },
+      {
+        "name": "backup_4522e11e3ac245e18dbea7f1bdcfc844.enc",
+        "sha256": "cfbb54c3adf266511e7e2fae203225d82800b49994c6dc825db4220d40c02955",
+        "size": 6909381
+      },
+      {
+        "name": "backup_c0fa8d95f800453dac0792806b66e874.enc",
+        "sha256": "ea046a94db159c685f8c9fed1f4f31cfce418fdc1a2eee23124a48d21ee818ae",
+        "size": 5499096
+      },
+      {
+        "name": "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+        "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83",
+        "size": 9412474
+      },
+      {
+        "name": "backup_7122448426154819a8523f1dffe2c50a.enc",
+        "sha256": "bec4991687a4d3f9142c171e219c5e8e92d8d1a087b1dc83529d07386e595996",
+        "size": 5717797
+      },
+      {
+        "name": "backup_ed4c9f87fdd94d1c86e55a241cde2e89.enc",
+        "sha256": "d7af9e2df771db0ca7c5374c98853eaa99c47188ee557a30a945f63590dfe783",
+        "size": 10826423
+      },
+      {
+        "name": "backup_cbf5789699a848558844295183b01c7d.enc",
+        "sha256": "867389d064ddda295dc845a2179603195c9298abfd24e366ffaf7b0d2bf8530f",
+        "size": 5605401
+      },
+      {
+        "name": "backup_77a6b1eeadb6423b9bf8ff7dfecc3571.enc",
+        "sha256": "6a421a34eeba6afafbe599cec76b3899587233ae3a79e8a6fc00073517fccbef",
+        "size": 7932549
+      },
+      {
+        "name": "backup_d5536ff39a294845927a5461b6d0476d.enc",
+        "sha256": "c4233fb2868d2ca60e472a6fdf94eefbed40985c6b6e1474e27c8ff4d03323ea",
+        "size": 9400525
+      },
+      {
+        "name": "backup_9b05145d58654af6a19793a15dbe8b92.enc",
+        "sha256": "5b50d624a0ff9a20dc6e31973fec9da7c9025aa79529a7b20b6368655db8c804",
+        "size": 10713848
+      },
+      {
+        "name": "backup_ab57bdf724a349cf8b397ac25ccaa84f.enc",
+        "sha256": "d5ecf60d0bd7d116278aaf919a5f8a17b2f0fd474df7a3823a6261101ac84253",
+        "size": 7742152
+      },
+      {
+        "name": "backup_603ecebe9fe243e585b5f9fc9c9222c4.enc",
+        "sha256": "045708605a7fcab4ef2eafc0f400e8d398e8f452efbea99052223e470ab2fe35",
+        "size": 10828184
+      },
+      {
+        "name": "backup_ee90dc5b13414005ab398ff2da06e644.enc",
+        "sha256": "1465cc24cc21a013b214a56e7d5b7a29f0326950676fb1dc4c5eaa70d0c0585a",
+        "size": 9323837
+      },
+      {
+        "name": "backup_892c667a5326430eae1a7d15cf051992.enc",
+        "sha256": "7f6e7e29fa01ba1e0961c4fea073266263f4f1ff2edf8a05eef701b37b4f7965",
+        "size": 11270053
+      },
+      {
+        "name": "backup_9daace93780f4ff8829e0c68d81b9b65.enc",
+        "sha256": "4e15f269609a2be30730e1d210e9ad34b23250bf12b554e483686c4658ed3eb8",
+        "size": 10711130
+      },
+      {
+        "name": "backup_c24a98a43fc448f4a72855e6a53e22b8.enc",
+        "sha256": "bc68d442021bd87a062be368f52840e06a5a4cee0fdf6d74788c7e13912aeb60",
+        "size": 10074988
+      },
+      {
+        "name": "backup_8fd24723caf041fd93f05477fb49f4ca.enc",
+        "sha256": "8da22660652e8c0739c071014e794d68a35cd77caecef7370caebada79de5a18",
+        "size": 5657323
+      },
+      {
+        "name": "backup_4f24caca50f54528acfb67d52357f248.enc",
+        "sha256": "1a8964f19df74cc355f7199329a49e98a5af2407805643813935ef185dbfcbf4",
+        "size": 5557421
+      },
+      {
+        "name": "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+        "sha256": "f95693b46c05adf3d36a42e4f1a66af20f2f510e6f76e7fb8007909dd56ac1e0",
+        "size": 9402363
+      }
+    ],
+    "deployment": {
+      "bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+      "directory": "/home/acc-control/jarvis-local-read-6c5853d-release/candidate",
+      "phase": "VERIFIED",
+      "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b"
+    },
+    "disk_free": 6726656000,
+    "journal_summary": [
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-first-experiment-recovery-apply.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-first-experiment-recovery-oom-rollback.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-gh-runner.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-operations-runner.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-operations.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-runtime-memory-fix-apply.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-runtime-memory-fix-build.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-telegram-inbox-control-apply.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-telegram-memory-containment.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-telegram-memory-fix-build-v2.service"
+      },
+      {
+        "categories": {
+          "error": 0,
+          "failed": 0,
+          "oom": 0,
+          "traceback": 0
+        },
+        "entries": 0,
+        "unit": "acc-telegram-planning-admission-apply.service"
+      }
+    ],
+    "latest_backup": "backup_4f234b509a154101b479e5ffda3a7e0a.enc",
+    "memory": {
+      "MemAvailable": "5461392 kB",
+      "MemTotal": "8025552 kB",
+      "SwapFree": "3939580 kB",
+      "SwapTotal": "4012540 kB"
+    },
+    "observed_at": "2026-12-08T03:06:12.801726+00:00",
+    "read_only": true,
+    "services": [
+      {
+        "id": "35f0594e2f55b9c2388f53a99198bd306cd1639f49dc2a588c8e6756bcd1812d",
+        "image": "sha256:a91cb41698df80075e5cd50f8ee3d2fd300c731429d72964f4a61e8b27206637",
+        "name": "api",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+        "running": true,
+        "started_at": "2026-12-07T16:02:59.934282509Z"
+      },
+      {
+        "id": "eb107c84514dd71179538379cc842183caeed8f83d5fbe73693c71a6bb7133fd",
+        "image": "sha256:a91cb41698df80075e5cd50f8ee3d2fd300c731429d72964f4a61e8b27206637",
+        "name": "telegram",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+        "running": true,
+        "started_at": "2026-12-07T16:02:59.722675829Z"
+      },
+      {
+        "id": "882c1604eecd2cbf4d1ec05c5ec8744942448067383a635a90b6334e55cd0b4b",
+        "image": "sha256:89592a6a7ab54eaa1dddf55d06655fe1444531d2152b9bd242d7dc5ed0b9af1b",
+        "name": "voice",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+        "running": true,
+        "started_at": "2026-12-07T16:03:00.221279643Z"
+      },
+      {
+        "id": "e5a5feb649c66e6ea13a03d8d059ea4c30a47da615af81ef671760fb73afc028",
+        "image": "sha256:392c708576858a9a583a1b937503a99df57ca5dae63890748f4d0f2fc848abc6",
+        "name": "db",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": false,
+        "restarts": 0,
+        "revision": null,
+        "running": true,
+        "started_at": "2026-10-27T11:11:21.809184753Z"
+      },
+      {
+        "id": "3282364b0b4dfea0bf04ddc619544635cdb2d89a9732981fcacfc6fdbc554d62",
+        "image": "sha256:e965140ddfcc015d5ad17b0d56f3d0195834a0bdcba3c490b253e45ce81138b0",
+        "name": "redis",
+        "oom": false,
+        "privileged": false,
+        "readonly_rootfs": true,
+        "restarts": 0,
+        "revision": null,
+        "running": true,
+        "started_at": "2026-12-07T16:02:58.49538318Z"
+      }
+    ],
+    "units": [
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-first-experiment-recovery-apply.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-first-experiment-recovery-oom-rollback.service"
+      },
+      {
+        "active": "inactive",
+        "load": "loaded",
+        "sub": "dead",
+        "unit": "acc-gh-runner.service"
+      },
+      {
+        "active": "inactive",
+        "load": "loaded",
+        "sub": "dead",
+        "unit": "acc-operations-runner.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-operations.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-runtime-memory-fix-apply.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-runtime-memory-fix-build.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-telegram-inbox-control-apply.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-telegram-memory-containment.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-telegram-memory-fix-build-v2.service"
+      },
+      {
+        "active": "failed",
+        "load": "loaded",
+        "sub": "failed",
+        "unit": "acc-telegram-planning-admission-apply.service"
+      }
+    ]
+  },
+  "database": {
+    "observed_at": "2026-12-08T03:06:18.666563+00:00",
+    "read_only": true,
+    "audit_verified": true,
+    "ledger_verified": true,
+    "control": {
+      "halted": false,
+      "recovery": false,
+      "epoch": 156,
+      "actual": 4,
+      "reserved": 0,
+      "uncertain": 0
+    },
+    "heartbeats": {
+      "telegram_service_heartbeat": {
+        "time": "2026-12-08T03:06:14.961998+00:00",
+        "state": null,
+        "poll_state": "ready",
+        "age_seconds": 3.7
+      },
+      "telegram_voice_worker_heartbeat": {
+        "time": "2026-12-08T03:05:57.635748+00:00",
+        "state": "IDLE",
+        "poll_state": null,
+        "age_seconds": 21.03
+      }
+    },
+    "attention": {
+      "version": 1,
+      "configured": true,
+      "enabled": false,
+      "timezone": "Europe/Moscow",
+      "quiet_end": "08:00",
+      "quiet_start": "23:00",
+      "report_times": [
+        "09:00"
+      ]
+    },
+    "personal_briefing_profile_events": 0
+  },
+  "limits": {
+    "archive_deletions": 0,
+    "apply_attempts": 0,
+    "service_restarts": 0,
+    "paid_calls": 0,
+    "google_calls": 0,
+    "briefing_activation": 0,
+    "telegram_test_sends": 0,
+    "merge": 0
+  },
+  "original_encrypted_package_capacity_snapshot_superseded": true,
+  "local_helper_failure": "Initial capacity helper lacked previous_revision; corrected metadata, no authorization expansion or server mutation.",
+  "new_four_file_approval_required": true
+}

@@ -1,0 +1,518 @@
+{
+  "schema": 1,
+  "pr": 152,
+  "core": {
+    "status": "INSTALLED_VERIFIED_TEXT_PASS_VOICE_PENDING",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+    "journals": "VERIFIED",
+    "observed_at": "2026-12-08T04:29:39.193252+00:00",
+    "text_acceptance": true,
+    "voice_acceptance_complete": false,
+    "voice_queries_observed": 0,
+    "normal_stop_resumed_by_owner_confirmation": true,
+    "resume_busy_heartbeat_conflict_proven": true,
+    "bounded_same_container_voice_pause_restored": true,
+    "primary_database_unchanged": true,
+    "all_other_34_archives_preserved": true,
+    "archive_count": 37,
+    "retention_count": 4,
+    "retention_freed_bytes": 38985819,
+    "backup_used": 488163539,
+    "backup_quota": 536870912,
+    "apply_attempts": 1,
+    "apply_exit": 1,
+    "stock_reconcile_attempts": 1,
+    "initial_apply_failure_cause_proven": false,
+    "paid_calls": 0,
+    "google_calls": 0,
+    "briefings_enabled": false,
+    "whole_stage3_complete": false
+  },
+  "owner_grant": {
+    "pr": 152,
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+    "approved_at": "2026-12-08T04:07:17+00:00",
+    "approved_until": "2026-12-08T05:07:17+00:00",
+    "owner_instruction": "Owner explicitly approves new hour for exactly four files in commit49f5697, exact PR152 and Telegram checks. No extra deletion, quota change, paid AI, Google writes, briefings or merge.",
+    "deployment_authorized": true,
+    "retention_authorized": false,
+    "paid_calls_authorized": false,
+    "calendar_writes_authorized": false,
+    "briefing_activation_authorized": false,
+    "telegram_tests_authorized": true,
+    "merge_authorized": false,
+    "remove_exact_files": [
+      {
+        "name": "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+        "size": 9402363,
+        "sha256": "f95693b46c05adf3d36a42e4f1a66af20f2f510e6f76e7fb8007909dd56ac1e0",
+        "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+        "created_at": "2026-12-03T05:33:14.194311+00:00",
+        "dump_sha256": "7a8434b47acee3b691141b40516c5e35050e58aa758dbbb3d87fc7e0d873119e"
+      },
+      {
+        "name": "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+        "size": 9412474,
+        "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83",
+        "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+        "created_at": "2026-12-03T05:48:49.129613+00:00",
+        "dump_sha256": "d44de7e33be1ac53234e334273d5107ad2c77fc74a16ad634072254ca06546a0"
+      },
+      {
+        "name": "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+        "size": 10076858,
+        "sha256": "57826af2088a11d6b63ebd7de04b947a83ee5be247aae3578f78d287f9a953c3",
+        "bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+        "created_at": "2026-12-04T10:29:10.737815+00:00",
+        "dump_sha256": "ec4545c3054c45ac6eb7812da1d1d1eec398b7c2468fc9b6f20be34e3f10ba7e"
+      },
+      {
+        "name": "backup_cc75220769e7448cb481938556fe87da.enc",
+        "size": 10094124,
+        "sha256": "b876c0f525ae841cc33237d5b576c284648c8078cf452f755a14c84c2728a880",
+        "bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+        "created_at": "2026-12-04T10:45:17.527417+00:00",
+        "dump_sha256": "300c853d869c1654bb27ed6b2167882ca1ba221ad9b2fc96723893e48cff8a21"
+      }
+    ],
+    "previous_revision": "6c5853d666fabb6a1f28480ae6ae90fef012fb6b",
+    "previous_bundle": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+    "backup_quota": 536870912,
+    "quota_activation_authorized": false,
+    "images": {
+      "app": "sha256:e3a58446f217e843b0e060d2db5d0831ae2f1114915afa5acce08f4639e6fd76",
+      "speech": "sha256:b3d91a94d35fae5a73f25feec0ae019e09b4199f96e37d1e1a658447c82466fe"
+    },
+    "package_sha256": "c9b42feda2b08cb657a9e013026fdbe239f18a78562c4e953bf77a79f57a7a93"
+  },
+  "ci": {
+    "id": 47874987923,
+    "number": 273,
+    "status": "completed",
+    "conclusion": "success",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "merge_ref": "f26dc2e81540742e22e9c18c8015b62abc133f82",
+    "main_passed": 3739,
+    "skipped": 1,
+    "warnings": 1,
+    "infra_passed": 1014,
+    "speech_passed": 44,
+    "overlapping_counts_not_added": true
+  },
+  "deployment": {
+    "bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "directory": "/home/acc-control/jarvis-send-diagnostics-d9901b9-release/candidate",
+    "phase": "VERIFIED",
+    "revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83"
+  },
+  "activation": {
+    "phase": "VERIFIED",
+    "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+    "previous": "b556deb7064104b517694aeb1c80b36af2251ee22860bf168884f56caba571fa",
+    "target": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2"
+  },
+  "services": [
+    {
+      "id": "da4000445515407bc2d88d159463c0bbc44647abc64cdca467c3698676cce14a",
+      "image": "sha256:e3a58446f217e843b0e060d2db5d0831ae2f1114915afa5acce08f4639e6fd76",
+      "name": "api",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+      "running": true,
+      "started_at": "2026-12-08T04:13:23.125358974Z"
+    },
+    {
+      "id": "b47008f6de9fcf7fffdf919daa5d9c79b8479df5423002a23e5ef89bce114e06",
+      "image": "sha256:e3a58446f217e843b0e060d2db5d0831ae2f1114915afa5acce08f4639e6fd76",
+      "name": "telegram",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+      "running": true,
+      "started_at": "2026-12-08T04:13:23.495532351Z"
+    },
+    {
+      "id": "a38ea4f1974cae4ba339b8b5f2356c0ae43426a7e4edfcdb58c9367eab6997b8",
+      "image": "sha256:b3d91a94d35fae5a73f25feec0ae019e09b4199f96e37d1e1a658447c82466fe",
+      "name": "voice",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+      "running": true,
+      "started_at": "2026-12-08T04:26:05.693060798Z"
+    },
+    {
+      "id": "e5a5feb649c66e6ea13a03d8d059ea4c30a47da615af81ef671760fb73afc028",
+      "image": "sha256:392c708576858a9a583a1b937503a99df57ca5dae63890748f4d0f2fc848abc6",
+      "name": "db",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": false,
+      "restarts": 0,
+      "revision": null,
+      "running": true,
+      "started_at": "2026-10-27T11:11:21.809184753Z"
+    },
+    {
+      "id": "f7cca327ebe655871d7467561fad83a33f7fb1229ee128948c807a2e3464a357",
+      "image": "sha256:e965140ddfcc015d5ad17b0d56f3d0195834a0bdcba3c490b253e45ce81138b0",
+      "name": "redis",
+      "oom": false,
+      "privileged": false,
+      "readonly_rootfs": true,
+      "restarts": 0,
+      "revision": null,
+      "running": true,
+      "started_at": "2026-12-08T04:13:21.90445868Z"
+    }
+  ],
+  "installed_module_pins": {
+    "latency": "20e52d1329beeb04f855055cfffc9c6f2bcdbe31c3c9c6f83633f1851efbda75",
+    "personal_deadlines": "10506d418216393505da804033c4c8d70ed42d33969d8742a630b3877373eee3",
+    "store": "dc2716c9e49db9d6a84d08d8cea7172c58e26641c6027b014567661518ffa1b1",
+    "telegram_agenda": "3ad719858e217675f277bc7c48170583069f4591c1933ddefbe8d37671aef311",
+    "telegram_bridge": "cc4ebfaa1c3642ff8d6bdbf9dbd95ba5f3f3f0254b8fa677c878b07402b804e9",
+    "telegram_local_reads": "1e373ae1079c877c0769cddfb829a10238ee7d4df86be41e03f9591417069c5a",
+    "telegram_send_failure": "012d89430268d096bf3c9f09eeb3b3ba483414cc790bfd247fc749f1a83ead06",
+    "telegram_transport": "df0c6bfc501dcc4619ba5dad3319922f25b67ef16f7a014d565f9eab46e2aafe",
+    "telegram_voice_requests": "5df9841e9d890448bd034b333adae86f154d66a0e2fd9ef8f43af4b1a7a75826",
+    "telegram_voice_transcripts": "c83bcd17ee04e94402df8028b697373b6e180a099e65733cdaabac4033a083cd",
+    "voice_read_queries": "b1010bdccab7fd4d73cefa1f4817ce63cfab27a7226ef39ebbadc17d95d11738",
+    "voice_worker": "5fe6f44e27cf3b19d4e329064d4288ecb8f1bfb164688ca2f7915856fadd334d",
+    "telegram_service": "b9ee19721dc02ae1463ef78092f4b875ceb8a5f9b385afe324568124db441a9c"
+  },
+  "runtime_policy_verified": true,
+  "developer_services_stopped": true,
+  "primary_database_unchanged": true,
+  "retention": {
+    "phase": "VERIFIED",
+    "deleted": [
+      "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+      "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+      "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+      "backup_cc75220769e7448cb481938556fe87da.enc"
+    ],
+    "files": [
+      {
+        "name": "backup_8ee2369a78d6416abb092a9a04d455b8.enc",
+        "size": 9402363,
+        "sha256": "f95693b46c05adf3d36a42e4f1a66af20f2f510e6f76e7fb8007909dd56ac1e0",
+        "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+        "created_at": "2026-12-03T05:33:14.194311+00:00",
+        "dump_sha256": "7a8434b47acee3b691141b40516c5e35050e58aa758dbbb3d87fc7e0d873119e"
+      },
+      {
+        "name": "backup_23b0cd0d3fc446c4a8538b6ac6163157.enc",
+        "size": 9412474,
+        "sha256": "efcdc2811b2bda1a4086678327395a75e5b1be805fc04ac4c8b1a3c31593df83",
+        "bundle": "c33fde27c5e5848b53112cd74bf8f7069c5bbdb9c1e852a7c9d73b52a996160f",
+        "created_at": "2026-12-03T05:48:49.129613+00:00",
+        "dump_sha256": "d44de7e33be1ac53234e334273d5107ad2c77fc74a16ad634072254ca06546a0"
+      },
+      {
+        "name": "backup_7d25958d80024eb08d816b0df2cc5a82.enc",
+        "size": 10076858,
+        "sha256": "57826af2088a11d6b63ebd7de04b947a83ee5be247aae3578f78d287f9a953c3",
+        "bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+        "created_at": "2026-12-04T10:29:10.737815+00:00",
+        "dump_sha256": "ec4545c3054c45ac6eb7812da1d1d1eec398b7c2468fc9b6f20be34e3f10ba7e"
+      },
+      {
+        "name": "backup_cc75220769e7448cb481938556fe87da.enc",
+        "size": 10094124,
+        "sha256": "b876c0f525ae841cc33237d5b576c284648c8078cf452f755a14c84c2728a880",
+        "bundle": "039d691d9c403ebab4c5c0e9d59800dd52617617d7310bd0b5153194172c5ede",
+        "created_at": "2026-12-04T10:45:17.527417+00:00",
+        "dump_sha256": "300c853d869c1654bb27ed6b2167882ca1ba221ad9b2fc96723893e48cff8a21"
+      }
+    ],
+    "freed_bytes": 38985819,
+    "other_34_archives_preserved": true,
+    "latest_preserved_during_retention": true,
+    "actual_retention_journals": 1,
+    "initial_guard_failure_before_intent": true
+  },
+  "archives": {
+    "count": 37,
+    "inventory_digest": "f828bb945394914c7e1eb55ab4f2d0f4ebd37af80fa8b548b5e750b05fb2bca3",
+    "used": 488163539,
+    "quota": 536870912,
+    "free": 48707373,
+    "latest": "backup_24c48e554cf24e75bf938e7f85c41b22.enc"
+  },
+  "backups": {
+    "pre": {
+      "phase": "pre",
+      "file": "backup_3bb374af66eb429581e99fc5827bbd8d.enc",
+      "sha256": "2b4271dc496638982787d8643d042fcf113c4b5a1f932482279614468bba4425",
+      "bytes": 12090534,
+      "independent_pc_decrypt_verified": true,
+      "full_isolated_restore": true,
+      "plaintext_written": false
+    },
+    "post": {
+      "phase": "post",
+      "file": "backup_24c48e554cf24e75bf938e7f85c41b22.enc",
+      "sha256": "ec973d85dbdb24d58f9a91d1d4d4ec805ae8a7e9ac9a0bdb07142e2fea90287f",
+      "bytes": 12093007,
+      "independent_pc_decrypt_verified": true,
+      "full_isolated_restore": true,
+      "plaintext_written": false
+    }
+  },
+  "prepared_package": {
+    "status": "PREPARED_NOT_INSTALLED",
+    "file": "/home/acc-control/jarvis-send-diagnostics-d9901b9-release/prepared-package.enc",
+    "bytes": 3183111,
+    "sha256": "c9b42feda2b08cb657a9e013026fdbe239f18a78562c4e953bf77a79f57a7a93",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+    "proposed_backup_quota": 536870912,
+    "quota_activated": false,
+    "preserve_all_remaining_archives": true,
+    "prior_exact_retention_count": 4,
+    "contains_db_dump": false,
+    "contains_model_or_image_payloads": false,
+    "installed": false
+  },
+  "prepared_pc_verification": {
+    "status": "ENCRYPTED_PREPARED_PACKAGE_PC_VERIFIED",
+    "bytes": 3183111,
+    "sha256": "c9b42feda2b08cb657a9e013026fdbe239f18a78562c4e953bf77a79f57a7a93",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "preparation_digest": "a351daf53cc95d9b1015eb2263bbbb93383bf7a7aff3191e41592434dccc3085",
+    "source_bundle_and_prepared_files_verified": true,
+    "existing_voice_profile_preserved": true,
+    "calendar_key_fingerprints_verified": true,
+    "calendar_profiles_and_keys_preserved": true,
+    "primary_modified": false,
+    "plaintext_key_or_dump_written": false,
+    "installed": false,
+    "prepared_candidate_verified": true,
+    "deployment_authorized": false
+  },
+  "installed_capsule": {
+    "file": "/home/acc-control/jarvis-send-diagnostics-d9901b9-release/installed-checkpoint-recovery.enc",
+    "bytes": 3191915,
+    "sha256": "09fdb63384fe587f77b117c1ab16168b07aafb056a2650ad5378973f0b633b53",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "journals": "VERIFIED",
+    "contains_db_dump": false,
+    "contains_model_or_image_payloads": false,
+    "contains_protected_credentials": true,
+    "voice_acceptance_complete": false,
+    "text_acceptance_passed": true,
+    "acceptance_status": "INSTALLED_VERIFIED_TEXT_PASS_VOICE_PENDING"
+  },
+  "installed_pc_verification": {
+    "status": "PC_INSTALLED_CHECKPOINT_INDEPENDENTLY_VERIFIED",
+    "bytes": 3191915,
+    "sha256": "09fdb63384fe587f77b117c1ab16168b07aafb056a2650ad5378973f0b633b53",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "journals": "VERIFIED",
+    "source_preparation_all_file_pins_verified": true,
+    "same_voice_calendar_profiles_and_keys": true,
+    "active_telegram_binding_matches_prepared": true,
+    "plaintext_keys_or_dump_written": false,
+    "text_acceptance_passed": true,
+    "voice_acceptance_complete": false,
+    "acceptance_status": "INSTALLED_VERIFIED_TEXT_PASS_VOICE_PENDING"
+  },
+  "apply": {
+    "apply_attempts": 1,
+    "exit_code": 1,
+    "exact_target_observed": true,
+    "initial_cause_proven": false,
+    "stock_reconcile_attempts": 1,
+    "manual_journal_edits": false
+  },
+  "reconciliation": {
+    "status": "PLANNING_ACTIVATION_RECONCILED",
+    "candidate_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+    "runtime_changed": false,
+    "binding_changed": false,
+    "task_admission_resumed": false,
+    "paid_calls": 0
+  },
+  "resume_diagnosis": {
+    "read_only": true,
+    "cards": [
+      {
+        "update": "131179662",
+        "card_issued_at": "2026-12-08T04:19:37.514300+00:00",
+        "expires_at": "2026-12-08T04:21:32.378313+00:00",
+        "decision_at": "2026-12-08T04:20:15.540736+00:00",
+        "decision_before_expiry": true,
+        "barriers": [
+          {
+            "sequence": 195408,
+            "kind": "telegram_voice_worker_heartbeat",
+            "state": "BUSY",
+            "time": "2026-12-08T04:19:39.959600+00:00",
+            "revision_matches": true,
+            "keys": [
+              "actor",
+              "kind",
+              "model_fingerprint",
+              "paid_api",
+              "profile",
+              "profile_digest",
+              "revision",
+              "state",
+              "task_id",
+              "time"
+            ]
+          }
+        ]
+      },
+      {
+        "update": "131179665",
+        "card_issued_at": "2026-12-08T04:21:22.184955+00:00",
+        "expires_at": "2026-12-08T04:23:17.405513+00:00",
+        "decision_at": "2026-12-08T04:21:57.534284+00:00",
+        "decision_before_expiry": true,
+        "barriers": [
+          {
+            "sequence": 195431,
+            "kind": "telegram_voice_worker_heartbeat",
+            "state": "BUSY",
+            "time": "2026-12-08T04:21:24.613302+00:00",
+            "revision_matches": true,
+            "keys": [
+              "actor",
+              "kind",
+              "model_fingerprint",
+              "paid_api",
+              "profile",
+              "profile_digest",
+              "revision",
+              "state",
+              "task_id",
+              "time"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "bounded_voice_pause": {
+    "automatic_restart_after_seconds": 120,
+    "began_at": "2026-12-08T04:24:04.811062+00:00",
+    "container_id": "a38ea4f1974cae4ba339b8b5f2356c0ae43426a7e4edfcdb58c9367eab6997b8",
+    "finished_at": "2026-12-08T04:26:05.894534+00:00",
+    "image": "sha256:b3d91a94d35fae5a73f25feec0ae019e09b4199f96e37d1e1a658447c82466fe",
+    "new_started_at": "2026-12-08T04:26:05.693060798Z",
+    "old_started_at": "2026-12-08T04:13:23.31766824Z",
+    "phase": "RESTORED"
+  },
+  "text_acceptance": {
+    "status": "TEXT_ACCEPTANCE_PASS",
+    "source_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+    "questions": [
+      {
+        "intake_to_sent_seconds": 21.198,
+        "kind": "capture",
+        "no_save_keyboard": true,
+        "number": "131179663",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "public_text_question": true,
+        "reply_matches_independent_current_records": true,
+        "reply_sha256": "7f411124bd17c72ec786184f00d192da0d138eb8c3966ca6b9839046273948d7",
+        "reply_state": "SENT",
+        "tomorrow_header_matches": true
+      },
+      {
+        "intake_to_sent_seconds": 9.548,
+        "kind": "capture",
+        "no_save_keyboard": true,
+        "number": "131179668",
+        "period": null,
+        "plan_proposed": false,
+        "plan_reply_hash": null,
+        "planning": false,
+        "public_text_question": true,
+        "reply_matches_independent_current_records": true,
+        "reply_sha256": "7f411124bd17c72ec786184f00d192da0d138eb8c3966ca6b9839046273948d7",
+        "reply_state": "SENT",
+        "tomorrow_header_matches": true
+      }
+    ],
+    "personal_data_unchanged": true,
+    "tomorrow_header_matches": true,
+    "ui_second_reply_observed_upper_bound_seconds": 26.769,
+    "fresh_direct_voice_acceptance_complete": false
+  },
+  "acceptance": {
+    "observed_at": "2026-12-08T04:28:49.841059+00:00",
+    "personal_records_and_existing_uncertain_unchanged": true,
+    "counts_delta": {
+      "active": 0,
+      "blocked": 0,
+      "deferred": 0,
+      "delegated": 0,
+      "waiting": 0
+    },
+    "control": {
+      "actual": 4,
+      "epoch": 159,
+      "halted": false,
+      "recovery": false,
+      "reserved": 0,
+      "uncertain": 0
+    },
+    "event_counts": {
+      "google_calendar_sync_completed": 0,
+      "google_calendar_sync_prepared": 0,
+      "google_calendar_sync_rejected": 0,
+      "google_calendar_sync_unknown": 0,
+      "owner_google_calendar_binding_changed": 0,
+      "owner_personal_briefings_changed": 0,
+      "personal_inbox_record_created": 0,
+      "personal_inbox_reminder_queued": 0,
+      "telegram_google_agenda_read": 0,
+      "telegram_voice_read_query_completed": 0,
+      "telegram_voice_read_query_queued": 0
+    },
+    "voice_queries": 0,
+    "fresh_voice_requested": true
+  },
+  "limits": {
+    "paid_calls": 0,
+    "google_calls": 0,
+    "briefing_activation": 0,
+    "extra_archive_deletions": 0,
+    "quota_changes": 0,
+    "merge": 0,
+    "manual_journal_edits": 0,
+    "voice_delivery_fix_proven": false,
+    "whole_stage3_complete": false
+  },
+  "retained_failures": [
+    "Initial operator helper incorrectly transferred quota constant; assertion before retention INTENT stopped it. Corrected exact 512MiB constant; guards preserved.",
+    "Local stage_install needed downloaded capacity-forecast metadata; no apply at that failure.",
+    "Single apply exited1 with exact target running; one strict stock reconcile completed both journals; initial cause unproven.",
+    "Early database probe during declared voice pause failed because voice container was stopped; same probe passed after automatic restoration.",
+    "Initial installed capsule lacked install-owner-grant input; failure before sealing; added actual grant then independent PC verification passed."
+  ],
+  "next_actions": [
+    "Fresh owner voice sample and full SENT/delivery verification within a valid grant.",
+    "Bounded local fix for BUSY heartbeat invalidating normal-resume card; preserve actual processing/security barriers; any new deployment needs exact approval."
+  ]
+}
