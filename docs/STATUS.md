@@ -1,5 +1,14 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+9 декабря — **JARVIS ЗАКРЫТ. Все23 согласованных VPS пути удалены.**
+Освобождено23453966336B; project services/sockets отсутствуют. Acc-exec удалён,
+acc-control/acc-gh-runner заблокированы/nologin без homes/linger: их числовые UID
+совпадают с чужими контейнерами, force/kill не применялись. Все181 rootful containers
+сохранены, пять работают. Шесть encrypted files/Git bundle/key повторно проверены.
+Следующие уже разрешённые финальные шаги — GitHub archive и удаление двух exact
+PC каталогов; результаты будут в protected recovery folder, не продолжать разработку.
+[Сервер очищен; точные проверки и границы](handoff/PROJECT_SERVER_REMOVED_2026-12-09.md).
+
 9 декабря — **ВЛАДЕЛЕЦ ЗАКРЫЛ ПРОЕКТ. Разработку и выпуск PR153 НЕ продолжать.**
 Jarvis Telegram/API/voice/PostgreSQL/Redis остановлены, его user Docker inactive/disabled.
 Служебные watchers/runner/timer/mount не работают; старые failed состояния не подменялись.
