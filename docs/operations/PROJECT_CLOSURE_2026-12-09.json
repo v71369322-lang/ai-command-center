@@ -1,0 +1,448 @@
+{
+  "schema": 1,
+  "status": "JARVIS_STOPPED_BACKUP_VERIFIED_IRREVERSIBLE_CLEANUP_PENDING_OWNER_CONFIRMATION",
+  "observed_at": "2026-12-09T11:31:50.138312+00:00",
+  "owner_decision": "Close project completely; do not continue development or install PR153.",
+  "scope": {
+    "task": "close-jarvis",
+    "approved_at": "2026-12-09T11:01:03+00:00",
+    "approved_until": "2026-12-09T12:01:03+00:00",
+    "owner_instruction": "Close Jarvis project completely; clean server and PC. Inventory, backup and reversible shutdown authorized. Irreversible deletion requires exact inventory, recovery package and confirmation under AGENTS.",
+    "backup": true,
+    "reversible_shutdown": true,
+    "irreversible_deletion": false,
+    "paid_calls": false,
+    "google_writes": false,
+    "read_only_reconciliation_authorized": true
+  },
+  "installed_revision": "d9901b93943b362ac3f4a3c1e353407c1a56de83",
+  "installed_bundle": "e554a0252f746f34ab7050509a763db42f0824461386fde62e47d0fec1527bd2",
+  "git_head_before": "216fb4affc3dc6c293b2b86fc78120284ce1143a",
+  "main": "f5ff8b2757b1b759b08a173fdac9d3e51f84d227",
+  "branch": "codex/project-closure",
+  "foreign_changes": false,
+  "shutdown": {
+    "jarvis_user_docker_active": "inactive",
+    "jarvis_user_docker_enabled": "disabled",
+    "other_rootful_containers_unchanged": true,
+    "rootful_container_count": 181,
+    "other_running_count": 5,
+    "memory_after": {
+      "MemTotal": "8025552 kB",
+      "MemAvailable": "6408780 kB"
+    },
+    "data_deleted": false,
+    "shared_rootful_docker_not_stopped": true
+  },
+  "project_units": {
+    "project_units_after": [
+      {
+        "MainPID": "0",
+        "Id": "acc-gh-runner.service",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "UnitFileState": "static"
+      },
+      {
+        "MainPID": "0",
+        "Id": "acc-operations-runner.service",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "UnitFileState": "disabled"
+      },
+      {
+        "MainPID": "0",
+        "Id": "acc-operations.service",
+        "ActiveState": "failed",
+        "SubState": "failed",
+        "UnitFileState": "static"
+      },
+      {
+        "Id": "acc-operations.timer",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "UnitFileState": "disabled"
+      },
+      {
+        "Id": "acc-password-prepare-fixed.path",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "UnitFileState": "static"
+      },
+      {
+        "MainPID": "0",
+        "Id": "acc-password-prepare-fixed.service",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "UnitFileState": "static"
+      },
+      {
+        "Id": "acc-prepare-fixed.path",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "UnitFileState": "static"
+      },
+      {
+        "MainPID": "0",
+        "Id": "acc-prepare-fixed.service",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "UnitFileState": "static"
+      },
+      {
+        "Id": "acc-telegram-prepare-fixed.path",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "UnitFileState": "static"
+      },
+      {
+        "MainPID": "0",
+        "Id": "acc-telegram-prepare-fixed.service",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "UnitFileState": "static"
+      },
+      {
+        "Id": "var-lib-acc\\x2doperations-inbox.mount",
+        "ActiveState": "inactive",
+        "SubState": "dead",
+        "UnitFileState": "disabled"
+      }
+    ],
+    "all_project_units_nonrunning": true,
+    "historical_failed_units_not_reset_or_reported_as_inactive": true,
+    "user_docker_remains_disabled": true,
+    "project_data_deleted": false,
+    "purpose": "Owner closed Jarvis; do not resume development or redeploy without explicit new owner decision."
+  },
+  "local_autostart": {
+    "ScheduledTasks": [],
+    "Services": []
+  },
+  "local_automations": {
+    "local_automation_files_checked": 0,
+    "project_matches": []
+  },
+  "initial_memory": {
+    "MemAvailable": "5437540 kB",
+    "MemTotal": "8025552 kB",
+    "SwapFree": "3940604 kB",
+    "SwapTotal": "4012540 kB"
+  },
+  "server_home_physical_bytes": 23446777856,
+  "backup_parts": [
+    {
+      "file": "live-images-v2.tar.gz.enc",
+      "bytes": 414003845,
+      "sha256": "e9b2deb7169c398c8315c4e004dd8a76b710840e1af39b819b9a5d939084955c",
+      "plain_sha256": "afb8841921220af917684818a6b24bbec2afb54c62801783420e6cdead4ee72a",
+      "plain_bytes": 414003801,
+      "verified": true,
+      "members": 76,
+      "files": 74,
+      "file_bytes": 1132217724,
+      "verified_at": "2026-12-09T11:17:44.067979+00:00"
+    },
+    {
+      "file": "stopped-volumes.tar.gz.enc",
+      "bytes": 27196876,
+      "sha256": "c3ff27d27f015e3de27ed9a89dadf1050fb52590230cc2bc82c27d78d27c0356",
+      "plain_sha256": "edd16831dd9947f3c82a60f52863457a46a82d888bc761331f1ef30693625b2f",
+      "plain_bytes": 27196832,
+      "verified": true,
+      "members": 1356,
+      "files": 1328,
+      "file_bytes": 201602525,
+      "verified_at": "2026-12-09T11:11:17.717382+00:00"
+    },
+    {
+      "file": "server-state.tar.gz.enc",
+      "bytes": 1879074166,
+      "sha256": "ace009f5de2c3dd3b35f66dc8209435f53038f4841d2890a98819251ec8caaaa",
+      "plain_sha256": "a42959c4f32f4b81a59f5a95e984c971b4eb30f9a06142d0ad3e2871be225315",
+      "plain_bytes": 1879074122,
+      "verified": true,
+      "members": 61839,
+      "files": 54537,
+      "file_bytes": 2822505537,
+      "verified_at": "2026-12-09T11:30:26.642949+00:00"
+    },
+    {
+      "file": "access-configuration.tar.gz.enc",
+      "bytes": 2850,
+      "sha256": "e1f6eb836380aef430cc59c6321114eb314b238d79d62ef26c7034c0aed772aa",
+      "plain_sha256": "e607ca794d3cb1483257d405c662024f9399d54aeb2d8998a6d5daabb3824a5d",
+      "plain_bytes": 2806,
+      "verified": true,
+      "members": 12,
+      "files": 12,
+      "file_bytes": 7415,
+      "verified_at": "2026-12-09T11:15:55.620928+00:00"
+    },
+    {
+      "file": "computer-state.tar.gz.enc",
+      "bytes": 3318618287,
+      "sha256": "d61382822256bab0265bb0d8985a34b7cf66cb11e675394b4136e40c2f0b3ce0",
+      "plain_sha256": "606854fe1dfec7f25dd872bb4ba3266ecf8ea56575a9caf8a3746b5bed70243b",
+      "plain_bytes": 3318618243,
+      "verified": true,
+      "members": 20211,
+      "files": 18176,
+      "file_bytes": 4098848421,
+      "verified_at": "2026-12-09T11:22:27.592974+00:00"
+    }
+  ],
+  "database_backup": {
+    "file": "fresh-database.enc",
+    "bytes": 12731334,
+    "sha256": "73566043bde2093b8fbbcafcd66811936a80edd7d978da087a65913214565971",
+    "independent_decrypt_header_dump_verified": true,
+    "plaintext_key_or_dump_written": false
+  },
+  "database_restore": {
+    "audit_anchor_verified": true,
+    "offsite_verified": false,
+    "primary_modified": false,
+    "restore": "VERIFIED_DISPOSABLE",
+    "rpo_rto_proven": false
+  },
+  "recovery_directory": "D:\\ClosedProjects\\Jarvis-20261209",
+  "recovery_key_logged_or_committed": false,
+  "protected_acl": "owner_and_SYSTEM_only_inheritance_disabled",
+  "delete_plan": {
+    "server_paths": [
+      "/etc/acc-operations",
+      "/etc/systemd/system/acc-gh-runner.service",
+      "/etc/systemd/system/acc-operations-runner.service",
+      "/etc/systemd/system/acc-operations.service",
+      "/etc/systemd/system/acc-operations.timer",
+      "/etc/systemd/system/acc-password-prepare-fixed.path",
+      "/etc/systemd/system/acc-password-prepare-fixed.service",
+      "/etc/systemd/system/acc-prepare-fixed.path",
+      "/etc/systemd/system/acc-prepare-fixed.service",
+      "/etc/systemd/system/acc-telegram-prepare-fixed.path",
+      "/etc/systemd/system/acc-telegram-prepare-fixed.service",
+      "/etc/systemd/system/var-lib-acc\\x2doperations-inbox.mount",
+      "/home/acc-control",
+      "/home/acc-exec",
+      "/usr/local/lib/acc-operations",
+      "/var/lib/acc-gh-runner",
+      "/var/lib/acc-operations",
+      "/var/lib/acc-password-prepare-receipt",
+      "/var/lib/acc-password-source-handoff",
+      "/var/lib/acc-prepare-receipt",
+      "/var/lib/acc-source-handoff",
+      "/var/lib/acc-telegram-prepare-receipt",
+      "/var/lib/acc-telegram-source-handoff"
+    ],
+    "rootless_containers": [
+      {
+        "id": "b47008f6de9fcf7fffdf919daa5d9c79b8479df5423002a23e5ef89bce114e06",
+        "name": "/acc-f23-telegram-1",
+        "image": "sha256:e3a58446f217e843b0e060d2db5d0831ae2f1114915afa5acce08f4639e6fd76"
+      },
+      {
+        "id": "a38ea4f1974cae4ba339b8b5f2356c0ae43426a7e4edfcdb58c9367eab6997b8",
+        "name": "/acc-f23-voice-1",
+        "image": "sha256:b3d91a94d35fae5a73f25feec0ae019e09b4199f96e37d1e1a658447c82466fe"
+      },
+      {
+        "id": "da4000445515407bc2d88d159463c0bbc44647abc64cdca467c3698676cce14a",
+        "name": "/acc-f23-api-1",
+        "image": "sha256:e3a58446f217e843b0e060d2db5d0831ae2f1114915afa5acce08f4639e6fd76"
+      },
+      {
+        "id": "f7cca327ebe655871d7467561fad83a33f7fb1229ee128948c807a2e3464a357",
+        "name": "/acc-f23-redis-1",
+        "image": "sha256:e965140ddfcc015d5ad17b0d56f3d0195834a0bdcba3c490b253e45ce81138b0"
+      },
+      {
+        "id": "50ec823bc7245c2759870b99793091188885f90a38768465d7df095478907473",
+        "name": "/acc-gigaam-1e5dd99-smoke-v2",
+        "image": "sha256:5eb57af5414cbef9e20dac950ff18051480d84893530b4f0bc6ca4ff85498475"
+      },
+      {
+        "id": "8a5f58b1a9045ef4857066d48438f95d71bba25a9a092a2ba5ebd24838b848c3",
+        "name": "/acc-gigaam-1e5dd99-smoke",
+        "image": "sha256:5eb57af5414cbef9e20dac950ff18051480d84893530b4f0bc6ca4ff85498475"
+      },
+      {
+        "id": "d5cc352333c4afc32164710484b4127f79a3dda98b8a597193164cec658a0188",
+        "name": "/acc-f23-worker-1",
+        "image": "sha256:3282a3b262d0ca39442d1854619674b823de0645be9e3f340940a82bdd95276b"
+      },
+      {
+        "id": "8d7764c0ab2f6533df18a834a5b15d3d90e73e3250b75b7b221bb1efeeefcf00",
+        "name": "/acc-f23-runtime-broker-1",
+        "image": "sha256:260e9e8afc97665472c9209153574e12355536c86b57d0093b11733401f15c13"
+      },
+      {
+        "id": "33070ded25dc8182ef7b13714dae9d206725ca94bd01cc36e583b557fcee7b60",
+        "name": "/acc-f23-watchdog-1",
+        "image": "sha256:260e9e8afc97665472c9209153574e12355536c86b57d0093b11733401f15c13"
+      },
+      {
+        "id": "e5a5feb649c66e6ea13a03d8d059ea4c30a47da615af81ef671760fb73afc028",
+        "name": "/acc-f23-db-1",
+        "image": "sha256:392c708576858a9a583a1b937503a99df57ca5dae63890748f4d0f2fc848abc6"
+      }
+    ],
+    "rootless_images": [
+      "sha256:0555cd99cba47455f0b27d079834e05477d6bfa0567743e13785df64c9fb798b",
+      "sha256:07493f3824b0189e1f0a54ec8f46c04c681ea1ff19168100315059d773948d10",
+      "sha256:077fd2a0eeab81af565f719a13e1ba5c672fef15b63f656b65387ae26f624e14",
+      "sha256:0d53cf49ad9012bc5b3024d91a295fd516720a8d9c7b7c95a39cc2fc4d768d98",
+      "sha256:127dd11924fe782e3f1bf00e6e28ef7e22eb0890f6cb2c6796ffaa9c30a61af5",
+      "sha256:158555f6415429f6b8894db57a77500393f9e31f0f0252a86cce6dc078a96a74",
+      "sha256:15ec4e4282feaab96c91908366798374ba33438745374ec36377503c7560c138",
+      "sha256:1b9f8cae615ed3d32e61303b7775cb0845b85ed6933b723f45a3c90b860bc9cb",
+      "sha256:211ca8d0ee25f6899b17a47c106928723e4056e3ef81b894941f5be323265d87",
+      "sha256:21f173823aad74b529a8a6397c30337eb5458ca92d3ecebde7aa772ac76d0065",
+      "sha256:234768adb02e56ccc851ae44b96ffdc2877ee582e8b552d39752fee11e6cc4bf",
+      "sha256:260e9e8afc97665472c9209153574e12355536c86b57d0093b11733401f15c13",
+      "sha256:2800eaac9ece2c4607ff902de6aa1a81c8cd602e02bba2257c358dedc24452c0",
+      "sha256:286741e7b8beb2e68f7c4f61295cb5fe4fbe7e886ddfcfc8f6817f23bb8cba5b",
+      "sha256:28b40acfb33499b9fbb03f5a7658980951d21fbcef75240c0bd95183320cb18b",
+      "sha256:28ba95e1b8c6495e312ac12ef5baa89fd9f204c71280f291a5f83e6ea7e89422",
+      "sha256:2910af8b9f9ae8afdd59cbbc440a4b24f850102c8e3c3ad39d49e660bb0dcc0b",
+      "sha256:2b3343a6f483e7792f0253332bf559663284dbd0120ed861fb643612da05bc20",
+      "sha256:2b6af090b9bffc5c28a25e1195fe48092513ae10f67299042135789c719e901e",
+      "sha256:2c718811795e4c08bbb5caba3b04623dfc77e1653dced4e18b95f91a6385bbe5",
+      "sha256:2fb290b1b43035f6a1e78dd28b32b3b5289e8023c9b9ffd3f98535667b1d5baa",
+      "sha256:309713b73ca481eabe0b18e41d5c0fb476b5041306600be5269311b3e7da6332",
+      "sha256:3282a3b262d0ca39442d1854619674b823de0645be9e3f340940a82bdd95276b",
+      "sha256:37178581851d22886c5d3e396a0e61b71124df125fd954529903c64186a34581",
+      "sha256:391c82c1a28b6fa7ca14a9a5d0278b8a3f3c8d50997821afb964a86f2025e414",
+      "sha256:48fa507c3b7bfa9ca0f0f21b062ff6be0e132ae4ed6e633b588c85e22a6d7aba",
+      "sha256:49479c83e778aa3ef961d429a25d07a59b8f93ec6cbc9c0661267d72ccb6c926",
+      "sha256:4ad9c70b85a35b4825c0502bd446b5c9a12dd42e7dde1828861cd5b6a1b5e0fe",
+      "sha256:539dd50950209be303aad8f1c1a1b7188ff1dacf2263fd26311cabf48eec31ed",
+      "sha256:56ff44c671b7c90ddd2ae535bd383951c3db8cb28d414d93e5165a8c7d1de793",
+      "sha256:5c4ba6efa8b6c8ed982a3ceed2526dd2ef258537542352f87ee0b6f20e05cbd2",
+      "sha256:5eb57af5414cbef9e20dac950ff18051480d84893530b4f0bc6ca4ff85498475",
+      "sha256:6154c17f64f1f0157498f68c9fd55c10cdb780146945e4fa24cd32fcbdc56e4e",
+      "sha256:6fe49fe1bc41ec522cc07cbe61d4efda11302b9d74b8b45cbe1abcd3b7c6032c",
+      "sha256:71c049a700df0eb6688895e31fe631b1b66bb192cf65a1b080bbb8bd4b9852bf",
+      "sha256:73aaf0bff98382a66152cbb1b9d409fe15f12da7320bc997b85bc2f11a6012c8",
+      "sha256:7760b7127e9ab23b36308abdf73f7c700d4c3180fa05ce08334577e7ddc0b496",
+      "sha256:7cb0c5387bb9628a37726cd5b55277d98e98301787edfc3bd48d26acd7cfd510",
+      "sha256:7cbdd057038f6e92e6aac4c9c227f22cc3e3d0c6a69f654d047e0a245d115009",
+      "sha256:810bbfbbdea138267e1bb76509d44917ad89579e5dd0b696cdeb00ce04a5649d",
+      "sha256:81d540721ffe9bced8f084116d6357d7272695e47edf64c466c0ec6fea267c4b",
+      "sha256:81f669f78e51e715fe8451e4530ed57e73f31a8ed4de556761fc08b09d7b3045",
+      "sha256:84413b1f297b0b3e0a407598d0f7b500abd6ec15f8a0e6f5c59de8bc2a76da3e",
+      "sha256:856ee54b3f0ecb447c296e1954e9c7d0df94ac55e9090acff26b8bdbd91cce9f",
+      "sha256:89592a6a7ab54eaa1dddf55d06655fe1444531d2152b9bd242d7dc5ed0b9af1b",
+      "sha256:8da87232ca09dc64f6c75428a61e41f9e890676e89f6f30a7901369fbc0dc516",
+      "sha256:9400652a68d755a4e0ab53a705538fc407fc9ddcd96c5df3faf1eba8d1d3702a",
+      "sha256:9c7962340cb74acaf91cb14caebcced9ca747b5b2833511ec7e2f3f071faf9dc",
+      "sha256:a91cb41698df80075e5cd50f8ee3d2fd300c731429d72964f4a61e8b27206637",
+      "sha256:a97792e3528e0b773cc4dfbc7c26e1fa31aa7000cc5bef48fed988b646477566",
+      "sha256:ac758ef4bb0b8bf014ddb6384080292888bf6c6b0cdc891534c59a13ec09d366",
+      "sha256:b2ada80e25b39ef9f8524b8fe4485f8e22dd8f8f1d8950ddc7921340335aeeed",
+      "sha256:b3c512a8145c94b517ef6288fe4fa4641a1af03c185f366550d1ccfe2f32f50f",
+      "sha256:b3d91a94d35fae5a73f25feec0ae019e09b4199f96e37d1e1a658447c82466fe",
+      "sha256:b632fd591ab56956515dcb9471fab4aa546901018f11545ff109c72cd7cd493d",
+      "sha256:b6f4d2f82369dad2752b3952c404fa29c1a9d6d536939a90e92d46b40960eb2c",
+      "sha256:be4800551bef687e2c0127819efd123a64a9020dc0861ebe75784383c33a9380",
+      "sha256:c29845bcdf4d04fcfe3ea1b962d80e57f9995e5c0177c817a83903402cd9040b",
+      "sha256:c2b1a52c34ae7449398683d7aa8a2807b530bd9288b4435555f97faacbacdf47",
+      "sha256:c6143fe87fc2e696247c8e836a59421ea025171b587f405f1615b989ba8e658e",
+      "sha256:c8dd6d77ef17dc5ffe0ad6809b0bba9bc7076f4d1f3aa701e654168811f86b47",
+      "sha256:cdc77adfdd50a4d3fb4767ee56651ba9a20970b840f9d8da628576e72c61c814",
+      "sha256:d1f3f93dac33f89239c63bf52230f81f5c947d2bc867dec4ceb68870ecd4d75e",
+      "sha256:d296798c0cd9e138079cca6372a4457da801c6de401b2f2f6d898774383ad6b6",
+      "sha256:d96ec4efb64b1d4a2e6de5a0111279b23530a4974c411c69f6f6b1558c7e933a",
+      "sha256:d9f904bfb76443e90eded483ff4b8970f9d428e10963b822157f7ce939da8d7b",
+      "sha256:db1061459e6788242ef3084820c622d84262211a58e88099e435052e1df138e0",
+      "sha256:db8d1572048dcb7ed880ea60189f0beef234342dbd9b32e7c621514071b6298a",
+      "sha256:e3a58446f217e843b0e060d2db5d0831ae2f1114915afa5acce08f4639e6fd76",
+      "sha256:e6406a299187a9293cfd0582105907c09b8bb6d4a53cd58553e60019a81fb927",
+      "sha256:e83921cf455818e72c7de9729abf896bc437556bd31b968ece62c9be039a4744",
+      "sha256:eba047e2d0a6a1d1f1b343213f9bf399ca69f246e0a7f69819acba751769bd38",
+      "sha256:f223d4178b76aad7774a8b4cf8bc4ee11e715d06674343a7b8613f1c95a59845",
+      "sha256:f463ad755ea7a8cb034304360c223a40d4f07da3892b0cbfd9a0c52825275a81",
+      "sha256:f925450ad1a70da5deae3f57307b08ec37ce7c6a089ec31da3abb9aa575facb5",
+      "sha256:fe0ca37645fb330667a4b00e2104feeecd02e7b59e2cc742d96f9f9e257a3d2c"
+    ],
+    "rootless_volumes": [
+      "4436e53dd0b2ce8f8ed4945bc403b1702cff1afb82b6ad3a11a536ae5ec1650e",
+      "acc-f23-pgdata"
+    ],
+    "dedicated_users": [
+      {
+        "name": "acc-control",
+        "uid": 1000,
+        "home": "/home/acc-control"
+      },
+      {
+        "name": "acc-exec",
+        "uid": 1001,
+        "home": "/home/acc-exec"
+      },
+      {
+        "name": "acc-gh-runner",
+        "uid": 999,
+        "home": "/var/lib/acc-gh-runner"
+      }
+    ],
+    "remove_only_dedicated_subuid_subgid_lines": {
+      "/etc/subuid": [
+        "acc-control:100000:65536",
+        "acc-exec:165536:65536"
+      ],
+      "/etc/subgid": [
+        "acc-control:100000:65536",
+        "acc-exec:165536:65536"
+      ]
+    },
+    "local_paths": [
+      {
+        "path": "D:\\AI cammander",
+        "bytes": 2881796307,
+        "files": 17410
+      },
+      {
+        "path": "C:\\Users\\Zver\\.codex\\private-backups\\jarvis-2",
+        "bytes": 1217014193,
+        "files": 744
+      }
+    ],
+    "require_fresh_inventory_match": true,
+    "require_no_active_mounts_under_removed_paths": true,
+    "require_external_dependents_absent": true
+  },
+  "preserved": {
+    "rootful_vps_docker": true,
+    "other_projects": true,
+    "root_admin_ssh_and_shared_credentials": true,
+    "google_calendar_events": true,
+    "global_windows_apps_and_caches": true,
+    "recovery_directory": true,
+    "github_history": true
+  },
+  "pending": {
+    "irreversible_deletion": true,
+    "linux_account_removal": true,
+    "repository_archive": true,
+    "google_apps_script_deployments_not_removed": true,
+    "local_docker_images_not_inventoried_daemon_off": true
+  },
+  "effects": {
+    "server_user_data_deletions": 0,
+    "local_original_deletions": 0,
+    "paid_calls": 0,
+    "google_writes": 0,
+    "merge": 0,
+    "deployment": 0,
+    "only_generated_incomplete_archive_removed_after_verified_replacement": true
+  },
+  "runner_dependency_proof": {
+    "runner": {
+      "agentName": "acc-vps-operations",
+      "gitHubUrl": "https://github.com/v71369322-lang/ai-command-center",
+      "workFolder": "_work"
+    },
+    "additional_configurations": []
+  }
+}

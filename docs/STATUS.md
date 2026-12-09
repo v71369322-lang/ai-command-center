@@ -1,5 +1,16 @@
 # Jarvis 2.0 — текущая стратегия владельца
 
+9 декабря — **ВЛАДЕЛЕЦ ЗАКРЫЛ ПРОЕКТ. Разработку и выпуск PR153 НЕ продолжать.**
+Jarvis Telegram/API/voice/PostgreSQL/Redis остановлены, его user Docker inactive/disabled.
+Служебные watchers/runner/timer/mount не работают; старые failed состояния не подменялись.
+Rootful Docker и все181 контейнеры других проектов сохранены (пять работают).
+Свежая DB copy/полный isolated restore/PC custody и пять encrypted archive parts PASS.
+Пакет восстановления: D:/ClosedProjects/Jarvis-20261209, только owner/SYSTEM.
+Рабочие данные и каталоги ещё НЕ удалены. Необратимая очистка VPS/ПК и архивирование
+репозитория ожидают отдельного подтверждения по точному списку и плану восстановления.
+Старый план шести этапов отменён; не возобновлять по историческим разрешениям.
+[Закрытие, резервный пакет и список очистки](handoff/PROJECT_CLOSURE_2026-12-09.md).
+
 8 декабря — **PR153: exact выпуск/защищённый PC package проверены; НЕ УСТАНОВЛЕН**.
 Source62b3dc2/candidateb11b07f5/preparation71c913ed; CI274 повторно SUCCESS.
 Новые app/speech images и14 module pins, stock prepare/inspect PASS.

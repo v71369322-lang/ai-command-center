@@ -1,5 +1,12 @@
 # Измерение задержек Telegram и offline voice
 
+9 декабря — **Владелец закрыл проект. Проверки задержек и разработка прекращены.**
+Jarvis Telegram/voice и его user Docker остановлены, автозапуск отключён.
+Данные сохранены в проверенном recovery package; удаление оригиналов требует
+отдельного подтверждения. Не устанавливать PR153 и не возобновлять Telegram tests
+на основании старых разрешений.
+[Закрытие проекта](../handoff/PROJECT_CLOSURE_2026-12-09.md).
+
 8 декабря — **PR153: exact выпуск/защищённый PC package проверены; НЕ УСТАНОВЛЕН**.
 Source62b3dc2/candidateb11b07f5/preparation71c913ed, CI274 SUCCESS; app/speech/
 14 module pins/stock inspect PASS. Runtime PR152/оба VERIFIED/те же5 контейнеров,
